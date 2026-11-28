@@ -1,31 +1,18 @@
 {
- "generated_at": "2026-11-27T19:13:28.481639+00:00",
- "date": "2026-11-27",
- "days_collected": 25,
+ "generated_at": "2026-11-28T17:48:40.981182+00:00",
+ "date": "2026-11-28",
+ "days_collected": 26,
  "breakeven_markup": 1.41,
  "tracking": {
-  "upcoming_shows": 43648,
-  "venues": 5175,
-  "artists": 14676,
-  "new_shows_today": 475,
-  "new_venues_today": 32,
+  "upcoming_shows": 43132,
+  "venues": 5191,
+  "artists": 14736,
+  "new_shows_today": 381,
+  "new_venues_today": 16,
   "shows_with_resale_data": 0,
   "completed_shows_scored": 0
  },
  "onsales_this_week": [
-  {
-   "show": "HOTWAX disco~glam~metal~punk~hiphop",
-   "artist": "HOTWAX disco~glam~metal~punk~hiphop",
-   "venue": "Dante's",
-   "city": "Portland",
-   "state": "OR",
-   "date": "2026-12-11",
-   "face_min": 2.08,
-   "url": "https://www.ticketweb.com/event/hotwax-discoglammetalpunkhiphop-dantes-tickets/14912673",
-   "onsale_at": "2026-11-28T07:55:00Z",
-   "spotify_followers": null,
-   "city_dates": 7.0
-  },
   {
    "show": "Keith Sweat",
    "artist": "Keith Sweat",
@@ -53,14 +40,27 @@
    "city_dates": 7.0
   },
   {
-   "show": "Sunday Spotlight with Jesse Daniel; Presented by Southbound Tequila",
-   "artist": "Jesse Daniel",
+   "show": "Writers Night hosted by Steve Goodie",
+   "artist": "Writers Night hosted by Steve Goodie",
    "venue": "The Bluebird Cafe",
    "city": "Nashville",
    "state": "TN",
    "date": "2026-12-06",
+   "face_min": 4.86,
+   "url": "https://www.ticketweb.com/event/writers-night-hosted-by-steve-the-bluebird-cafe-tickets/14440164",
+   "onsale_at": "2026-11-30T14:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 7.0
+  },
+  {
+   "show": "In The Round with Caroline Watkins & friends",
+   "artist": "In The Round with Caroline Watkins & friends",
+   "venue": "The Bluebird Cafe",
+   "city": "Nashville",
+   "state": "TN",
+   "date": "2026-12-05",
    "face_min": 21.49,
-   "url": "https://www.ticketweb.com/event/sunday-spotlight-with-jesse-daniel-the-bluebird-cafe-tickets/14440144",
+   "url": "https://www.ticketweb.com/event/in-the-round-with-caroline-the-bluebird-cafe-tickets/14439954",
    "onsale_at": "2026-11-30T14:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
@@ -79,19 +79,6 @@
    "city_dates": 1.0
   },
   {
-   "show": "Writers Night hosted by Steve Goodie",
-   "artist": "Writers Night hosted by Steve Goodie",
-   "venue": "The Bluebird Cafe",
-   "city": "Nashville",
-   "state": "TN",
-   "date": "2026-12-06",
-   "face_min": 4.86,
-   "url": "https://www.ticketweb.com/event/writers-night-hosted-by-steve-the-bluebird-cafe-tickets/14440164",
-   "onsale_at": "2026-11-30T14:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 7.0
-  },
-  {
    "show": "In The Round with Jeff Cohen, Jason Duke & friends; A benefit for the ARC",
    "artist": "In The Round with Jeff Cohen & friends",
    "venue": "The Bluebird Cafe",
@@ -105,28 +92,15 @@
    "city_dates": 1.0
   },
   {
-   "show": "In The Round with Caroline Watkins & friends",
-   "artist": "In The Round with Caroline Watkins & friends",
+   "show": "Sunday Spotlight with Jesse Daniel; Presented by Southbound Tequila",
+   "artist": "Jesse Daniel",
    "venue": "The Bluebird Cafe",
    "city": "Nashville",
    "state": "TN",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "face_min": 21.49,
-   "url": "https://www.ticketweb.com/event/in-the-round-with-caroline-the-bluebird-cafe-tickets/14439954",
+   "url": "https://www.ticketweb.com/event/sunday-spotlight-with-jesse-daniel-the-bluebird-cafe-tickets/14440144",
    "onsale_at": "2026-11-30T14:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "StevieMac: A Fleetwood Mac & Stevie Nicks Experience",
-   "artist": "StevieMac: A Fleetwood Mac & Stevie Nicks Experience",
-   "venue": "Milford Theater",
-   "city": "Milford",
-   "state": "PA",
-   "date": "2027-02-27",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/steviemac-a-fleetwood-mac-stevie-nicks-milford-pennsylvania-02-27-2027/event/0200656615C1B7D4",
-   "onsale_at": "2026-11-30T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
@@ -144,17 +118,17 @@
    "city_dates": 1.0
   },
   {
-   "show": "MJ LIVE  Michael Jackson Tribute Concert",
-   "artist": "MJ LIVE \u2013 Michael Jackson Tribute Concert",
-   "venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
-   "city": "Las Vegas",
-   "state": "NV",
-   "date": "2026-12-06",
+   "show": "StevieMac: A Fleetwood Mac & Stevie Nicks Experience",
+   "artist": "StevieMac: A Fleetwood Mac & Stevie Nicks Experience",
+   "venue": "Milford Theater",
+   "city": "Milford",
+   "state": "PA",
+   "date": "2027-02-27",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/mj-live-michael-jackson-tribute-concert-las-vegas-nevada-12-06-2026/event/17006579DDBF49C8",
-   "onsale_at": "2026-11-30T17:00:00Z",
+   "url": "https://www.ticketmaster.com/steviemac-a-fleetwood-mac-stevie-nicks-milford-pennsylvania-02-27-2027/event/0200656615C1B7D4",
+   "onsale_at": "2026-11-30T15:00:00Z",
    "spotify_followers": null,
-   "city_dates": 191.0
+   "city_dates": 1.0
   },
   {
    "show": "Bobby Nsenga",
@@ -183,6 +157,19 @@
    "city_dates": 7.0
   },
   {
+   "show": "MJ LIVE  Michael Jackson Tribute Concert",
+   "artist": "MJ LIVE \u2013 Michael Jackson Tribute Concert",
+   "venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+   "city": "Las Vegas",
+   "state": "NV",
+   "date": "2026-12-06",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/mj-live-michael-jackson-tribute-concert-las-vegas-nevada-12-06-2026/event/17006579DDBF49C8",
+   "onsale_at": "2026-11-30T17:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 192.0
+  },
+  {
    "show": "The Wellermen",
    "artist": "The Wellermen",
    "venue": "Pappy & Harriet's",
@@ -205,6 +192,19 @@
    "face_min": null,
    "url": "https://www.ticketweb.com/event/the-wellermen-showdown-saloon-tickets/14454864",
    "onsale_at": "2026-11-30T18:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "KaptureCon",
+   "artist": "KaptureCon",
+   "venue": "Warner Theatre",
+   "city": "Washington",
+   "state": "DC",
+   "date": "2027-05-29",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/kapturecon-washington-district-of-columbia-05-29-2027/event/150065748CC64755",
+   "onsale_at": "2026-11-30T22:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
@@ -253,9 +253,9 @@
    "venue": "Mezzrow",
    "city": "New York",
    "state": "NY",
-   "date": "2027-01-09",
+   "date": "2027-01-08",
    "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/dan-nimmer-trio-mezzrow-tickets/14430714",
+   "url": "https://www.ticketweb.com/event/dan-nimmer-trio-mezzrow-tickets/14430684",
    "onsale_at": "2026-12-01T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 4.0
@@ -274,6 +274,32 @@
    "city_dates": 2.0
   },
   {
+   "show": "Eden Ladin Trio",
+   "artist": "Eden Ladin Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-08",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/eden-ladin-trio-mezzrow-tickets/14430734",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 4.0
+  },
+  {
+   "show": "Randy Ingram Trio",
+   "artist": "Randy Ingram Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-29",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/randy-ingram-trio-mezzrow-tickets/14442254",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 4.0
+  },
+  {
    "show": "Uri Caine Trio",
    "artist": "Uri Caine Trio",
    "venue": "Mezzrow",
@@ -287,17 +313,69 @@
    "city_dates": 4.0
   },
   {
-   "show": "Harvie S Trio",
-   "artist": "Harvie S Trio",
+   "show": "Eden Ladin Trio",
+   "artist": "Eden Ladin Trio",
    "venue": "Mezzrow",
    "city": "New York",
    "state": "NY",
-   "date": "2027-01-28",
+   "date": "2027-01-09",
    "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/harvie-s-trio-mezzrow-tickets/15064573",
+   "url": "https://www.ticketweb.com/event/eden-ladin-trio-mezzrow-tickets/14430744",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 4.0
+  },
+  {
+   "show": "Jeb Patton Trio",
+   "artist": "Jeb Patton Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-21",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/jeb-patton-trio-mezzrow-tickets/14449844",
    "onsale_at": "2026-12-01T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 2.0
+  },
+  {
+   "show": "Danny Tobias Trio",
+   "artist": "Danny Tobias Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-20",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/danny-tobias-trio-mezzrow-tickets/14449774",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 2.0
+  },
+  {
+   "show": "Keith Brown Trio",
+   "artist": "Keith Brown Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-16",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/keith-brown-trio-mezzrow-tickets/14437864",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 4.0
+  },
+  {
+   "show": "Marcus McLaurine Trio",
+   "artist": "Marcus McLaurine Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-01",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/marcus-mclaurine-trio-mezzrow-tickets/14420834",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 4.0
   },
   {
    "show": "Neal Kirkwood Trio",
@@ -313,95 +391,17 @@
    "city_dates": 2.0
   },
   {
-   "show": "\u00c1lvaro Torres Trio",
-   "artist": "\u00c1lvaro Torres Trio",
-   "venue": "Mezzrow",
-   "city": "New York",
-   "state": "NY",
-   "date": "2027-01-21",
-   "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/lvaro-torres-trio-mezzrow-tickets/15064553",
-   "onsale_at": "2026-12-01T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 2.0
-  },
-  {
-   "show": "Uri Caine Trio",
-   "artist": "Uri Caine Trio",
-   "venue": "Mezzrow",
-   "city": "New York",
-   "state": "NY",
-   "date": "2027-01-22",
-   "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/uri-caine-trio-mezzrow-tickets/14442094",
-   "onsale_at": "2026-12-01T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 4.0
-  },
-  {
-   "show": "Vanessa Perea Trio",
-   "artist": "Vanessa Perea Trio",
-   "venue": "Mezzrow",
-   "city": "New York",
-   "state": "NY",
-   "date": "2027-01-03",
-   "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/vanessa-perea-trio-mezzrow-tickets/14441954",
-   "onsale_at": "2026-12-01T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 2.0
-  },
-  {
-   "show": "Jeremy Pelt Trio",
-   "artist": "Jeremy Pelt",
+   "show": "Randy Ingram Trio",
+   "artist": "Randy Ingram Trio",
    "venue": "Mezzrow",
    "city": "New York",
    "state": "NY",
    "date": "2027-01-29",
    "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/jeremy-pelt-trio-mezzrow-tickets/14442314",
+   "url": "https://www.ticketweb.com/event/randy-ingram-trio-mezzrow-tickets/14442224",
    "onsale_at": "2026-12-01T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 4.0
-  },
-  {
-   "show": "Dan Nimmer Trio",
-   "artist": "Dan Nimmer Trio",
-   "venue": "Mezzrow",
-   "city": "New York",
-   "state": "NY",
-   "date": "2027-01-08",
-   "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/dan-nimmer-trio-mezzrow-tickets/14430704",
-   "onsale_at": "2026-12-01T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 4.0
-  },
-  {
-   "show": "Soyoung Park Trio",
-   "artist": "Soyoung Park Trio",
-   "venue": "Mezzrow",
-   "city": "New York",
-   "state": "NY",
-   "date": "2027-01-13",
-   "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/soyoung-park-trio-mezzrow-tickets/14437554",
-   "onsale_at": "2026-12-01T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 2.0
-  },
-  {
-   "show": "Peter Mazza Trio",
-   "artist": "Peter Mazza Trio",
-   "venue": "Mezzrow",
-   "city": "New York",
-   "state": "NY",
-   "date": "2027-01-14",
-   "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/peter-mazza-trio-mezzrow-tickets/14437664",
-   "onsale_at": "2026-12-01T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 2.0
   }
  ],
  "movers": [],
@@ -413,41 +413,41 @@
   "sources": {
    "ticketmaster": {
     "ok": true,
-    "calls": 179,
+    "calls": 181,
     "errors": 0,
     "last_error": null,
-    "events": 26281,
+    "events": 25950,
     "failed_states": [],
     "skipped_events": 0
    },
    "seatgeek": {
     "ok": true,
-    "calls": 366,
+    "calls": 364,
     "errors": 0,
     "last_error": null,
-    "events": 33679,
+    "events": 33284,
     "failed_states": []
    }
   },
   "notes": [],
-  "face_value_missing_pct": 78.4,
+  "face_value_missing_pct": 78.5,
   "match_rate_pct": 61.1,
-  "seatgeek_only_shows": 17634,
+  "seatgeek_only_shows": 17436,
   "onsale_time_known_pct": 99.9,
-  "run_minutes": 8.1,
+  "run_minutes": 8.4,
   "seatgeek_status_values": {
-   "normal": 33679
+   "normal": 33284
   },
   "ok": true,
   "watchlist": {
    "second_show": 15,
-   "climber": 25,
-   "onsale_soon": 6,
+   "climber": 23,
+   "onsale_soon": 8,
    "random": 14
   }
  },
  "stubhub": {
-  "days_checked": 8,
+  "days_checked": 9,
   "shows_with_prices": 59,
   "rising": [
    {
@@ -459,10 +459,10 @@
     "date": "2027-02-06",
     "first_day": "2026-11-20",
     "first_price": 81.0,
-    "latest_price": 192.0,
-    "growth": 2.37,
-    "days": 8,
-    "cheapest_listings_gone_overnight": 0.5
+    "latest_price": 193.0,
+    "growth": 2.38,
+    "days": 9,
+    "cheapest_listings_gone_overnight": 0.88
    },
    {
     "show_id": "tm:vv177Z_4GkwLmmiX",
@@ -487,9 +487,9 @@
     "date": "2027-05-10",
     "first_day": "2026-11-20",
     "first_price": 142.0,
-    "latest_price": 212.0,
-    "growth": 1.49,
-    "days": 8,
+    "latest_price": 224.0,
+    "growth": 1.58,
+    "days": 9,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -501,10 +501,24 @@
     "date": "2026-12-11",
     "first_day": "2026-11-20",
     "first_price": 50.0,
-    "latest_price": 65.0,
+    "latest_price": 66.0,
+    "growth": 1.32,
+    "days": 9,
+    "cheapest_listings_gone_overnight": 0.25
+   },
+   {
+    "show_id": "tm:k7vGF_4nHl9NN",
+    "artist": "Cody Johnson",
+    "venue": "MVP Arena",
+    "city": "Albany",
+    "state": "NY",
+    "date": "2027-03-13",
+    "first_day": "2026-11-20",
+    "first_price": 93.0,
+    "latest_price": 121.0,
     "growth": 1.3,
-    "days": 8,
-    "cheapest_listings_gone_overnight": 0.38
+    "days": 9,
+    "cheapest_listings_gone_overnight": 0.25
    },
    {
     "show_id": "tm:Z7r9jZ1AA7yJ3",
@@ -521,46 +535,18 @@
     "cheapest_listings_gone_overnight": 0.0
    },
    {
-    "show_id": "tm:k7vGF_4nHl9NN",
-    "artist": "Cody Johnson",
-    "venue": "MVP Arena",
-    "city": "Albany",
-    "state": "NY",
-    "date": "2027-03-13",
+    "show_id": "sg:18389542",
+    "artist": "Dark Star Orchestra",
+    "venue": "War Memorial Auditorium-FL",
+    "city": "Fort Lauderdale",
+    "state": "FL",
+    "date": "2026-12-03",
     "first_day": "2026-11-20",
-    "first_price": 93.0,
-    "latest_price": 116.0,
-    "growth": 1.25,
-    "days": 8,
-    "cheapest_listings_gone_overnight": 0.12
-   },
-   {
-    "show_id": "sg:18674837",
-    "artist": "Calvin Harris",
-    "venue": "Ariat Arena",
-    "city": "Fort Worth",
-    "state": "TX",
-    "date": "2027-04-24",
-    "first_day": "2026-11-20",
-    "first_price": 331.0,
-    "latest_price": 374.0,
-    "growth": 1.13,
-    "days": 8,
-    "cheapest_listings_gone_overnight": 0.12
-   },
-   {
-    "show_id": "sg:18674845",
-    "artist": "Calvin Harris",
-    "venue": "Moody Center ATX",
-    "city": "Austin",
-    "state": "TX",
-    "date": "2027-04-25",
-    "first_day": "2026-11-20",
-    "first_price": 208.0,
-    "latest_price": 233.0,
+    "first_price": 74.0,
+    "latest_price": 83.0,
     "growth": 1.12,
-    "days": 8,
-    "cheapest_listings_gone_overnight": 0.0
+    "days": 9,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "tm:k7vGF_pl5MLgi",
@@ -577,18 +563,60 @@
     "cheapest_listings_gone_overnight": 0.0
    },
    {
-    "show_id": "sg:18389542",
-    "artist": "Dark Star Orchestra",
-    "venue": "War Memorial Auditorium-FL",
-    "city": "Fort Lauderdale",
-    "state": "FL",
-    "date": "2026-12-03",
+    "show_id": "sg:18674837",
+    "artist": "Calvin Harris",
+    "venue": "Ariat Arena",
+    "city": "Fort Worth",
+    "state": "TX",
+    "date": "2027-04-24",
     "first_day": "2026-11-20",
-    "first_price": 74.0,
-    "latest_price": 80.0,
-    "growth": 1.08,
-    "days": 8,
+    "first_price": 331.0,
+    "latest_price": 366.0,
+    "growth": 1.11,
+    "days": 9,
     "cheapest_listings_gone_overnight": 0.0
+   },
+   {
+    "show_id": "sg:18674845",
+    "artist": "Calvin Harris",
+    "venue": "Moody Center ATX",
+    "city": "Austin",
+    "state": "TX",
+    "date": "2027-04-25",
+    "first_day": "2026-11-20",
+    "first_price": 208.0,
+    "latest_price": 230.0,
+    "growth": 1.11,
+    "days": 9,
+    "cheapest_listings_gone_overnight": 0.0
+   },
+   {
+    "show_id": "sg:18760671",
+    "artist": "Deftones",
+    "venue": "Hollywood Bowl",
+    "city": "Hollywood",
+    "state": "CA",
+    "date": "2027-05-18",
+    "first_day": "2026-11-20",
+    "first_price": 111.0,
+    "latest_price": 115.0,
+    "growth": 1.04,
+    "days": 9,
+    "cheapest_listings_gone_overnight": 0.12
+   },
+   {
+    "show_id": "tm:vvG1HZ_pCJ9UGB",
+    "artist": "Hair Nation",
+    "venue": "Suquamish Clearwater Beach Rock Music & Sports Lounge",
+    "city": "Suquamish",
+    "state": "WA",
+    "date": "2027-01-01",
+    "first_day": "2026-11-20",
+    "first_price": 30.0,
+    "latest_price": 31.0,
+    "growth": 1.03,
+    "days": 9,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "tm:k7vGF_fSxRnwp",
@@ -599,65 +627,37 @@
     "date": "2027-05-14",
     "first_day": "2026-11-20",
     "first_price": 95.0,
-    "latest_price": 101.0,
-    "growth": 1.06,
-    "days": 8,
-    "cheapest_listings_gone_overnight": 0.0
-   },
-   {
-    "show_id": "tm:vvG1zZ_pwZ97kW",
-    "artist": "Moneybagg Yo",
-    "venue": "Columbus Civic Center",
-    "city": "Columbus",
-    "state": "GA",
-    "date": "2026-12-19",
-    "first_day": "2026-11-20",
-    "first_price": 64.0,
-    "latest_price": 68.0,
-    "growth": 1.06,
-    "days": 8,
-    "cheapest_listings_gone_overnight": 0.38
-   },
-   {
-    "show_id": "sg:18761710",
-    "artist": "OMNOM",
-    "venue": "Shrine Expo Hall",
-    "city": "Los Angeles",
-    "state": "CA",
-    "date": "2027-02-05",
-    "first_day": "2026-11-20",
-    "first_price": 76.0,
-    "latest_price": 79.0,
-    "growth": 1.04,
-    "days": 8,
-    "cheapest_listings_gone_overnight": 0.17
-   },
-   {
-    "show_id": "sg:18760644",
-    "artist": "Phoebe Bridgers",
-    "venue": "Kaseya Center",
-    "city": "Miami",
-    "state": "FL",
-    "date": "2027-04-24",
-    "first_day": "2026-11-20",
-    "first_price": 118.0,
-    "latest_price": 121.0,
-    "growth": 1.03,
-    "days": 8,
-    "cheapest_listings_gone_overnight": 1.0
-   },
-   {
-    "show_id": "sg:18762810",
-    "artist": "Matthew Morrison",
-    "venue": "Lone Tree Arts Center",
-    "city": "Lone Tree",
-    "state": "CO",
-    "date": "2027-01-15",
-    "first_day": "2026-11-20",
-    "first_price": 222.0,
-    "latest_price": 226.0,
+    "latest_price": 97.0,
     "growth": 1.02,
-    "days": 8,
+    "days": 9,
+    "cheapest_listings_gone_overnight": 0.25
+   },
+   {
+    "show_id": "sg:18754928",
+    "artist": "Widespread Panic",
+    "venue": "The Truth",
+    "city": "Nashville",
+    "state": "TN",
+    "date": "2027-02-11",
+    "first_day": "2026-11-20",
+    "first_price": 162.0,
+    "latest_price": 165.0,
+    "growth": 1.02,
+    "days": 9,
+    "cheapest_listings_gone_overnight": 0.12
+   },
+   {
+    "show_id": "tm:rZ7HnEZ1AfaZa0",
+    "artist": "Hans Williams",
+    "venue": "Tipitina's",
+    "city": "New Orleans",
+    "state": "LA",
+    "date": "2027-04-10",
+    "first_day": "2026-11-20",
+    "first_price": 49.0,
+    "latest_price": 50.0,
+    "growth": 1.02,
+    "days": 9,
     "cheapest_listings_gone_overnight": 0.0
    }
   ],
@@ -671,10 +671,10 @@
     "date": "2027-03-20",
     "first_day": "2026-11-21",
     "first_price": 176.0,
-    "latest_price": 71.0,
-    "growth": 0.4,
-    "days": 7,
-    "cheapest_listings_gone_overnight": 0.25
+    "latest_price": 69.0,
+    "growth": 0.39,
+    "days": 8,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "tm:vvG1zZ_fQg7mxj",
@@ -685,10 +685,10 @@
     "date": "2026-12-04",
     "first_day": "2026-11-20",
     "first_price": 298.0,
-    "latest_price": 148.0,
-    "growth": 0.5,
-    "days": 8,
-    "cheapest_listings_gone_overnight": 0.38
+    "latest_price": 141.0,
+    "growth": 0.47,
+    "days": 9,
+    "cheapest_listings_gone_overnight": 1.0
    },
    {
     "show_id": "sg:18810865",
@@ -699,10 +699,10 @@
     "date": "2026-12-10",
     "first_day": "2026-11-20",
     "first_price": 73.0,
-    "latest_price": 48.0,
-    "growth": 0.66,
-    "days": 8,
-    "cheapest_listings_gone_overnight": 0.62
+    "latest_price": 49.0,
+    "growth": 0.67,
+    "days": 9,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:vvG1zZ_KwYl1sq",
@@ -713,80 +713,10 @@
     "date": "2026-12-05",
     "first_day": "2026-11-20",
     "first_price": 290.0,
-    "latest_price": 209.0,
-    "growth": 0.72,
-    "days": 8,
+    "latest_price": 207.0,
+    "growth": 0.71,
+    "days": 9,
     "cheapest_listings_gone_overnight": 1.0
-   },
-   {
-    "show_id": "sg:18755184",
-    "artist": "Billy Strings",
-    "venue": "Benchmark International Arena",
-    "city": "Tampa",
-    "state": "FL",
-    "date": "2027-04-06",
-    "first_day": "2026-11-20",
-    "first_price": 99.0,
-    "latest_price": 80.0,
-    "growth": 0.81,
-    "days": 8,
-    "cheapest_listings_gone_overnight": 0.25
-   },
-   {
-    "show_id": "sg:18822736",
-    "artist": "Le Youth",
-    "venue": "Meow Wolf - Santa Fe",
-    "city": "Santa Fe",
-    "state": "NM",
-    "date": "2027-03-05",
-    "first_day": "2026-11-20",
-    "first_price": 70.0,
-    "latest_price": 59.0,
-    "growth": 0.84,
-    "days": 8,
-    "cheapest_listings_gone_overnight": 0.0
-   },
-   {
-    "show_id": "tm:vv1AvZk4NGkdE3rwt",
-    "artist": "Cody Johnson",
-    "venue": "John Paul Jones Arena",
-    "city": "Charlottesville",
-    "state": "VA",
-    "date": "2027-04-03",
-    "first_day": "2026-11-20",
-    "first_price": 138.0,
-    "latest_price": 117.0,
-    "growth": 0.85,
-    "days": 8,
-    "cheapest_listings_gone_overnight": 0.0
-   },
-   {
-    "show_id": "tm:Z7r9jZ1AA7_ae",
-    "artist": "Turnpike Troubadours",
-    "venue": "Red Rocks Amphitheatre",
-    "city": "Morrison",
-    "state": "CO",
-    "date": "2027-05-13",
-    "first_day": "2026-11-20",
-    "first_price": 246.0,
-    "latest_price": 217.0,
-    "growth": 0.88,
-    "days": 8,
-    "cheapest_listings_gone_overnight": 0.12
-   },
-   {
-    "show_id": "sg:18784656",
-    "artist": "Kingfishr",
-    "venue": "Citizens House of Blues Boston",
-    "city": "Boston",
-    "state": "MA",
-    "date": "2027-05-16",
-    "first_day": "2026-11-20",
-    "first_price": 134.0,
-    "latest_price": 118.0,
-    "growth": 0.88,
-    "days": 8,
-    "cheapest_listings_gone_overnight": 0.25
    },
    {
     "show_id": "sg:18763089",
@@ -797,14 +727,210 @@
     "date": "2026-12-17",
     "first_day": "2026-11-20",
     "first_price": 82.0,
-    "latest_price": 72.0,
-    "growth": 0.88,
-    "days": 8,
+    "latest_price": 66.0,
+    "growth": 0.8,
+    "days": 9,
+    "cheapest_listings_gone_overnight": 0.25
+   },
+   {
+    "show_id": "tm:Z7r9jZ1AA7oZ9",
+    "artist": "Shane Smith and the Saints",
+    "venue": "Cain's Ballroom",
+    "city": "Tulsa",
+    "state": "OK",
+    "date": "2026-12-03",
+    "first_day": "2026-11-20",
+    "first_price": 61.0,
+    "latest_price": 51.0,
+    "growth": 0.84,
+    "days": 9,
+    "cheapest_listings_gone_overnight": 0.12
+   },
+   {
+    "show_id": "tm:vv1AvZk4NGkdE3rwt",
+    "artist": "Cody Johnson",
+    "venue": "John Paul Jones Arena",
+    "city": "Charlottesville",
+    "state": "VA",
+    "date": "2027-04-03",
+    "first_day": "2026-11-20",
+    "first_price": 138.0,
+    "latest_price": 118.0,
+    "growth": 0.86,
+    "days": 9,
+    "cheapest_listings_gone_overnight": 0.12
+   },
+   {
+    "show_id": "sg:18755184",
+    "artist": "Billy Strings",
+    "venue": "Benchmark International Arena",
+    "city": "Tampa",
+    "state": "FL",
+    "date": "2027-04-06",
+    "first_day": "2026-11-20",
+    "first_price": 99.0,
+    "latest_price": 85.0,
+    "growth": 0.86,
+    "days": 9,
     "cheapest_listings_gone_overnight": 0.0
+   },
+   {
+    "show_id": "tm:16dZZ_p3oG7m3PL",
+    "artist": "Feid",
+    "venue": "Barclays Center",
+    "city": "Brooklyn",
+    "state": "NY",
+    "date": "2027-03-03",
+    "first_day": "2026-11-20",
+    "first_price": 93.0,
+    "latest_price": 83.0,
+    "growth": 0.89,
+    "days": 9,
+    "cheapest_listings_gone_overnight": 0.25
+   },
+   {
+    "show_id": "sg:18786528",
+    "artist": "Noga Erez",
+    "venue": "The Novo by Microsoft",
+    "city": "Los Angeles",
+    "state": "CA",
+    "date": "2027-03-12",
+    "first_day": "2026-11-20",
+    "first_price": 72.0,
+    "latest_price": 64.0,
+    "growth": 0.89,
+    "days": 9,
+    "cheapest_listings_gone_overnight": 0.12
    }
   ]
  },
  "second_show_added": [
+  {
+   "artist": "Ty Segall",
+   "venue": "The Chapel",
+   "city": "San Francisco",
+   "state": "CA",
+   "original_date": "2027-01-29",
+   "added_date": "2027-01-28",
+   "added_seen": "2026-11-28"
+  },
+  {
+   "artist": "Johnny Gill",
+   "venue": "T-Mobile Arena",
+   "city": "Las Vegas",
+   "state": "NV",
+   "original_date": "2027-01-30",
+   "added_date": "2027-02-05",
+   "added_seen": "2026-11-28"
+  },
+  {
+   "artist": "Johnnyswim",
+   "venue": "Fletcher Hall at The Carolina Theatre Durham",
+   "city": "Durham",
+   "state": "NC",
+   "original_date": "2027-02-11",
+   "added_date": "2027-02-04",
+   "added_seen": "2026-11-28"
+  },
+  {
+   "artist": "Live Nation Premium Seating",
+   "venue": "Cascades Amphitheater",
+   "city": "Ridgefield",
+   "state": "WA",
+   "original_date": "2027-05-21",
+   "added_date": "2027-05-29",
+   "added_seen": "2026-11-28"
+  },
+  {
+   "artist": "Chucho Valdes",
+   "venue": "Miner Auditorium at SFJAZZ Center",
+   "city": "San Francisco",
+   "state": "CA",
+   "original_date": "2027-05-27",
+   "added_date": "2027-05-29",
+   "added_seen": "2026-11-28"
+  },
+  {
+   "artist": "Patriotic Festival",
+   "venue": "Virginia Beach Oceanfront",
+   "city": "Virginia Beach",
+   "state": "VA",
+   "original_date": "2027-05-28",
+   "added_date": "2027-05-29",
+   "added_seen": "2026-11-28"
+  },
+  {
+   "artist": "California Roots Festival",
+   "venue": "Monterey Fairgrounds",
+   "city": "Monterey",
+   "state": "CA",
+   "original_date": "2027-05-28",
+   "added_date": "2027-05-29",
+   "added_seen": "2026-11-28"
+  },
+  {
+   "artist": "Griztronics",
+   "venue": "Gorge Amphitheatre",
+   "city": "George",
+   "state": "WA",
+   "original_date": "2027-05-28",
+   "added_date": "2027-05-29",
+   "added_seen": "2026-11-28"
+  },
+  {
+   "artist": "Travis Tritt",
+   "venue": "New Barn",
+   "city": "Renfro Valley",
+   "state": "KY",
+   "original_date": "2027-05-28",
+   "added_date": "2027-05-29",
+   "added_seen": "2026-11-28"
+  },
+  {
+   "artist": "Sawyer Fredericks",
+   "venue": "Caffe Lena - Saratoga Springs",
+   "city": "Saratoga Springs",
+   "state": "NY",
+   "original_date": "2027-05-28",
+   "added_date": "2027-05-29",
+   "added_seen": "2026-11-28"
+  },
+  {
+   "artist": "Alison Wonderland",
+   "venue": "Henegar Center For the Arts",
+   "city": "Melbourne",
+   "state": "FL",
+   "original_date": "2027-05-28",
+   "added_date": "2027-05-29",
+   "added_seen": "2026-11-28"
+  },
+  {
+   "artist": "Dark Star Jubilee",
+   "venue": "Hidden Hall - Seattle",
+   "city": "Seattle",
+   "state": "WA",
+   "original_date": "2027-05-28",
+   "added_date": "2027-05-30",
+   "added_seen": "2026-11-28"
+  },
+  {
+   "artist": "Ravenscoon",
+   "venue": "Mission Ballroom",
+   "city": "Denver",
+   "state": "CO",
+   "original_date": "2027-05-28",
+   "added_date": "2027-05-29",
+   "added_seen": "2026-11-28"
+  },
+  {
+   "artist": "Harry Styles",
+   "venue": "Soldier Field",
+   "city": "Chicago",
+   "state": "IL",
+   "original_date": "2027-05-28",
+   "added_date": "2027-05-29",
+   "added_seen": "2026-11-28"
+  },
   {
    "artist": "Nebula Tuesdays",
    "venue": "New York",
@@ -842,24 +968,6 @@
    "added_seen": "2026-11-27"
   },
   {
-   "artist": "Johnny Gill",
-   "venue": "T-Mobile Arena",
-   "city": "Las Vegas",
-   "state": "NV",
-   "original_date": "2027-01-30",
-   "added_date": "2027-02-05",
-   "added_seen": "2026-11-27"
-  },
-  {
-   "artist": "Johnnyswim",
-   "venue": "Fletcher Hall at The Carolina Theatre Durham",
-   "city": "Durham",
-   "state": "NC",
-   "original_date": "2027-02-11",
-   "added_date": "2027-02-04",
-   "added_seen": "2026-11-27"
-  },
-  {
    "artist": "Magoo",
    "venue": "Public House - Crested Butte",
    "city": "Crested Butte",
@@ -884,15 +992,6 @@
    "state": "CO",
    "original_date": "2027-04-23",
    "added_date": "2027-04-25",
-   "added_seen": "2026-11-27"
-  },
-  {
-   "artist": "Calvin Harris",
-   "venue": "Kia Forum",
-   "city": "Inglewood",
-   "state": "CA",
-   "original_date": "2027-05-26",
-   "added_date": "2027-05-28",
    "added_seen": "2026-11-27"
   },
   {
@@ -974,105 +1073,6 @@
    "state": "CA",
    "original_date": "2026-12-14",
    "added_date": "2026-12-15",
-   "added_seen": "2026-11-26"
-  },
-  {
-   "artist": "John Denver: A Rocky Mountain High Experience",
-   "venue": "Infinity Hall",
-   "city": "Norfolk",
-   "state": "CT",
-   "original_date": "2026-12-18",
-   "added_date": "2026-12-19",
-   "added_seen": "2026-11-26"
-  },
-  {
-   "artist": "Trailer Trash",
-   "venue": "Turf Club - Saint Paul",
-   "city": "Saint Paul",
-   "state": "MN",
-   "original_date": "2026-12-18",
-   "added_date": "2026-12-19",
-   "added_seen": "2026-11-26"
-  },
-  {
-   "artist": "Jackie Evans",
-   "venue": "Seacoast Repertory Theatre",
-   "city": "Portsmouth",
-   "state": "NH",
-   "original_date": "2026-12-29",
-   "added_date": "2026-12-30",
-   "added_seen": "2026-11-26"
-  },
-  {
-   "artist": "The Original Wailers",
-   "venue": "Egyptian Theatre Co.",
-   "city": "Park City",
-   "state": "UT",
-   "original_date": "2027-01-07",
-   "added_date": "2027-01-09",
-   "added_seen": "2026-11-26"
-  },
-  {
-   "artist": "Tito Puente Jr.",
-   "venue": "Middle C Jazz",
-   "city": "Charlotte",
-   "state": "NC",
-   "original_date": "2027-01-16",
-   "added_date": "2027-01-17",
-   "added_seen": "2026-11-26"
-  },
-  {
-   "artist": "Rhonda Vincent",
-   "venue": "Louisa Arts Center",
-   "city": "Louisa",
-   "state": "VA",
-   "original_date": "2027-01-24",
-   "added_date": "2027-01-23",
-   "added_seen": "2026-11-26"
-  },
-  {
-   "artist": "Umphrey's McGee",
-   "venue": "The Kent Stage",
-   "city": "Kent",
-   "state": "OH",
-   "original_date": "2027-01-24",
-   "added_date": "2027-01-25",
-   "added_seen": "2026-11-26"
-  },
-  {
-   "artist": "Seb Lowe",
-   "venue": "DC9 Nightclub",
-   "city": "Washington",
-   "state": "DC",
-   "original_date": "2027-01-31",
-   "added_date": "2027-01-29",
-   "added_seen": "2026-11-26"
-  },
-  {
-   "artist": "JOSEPH",
-   "venue": "Union Pool",
-   "city": "Brooklyn",
-   "state": "NY",
-   "original_date": "2027-01-31",
-   "added_date": "2027-01-29",
-   "added_seen": "2026-11-26"
-  },
-  {
-   "artist": "Hot Freaks",
-   "venue": "Baby's All Right",
-   "city": "Brooklyn",
-   "state": "NY",
-   "original_date": "2027-02-03",
-   "added_date": "2027-02-11",
-   "added_seen": "2026-11-26"
-  },
-  {
-   "artist": "Vanessa Collier",
-   "venue": "Iridium",
-   "city": "New York",
-   "state": "NY",
-   "original_date": "2027-02-11",
-   "added_date": "2027-02-12",
    "added_seen": "2026-11-26"
   }
  ]
