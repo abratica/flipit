@@ -1,200 +1,18 @@
 {
- "generated_at": "2026-11-29T18:07:16.758241+00:00",
- "date": "2026-11-29",
- "days_collected": 27,
+ "generated_at": "2026-11-30T22:52:31.237713+00:00",
+ "date": "2026-11-30",
+ "days_collected": 28,
  "breakeven_markup": 1.41,
  "tracking": {
-  "upcoming_shows": 42567,
-  "venues": 5204,
-  "artists": 14783,
-  "new_shows_today": 443,
-  "new_venues_today": 13,
+  "upcoming_shows": 42485,
+  "venues": 5221,
+  "artists": 14910,
+  "new_shows_today": 456,
+  "new_venues_today": 17,
   "shows_with_resale_data": 0,
   "completed_shows_scored": 0
  },
  "onsales_this_week": [
-  {
-   "show": "In The Round with Jeff Cohen, Jason Duke & friends; A benefit for the ARC",
-   "artist": "In The Round with Jeff Cohen & friends",
-   "venue": "The Bluebird Cafe",
-   "city": "Nashville",
-   "state": "TN",
-   "date": "2026-12-05",
-   "face_min": 33.27,
-   "url": "https://www.ticketweb.com/event/in-the-round-with-jeff-the-bluebird-cafe-tickets/14439964",
-   "onsale_at": "2026-11-30T14:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "In The Round with Brett Taylor, Will Anderson (of Parachute), Richie Sessions & Will Taylor (of Hovvdy)",
-   "artist": "In The Round with Brett Taylor, Will Anderson (of Parachute), Richie Sessions & Will Taylor (of Hovvdy)",
-   "venue": "The Bluebird Cafe",
-   "city": "Nashville",
-   "state": "TN",
-   "date": "2026-12-04",
-   "face_min": 27.63,
-   "url": "https://www.ticketweb.com/event/in-the-round-with-brett-the-bluebird-cafe-tickets/14439944",
-   "onsale_at": "2026-11-30T14:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Sunday Spotlight with Jesse Daniel; Presented by Southbound Tequila",
-   "artist": "Jesse Daniel",
-   "venue": "The Bluebird Cafe",
-   "city": "Nashville",
-   "state": "TN",
-   "date": "2026-12-06",
-   "face_min": 21.49,
-   "url": "https://www.ticketweb.com/event/sunday-spotlight-with-jesse-daniel-the-bluebird-cafe-tickets/14440144",
-   "onsale_at": "2026-11-30T14:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "In The Round with Caroline Watkins & friends",
-   "artist": "In The Round with Caroline Watkins & friends",
-   "venue": "The Bluebird Cafe",
-   "city": "Nashville",
-   "state": "TN",
-   "date": "2026-12-05",
-   "face_min": 21.49,
-   "url": "https://www.ticketweb.com/event/in-the-round-with-caroline-the-bluebird-cafe-tickets/14439954",
-   "onsale_at": "2026-11-30T14:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Writers Night hosted by Steve Goodie",
-   "artist": "Writers Night hosted by Steve Goodie",
-   "venue": "The Bluebird Cafe",
-   "city": "Nashville",
-   "state": "TN",
-   "date": "2026-12-06",
-   "face_min": 4.86,
-   "url": "https://www.ticketweb.com/event/writers-night-hosted-by-steve-the-bluebird-cafe-tickets/14440164",
-   "onsale_at": "2026-11-30T14:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 7.0
-  },
-  {
-   "show": "Pecos & The Rooftops",
-   "artist": "Pecos & The Rooftops",
-   "venue": "8 Seconds Saloon",
-   "city": "Indianapolis",
-   "state": "IN",
-   "date": "2027-03-13",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/pecos-the-rooftops-indianapolis-indiana-03-13-2027/event/05006578F3284A47",
-   "onsale_at": "2026-11-30T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "StevieMac: A Fleetwood Mac & Stevie Nicks Experience",
-   "artist": "StevieMac: A Fleetwood Mac & Stevie Nicks Experience",
-   "venue": "Milford Theater",
-   "city": "Milford",
-   "state": "PA",
-   "date": "2027-02-27",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/steviemac-a-fleetwood-mac-stevie-nicks-milford-pennsylvania-02-27-2027/event/0200656615C1B7D4",
-   "onsale_at": "2026-11-30T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Bobby Nsenga",
-   "artist": "Bobby Nsenga",
-   "venue": "Ophelia's Electric Soapbox",
-   "city": "Denver",
-   "state": "CO",
-   "date": "2027-01-29",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/bobby-nsenga-denver-colorado-01-29-2027/event/1E00657172891675",
-   "onsale_at": "2026-11-30T17:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "MJ LIVE  Michael Jackson Tribute Concert",
-   "artist": "MJ LIVE \u2013 Michael Jackson Tribute Concert",
-   "venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
-   "city": "Las Vegas",
-   "state": "NV",
-   "date": "2026-12-06",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/mj-live-michael-jackson-tribute-concert-las-vegas-nevada-12-06-2026/event/17006579DDBF49C8",
-   "onsale_at": "2026-11-30T17:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 193.0
-  },
-  {
-   "show": "Open Mic Performer Sign-Ups",
-   "artist": "Open Mic Performer Sign-Ups",
-   "venue": "The Bluebird Cafe",
-   "city": "Nashville",
-   "state": "TN",
-   "date": "2026-11-30",
-   "face_min": null,
-   "url": "https://www.ticketweb.com/event/open-mic-performer-sign-ups-the-bluebird-cafe-tickets/14380894",
-   "onsale_at": "2026-11-30T17:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 7.0
-  },
-  {
-   "show": "Come Together: The Beatles Concert Experience",
-   "artist": "Come Together: The Beatles Concert Experience",
-   "venue": "Chandler Center for the Arts",
-   "city": "Chandler",
-   "state": "AZ",
-   "date": "2027-04-30",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/come-together-the-beatles-concert-experience-chandler-arizona-04-30-2027/event/1900657CDA816023",
-   "onsale_at": "2026-11-30T17:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "The Wellermen",
-   "artist": "The Wellermen",
-   "venue": "Pappy & Harriet's",
-   "city": "Pioneertown",
-   "state": "CA",
-   "date": "2027-04-25",
-   "face_min": null,
-   "url": "https://www.ticketweb.com/event/the-wellermen-pappy-harriets-tickets/15057923",
-   "onsale_at": "2026-11-30T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 2.0
-  },
-  {
-   "show": "The Wellermen",
-   "artist": "The Wellermen",
-   "venue": "Showdown Saloon",
-   "city": "Portland",
-   "state": "OR",
-   "date": "2027-04-19",
-   "face_min": null,
-   "url": "https://www.ticketweb.com/event/the-wellermen-showdown-saloon-tickets/14454864",
-   "onsale_at": "2026-11-30T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "KaptureCon",
-   "artist": "KaptureCon",
-   "venue": "Warner Theatre",
-   "city": "Washington",
-   "state": "DC",
-   "date": "2027-05-29",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/kapturecon-washington-district-of-columbia-05-29-2027/event/150065748CC64755",
-   "onsale_at": "2026-11-30T22:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
   {
    "show": "Open Mic hosted by Barbara Cloyd",
    "artist": "Open Mic hosted by Barbara Cloyd",
@@ -235,17 +53,17 @@
    "city_dates": 1.0
   },
   {
-   "show": "Peter Mazza Trio",
-   "artist": "Peter Mazza Trio",
+   "show": "Marcus McLaurine Trio",
+   "artist": "Marcus McLaurine Trio",
    "venue": "Mezzrow",
    "city": "New York",
    "state": "NY",
-   "date": "2027-01-14",
+   "date": "2027-01-02",
    "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/peter-mazza-trio-mezzrow-tickets/14437664",
+   "url": "https://www.ticketweb.com/event/marcus-mclaurine-trio-mezzrow-tickets/14420924",
    "onsale_at": "2026-12-01T15:00:00Z",
    "spotify_followers": null,
-   "city_dates": 2.0
+   "city_dates": 4.0
   },
   {
    "show": "Danny Tobias Trio",
@@ -261,66 +79,66 @@
    "city_dates": 2.0
   },
   {
-   "show": "Eden Ladin Trio",
-   "artist": "Eden Ladin Trio",
+   "show": "Jeb Patton Trio",
+   "artist": "Jeb Patton Trio",
    "venue": "Mezzrow",
    "city": "New York",
    "state": "NY",
-   "date": "2027-01-08",
+   "date": "2027-01-21",
    "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/eden-ladin-trio-mezzrow-tickets/14430734",
-   "onsale_at": "2026-12-01T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 4.0
-  },
-  {
-   "show": "Dan Nimmer Trio",
-   "artist": "Dan Nimmer Trio",
-   "venue": "Mezzrow",
-   "city": "New York",
-   "state": "NY",
-   "date": "2027-01-08",
-   "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/dan-nimmer-trio-mezzrow-tickets/14430684",
-   "onsale_at": "2026-12-01T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 4.0
-  },
-  {
-   "show": "Jeremy Pelt Trio",
-   "artist": "Jeremy Pelt",
-   "venue": "Mezzrow",
-   "city": "New York",
-   "state": "NY",
-   "date": "2027-01-30",
-   "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/jeremy-pelt-trio-mezzrow-tickets/14442324",
-   "onsale_at": "2026-12-01T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 4.0
-  },
-  {
-   "show": "Kavita Shah Quartet",
-   "artist": "Kavita Shah Quartet",
-   "venue": "Mezzrow",
-   "city": "New York",
-   "state": "NY",
-   "date": "2027-01-31",
-   "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/kavita-shah-quartet-mezzrow-tickets/15068673",
+   "url": "https://www.ticketweb.com/event/jeb-patton-trio-mezzrow-tickets/14449844",
    "onsale_at": "2026-12-01T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 2.0
   },
   {
-   "show": "Kavita Shah Quartet",
-   "artist": "Kavita Shah Quartet",
+   "show": "\u00c1lvaro Torres Trio",
+   "artist": "\u00c1lvaro Torres Trio",
    "venue": "Mezzrow",
    "city": "New York",
    "state": "NY",
-   "date": "2027-01-31",
+   "date": "2027-01-21",
    "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/kavita-shah-quartet-mezzrow-tickets/15068683",
+   "url": "https://www.ticketweb.com/event/lvaro-torres-trio-mezzrow-tickets/15064553",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 2.0
+  },
+  {
+   "show": "Randy Ingram Trio",
+   "artist": "Randy Ingram Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-29",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/randy-ingram-trio-mezzrow-tickets/14442254",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 4.0
+  },
+  {
+   "show": "Uri Caine Trio",
+   "artist": "Uri Caine Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-23",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/uri-caine-trio-mezzrow-tickets/14442104",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 4.0
+  },
+  {
+   "show": "Camille Thurman Trio",
+   "artist": "Camille Thurman Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-17",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/camille-thurman-trio-mezzrow-tickets/15064503",
    "onsale_at": "2026-12-01T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 2.0
@@ -339,6 +157,97 @@
    "city_dates": 4.0
   },
   {
+   "show": "Felix Lemerle Trio",
+   "artist": "Felix Lemerle Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-13",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/felix-lemerle-trio-mezzrow-tickets/14437584",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 2.0
+  },
+  {
+   "show": "Marcus McLaurine Trio",
+   "artist": "Marcus McLaurine Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-01",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/marcus-mclaurine-trio-mezzrow-tickets/14420834",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 4.0
+  },
+  {
+   "show": "Felix Lemerle Trio",
+   "artist": "Felix Lemerle Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-13",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/felix-lemerle-trio-mezzrow-tickets/14437594",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 2.0
+  },
+  {
+   "show": "Michael Kanan Trio",
+   "artist": "Michael Kanan",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-19",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/michael-kanan-trio-mezzrow-tickets/15068643",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 6.0
+  },
+  {
+   "show": "Eden Ladin Trio",
+   "artist": "Eden Ladin Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-08",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/eden-ladin-trio-mezzrow-tickets/14430734",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 4.0
+  },
+  {
+   "show": "Peter Mazza Trio",
+   "artist": "Peter Mazza Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-14",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/peter-mazza-trio-mezzrow-tickets/14437664",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 2.0
+  },
+  {
+   "show": "Jeremy Pelt Trio",
+   "artist": "Jeremy Pelt",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-29",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/jeremy-pelt-trio-mezzrow-tickets/14442314",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 4.0
+  },
+  {
    "show": "Keith Brown Trio",
    "artist": "Keith Brown Trio",
    "venue": "Mezzrow",
@@ -347,19 +256,6 @@
    "date": "2027-01-16",
    "face_min": 43.7,
    "url": "https://www.ticketweb.com/event/keith-brown-trio-mezzrow-tickets/14437884",
-   "onsale_at": "2026-12-01T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 4.0
-  },
-  {
-   "show": "Randy Ingram Trio",
-   "artist": "Randy Ingram Trio",
-   "venue": "Mezzrow",
-   "city": "New York",
-   "state": "NY",
-   "date": "2027-01-30",
-   "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/randy-ingram-trio-mezzrow-tickets/14442264",
    "onsale_at": "2026-12-01T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 4.0
@@ -378,14 +274,53 @@
    "city_dates": 2.0
   },
   {
-   "show": "Soyoung Park Trio",
-   "artist": "Soyoung Park Trio",
+   "show": "Keith Brown Trio",
+   "artist": "Keith Brown Trio",
    "venue": "Mezzrow",
    "city": "New York",
    "state": "NY",
-   "date": "2027-01-13",
+   "date": "2027-01-15",
    "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/soyoung-park-trio-mezzrow-tickets/14437554",
+   "url": "https://www.ticketweb.com/event/keith-brown-trio-mezzrow-tickets/14437874",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 4.0
+  },
+  {
+   "show": "Eden Ladin Trio",
+   "artist": "Eden Ladin Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-09",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/eden-ladin-trio-mezzrow-tickets/14430744",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 4.0
+  },
+  {
+   "show": "Tal Cohen Trio",
+   "artist": "Tal Cohen Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-06",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/tal-cohen-trio-mezzrow-tickets/14427024",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 2.0
+  },
+  {
+   "show": "Tal Cohen Trio",
+   "artist": "Tal Cohen Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-06",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/tal-cohen-trio-mezzrow-tickets/14427014",
    "onsale_at": "2026-12-01T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 2.0
@@ -398,7 +333,72 @@
    "state": "NY",
    "date": "2027-01-24",
    "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/vicki-burns-trio-mezzrow-tickets/14449854",
+   "url": "https://www.ticketweb.com/event/vicki-burns-trio-mezzrow-tickets/14449864",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 2.0
+  },
+  {
+   "show": "Uri Caine Trio",
+   "artist": "Uri Caine Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-22",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/uri-caine-trio-mezzrow-tickets/14442094",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 4.0
+  },
+  {
+   "show": "Dan Nimmer Trio",
+   "artist": "Dan Nimmer Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-09",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/dan-nimmer-trio-mezzrow-tickets/14430714",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 4.0
+  },
+  {
+   "show": "Dan Nimmer Trio",
+   "artist": "Dan Nimmer Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-08",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/dan-nimmer-trio-mezzrow-tickets/14430704",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 4.0
+  },
+  {
+   "show": "Kavita Shah Quartet",
+   "artist": "Kavita Shah Quartet",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-31",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/kavita-shah-quartet-mezzrow-tickets/15068673",
+   "onsale_at": "2026-12-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 2.0
+  },
+  {
+   "show": "Greg Ruggiero Trio",
+   "artist": "Greg Ruggiero Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-01-28",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/greg-ruggiero-trio-mezzrow-tickets/15064603",
    "onsale_at": "2026-12-01T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 2.0
@@ -413,10 +413,10 @@
   "sources": {
    "ticketmaster": {
     "ok": true,
-    "calls": 181,
+    "calls": 177,
     "errors": 0,
     "last_error": null,
-    "events": 25603,
+    "events": 25607,
     "failed_states": [],
     "skipped_events": 0
    },
@@ -425,18 +425,18 @@
     "calls": 357,
     "errors": 0,
     "last_error": null,
-    "events": 32817,
+    "events": 32660,
     "failed_states": []
    }
   },
   "notes": [],
   "face_value_missing_pct": 78.3,
-  "match_rate_pct": 60.9,
-  "seatgeek_only_shows": 17216,
+  "match_rate_pct": 60.6,
+  "seatgeek_only_shows": 17140,
   "onsale_time_known_pct": 99.9,
-  "run_minutes": 7.2,
+  "run_minutes": 7.8,
   "seatgeek_status_values": {
-   "normal": 32817
+   "normal": 32660
   },
   "ok": true,
   "watchlist": {
@@ -447,7 +447,7 @@
   }
  },
  "stubhub": {
-  "days_checked": 10,
+  "days_checked": 11,
   "shows_with_prices": 61,
   "rising": [
    {
@@ -459,10 +459,10 @@
     "date": "2026-12-14",
     "first_day": "2026-11-20",
     "first_price": 172.0,
-    "latest_price": 1003.0,
-    "growth": 5.83,
-    "days": 4,
-    "cheapest_listings_gone_overnight": 1.0
+    "latest_price": 667.0,
+    "growth": 3.88,
+    "days": 5,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:G5viZ_plKWTt5",
@@ -475,8 +475,8 @@
     "first_price": 81.0,
     "latest_price": 193.0,
     "growth": 2.38,
-    "days": 10,
-    "cheapest_listings_gone_overnight": 0.25
+    "days": 11,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:vv177Z_4GkwLmmiX",
@@ -503,8 +503,8 @@
     "first_price": 142.0,
     "latest_price": 209.0,
     "growth": 1.47,
-    "days": 10,
-    "cheapest_listings_gone_overnight": 0.33
+    "days": 11,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:k7vGF_4nHl9NN",
@@ -515,10 +515,10 @@
     "date": "2027-03-13",
     "first_day": "2026-11-20",
     "first_price": 93.0,
-    "latest_price": 122.0,
-    "growth": 1.31,
-    "days": 10,
-    "cheapest_listings_gone_overnight": 0.25
+    "latest_price": 121.0,
+    "growth": 1.3,
+    "days": 11,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "tm:Z7r9jZ1AA7yJ3",
@@ -535,18 +535,18 @@
     "cheapest_listings_gone_overnight": 0.0
    },
    {
-    "show_id": "tm:vv177Z_pGklCqrW5",
-    "artist": "Moneybagg Yo",
-    "venue": "Memoire",
-    "city": "Everett",
-    "state": "MA",
-    "date": "2026-12-11",
+    "show_id": "tm:Z7r9jZ1AA7oZ9",
+    "artist": "Shane Smith and the Saints",
+    "venue": "Cain's Ballroom",
+    "city": "Tulsa",
+    "state": "OK",
+    "date": "2026-12-03",
     "first_day": "2026-11-20",
-    "first_price": 50.0,
-    "latest_price": 61.0,
-    "growth": 1.22,
-    "days": 10,
-    "cheapest_listings_gone_overnight": 0.25
+    "first_price": 61.0,
+    "latest_price": 69.0,
+    "growth": 1.13,
+    "days": 11,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "sg:18674837",
@@ -559,7 +559,7 @@
     "first_price": 331.0,
     "latest_price": 366.0,
     "growth": 1.11,
-    "days": 10,
+    "days": 11,
     "cheapest_listings_gone_overnight": 0.12
    },
    {
@@ -573,8 +573,22 @@
     "first_price": 208.0,
     "latest_price": 230.0,
     "growth": 1.11,
-    "days": 10,
+    "days": 11,
     "cheapest_listings_gone_overnight": 0.0
+   },
+   {
+    "show_id": "sg:18763089",
+    "artist": "Jon Pardi",
+    "venue": "The Truth",
+    "city": "Nashville",
+    "state": "TN",
+    "date": "2026-12-17",
+    "first_day": "2026-11-20",
+    "first_price": 82.0,
+    "latest_price": 90.0,
+    "growth": 1.1,
+    "days": 11,
+    "cheapest_listings_gone_overnight": 0.25
    },
    {
     "show_id": "sg:18389542",
@@ -587,8 +601,22 @@
     "first_price": 74.0,
     "latest_price": 80.0,
     "growth": 1.08,
-    "days": 10,
+    "days": 11,
     "cheapest_listings_gone_overnight": 0.12
+   },
+   {
+    "show_id": "tm:vvG1zZ_pUnmlds",
+    "artist": "Sasha Keable",
+    "venue": "Buckhead Theatre by SCANA Energy",
+    "city": "Atlanta",
+    "state": "GA",
+    "date": "2027-04-14",
+    "first_day": "2026-11-20",
+    "first_price": 151.0,
+    "latest_price": 160.0,
+    "growth": 1.06,
+    "days": 11,
+    "cheapest_listings_gone_overnight": 0.25
    },
    {
     "show_id": "sg:18263072",
@@ -601,8 +629,22 @@
     "first_price": 69.0,
     "latest_price": 72.0,
     "growth": 1.04,
-    "days": 4,
-    "cheapest_listings_gone_overnight": 0.25
+    "days": 5,
+    "cheapest_listings_gone_overnight": 0.0
+   },
+   {
+    "show_id": "tm:k7vGF_fSxRnwp",
+    "artist": "Zach Bryan",
+    "venue": "MetLife Stadium",
+    "city": "East Rutherford",
+    "state": "NJ",
+    "date": "2027-05-14",
+    "first_day": "2026-11-20",
+    "first_price": 95.0,
+    "latest_price": 97.0,
+    "growth": 1.02,
+    "days": 11,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "sg:18754928",
@@ -615,50 +657,8 @@
     "first_price": 162.0,
     "latest_price": 165.0,
     "growth": 1.02,
-    "days": 10,
-    "cheapest_listings_gone_overnight": 0.0
-   },
-   {
-    "show_id": "tm:k7vGF_fSxRnwp",
-    "artist": "Zach Bryan",
-    "venue": "MetLife Stadium",
-    "city": "East Rutherford",
-    "state": "NJ",
-    "date": "2027-05-14",
-    "first_day": "2026-11-20",
-    "first_price": 95.0,
-    "latest_price": 96.0,
-    "growth": 1.01,
-    "days": 10,
+    "days": 11,
     "cheapest_listings_gone_overnight": 0.12
-   },
-   {
-    "show_id": "sg:18760671",
-    "artist": "Deftones",
-    "venue": "Hollywood Bowl",
-    "city": "Hollywood",
-    "state": "CA",
-    "date": "2027-05-18",
-    "first_day": "2026-11-20",
-    "first_price": 111.0,
-    "latest_price": 112.0,
-    "growth": 1.01,
-    "days": 10,
-    "cheapest_listings_gone_overnight": 0.0
-   },
-   {
-    "show_id": "sg:18762264",
-    "artist": "Decadent 80s Dance Party",
-    "venue": "McMenamins Crystal Ballroom",
-    "city": "Portland",
-    "state": "OR",
-    "date": "2026-11-27",
-    "first_day": "2026-11-20",
-    "first_price": 20.0,
-    "latest_price": 20.0,
-    "growth": 1.0,
-    "days": 7,
-    "cheapest_listings_gone_overnight": 0.38
    }
   ],
   "falling": [
@@ -673,7 +673,7 @@
     "first_price": 176.0,
     "latest_price": 71.0,
     "growth": 0.4,
-    "days": 9,
+    "days": 10,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -701,7 +701,7 @@
     "first_price": 73.0,
     "latest_price": 49.0,
     "growth": 0.67,
-    "days": 10,
+    "days": 11,
     "cheapest_listings_gone_overnight": 0.12
    },
    {
@@ -713,24 +713,10 @@
     "date": "2026-12-05",
     "first_day": "2026-11-20",
     "first_price": 290.0,
-    "latest_price": 214.0,
-    "growth": 0.74,
-    "days": 10,
+    "latest_price": 220.0,
+    "growth": 0.76,
+    "days": 11,
     "cheapest_listings_gone_overnight": 1.0
-   },
-   {
-    "show_id": "tm:Z7r9jZ1AA7oZ9",
-    "artist": "Shane Smith and the Saints",
-    "venue": "Cain's Ballroom",
-    "city": "Tulsa",
-    "state": "OK",
-    "date": "2026-12-03",
-    "first_day": "2026-11-20",
-    "first_price": 61.0,
-    "latest_price": 45.0,
-    "growth": 0.74,
-    "days": 10,
-    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "tm:1AvfZ_pGkmH2D5-",
@@ -743,22 +729,8 @@
     "first_price": 81.0,
     "latest_price": 63.0,
     "growth": 0.78,
-    "days": 10,
-    "cheapest_listings_gone_overnight": 0.12
-   },
-   {
-    "show_id": "sg:18763089",
-    "artist": "Jon Pardi",
-    "venue": "The Truth",
-    "city": "Nashville",
-    "state": "TN",
-    "date": "2026-12-17",
-    "first_day": "2026-11-20",
-    "first_price": 82.0,
-    "latest_price": 66.0,
-    "growth": 0.8,
-    "days": 10,
-    "cheapest_listings_gone_overnight": 0.25
+    "days": 11,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "sg:18822736",
@@ -771,7 +743,7 @@
     "first_price": 70.0,
     "latest_price": 57.0,
     "growth": 0.81,
-    "days": 10,
+    "days": 11,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -785,7 +757,7 @@
     "first_price": 99.0,
     "latest_price": 85.0,
     "growth": 0.86,
-    "days": 10,
+    "days": 11,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -799,21 +771,40 @@
     "first_price": 138.0,
     "latest_price": 121.0,
     "growth": 0.88,
-    "days": 10,
-    "cheapest_listings_gone_overnight": 0.75
+    "days": 11,
+    "cheapest_listings_gone_overnight": 0.12
+   },
+   {
+    "show_id": "sg:18786528",
+    "artist": "Noga Erez",
+    "venue": "The Novo by Microsoft",
+    "city": "Los Angeles",
+    "state": "CA",
+    "date": "2027-03-12",
+    "first_day": "2026-11-20",
+    "first_price": 72.0,
+    "latest_price": 64.0,
+    "growth": 0.89,
+    "days": 11,
+    "cheapest_listings_gone_overnight": 0.25
+   },
+   {
+    "show_id": "tm:1AOZk4JGkeXPfxk",
+    "artist": "Tame Impala",
+    "venue": "BOK Center",
+    "city": "Tulsa",
+    "state": "OK",
+    "date": "2027-02-10",
+    "first_day": "2026-11-20",
+    "first_price": 91.0,
+    "latest_price": 82.0,
+    "growth": 0.9,
+    "days": 11,
+    "cheapest_listings_gone_overnight": 0.88
    }
   ]
  },
  "second_show_added": [
-  {
-   "artist": "Misery Signals",
-   "venue": "Midland Center For The Arts",
-   "city": "Midland",
-   "state": "MI",
-   "original_date": "2027-01-23",
-   "added_date": "2027-01-22",
-   "added_seen": "2026-11-29"
-  },
   {
    "artist": "Johnny Gill",
    "venue": "T-Mobile Arena",
@@ -821,7 +812,7 @@
    "state": "NV",
    "original_date": "2027-01-30",
    "added_date": "2027-02-05",
-   "added_seen": "2026-11-29"
+   "added_seen": "2026-11-30"
   },
   {
    "artist": "Johnnyswim",
@@ -830,6 +821,33 @@
    "state": "NC",
    "original_date": "2027-02-11",
    "added_date": "2027-02-04",
+   "added_seen": "2026-11-30"
+  },
+  {
+   "artist": "Finch",
+   "venue": "The Glass House - Pomona",
+   "city": "Pomona",
+   "state": "CA",
+   "original_date": "2027-02-26",
+   "added_date": "2027-03-06",
+   "added_seen": "2026-11-30"
+  },
+  {
+   "artist": "Harry Styles",
+   "venue": "Soldier Field",
+   "city": "Chicago",
+   "state": "IL",
+   "original_date": "2027-05-28",
+   "added_date": "2027-05-31",
+   "added_seen": "2026-11-30"
+  },
+  {
+   "artist": "Misery Signals",
+   "venue": "Midland Center For The Arts",
+   "city": "Midland",
+   "state": "MI",
+   "original_date": "2027-01-23",
+   "added_date": "2027-01-22",
    "added_seen": "2026-11-29"
   },
   {
@@ -1055,24 +1073,6 @@
    "state": "CT",
    "original_date": "2026-12-18",
    "added_date": "2026-12-19",
-   "added_seen": "2026-11-26"
-  },
-  {
-   "artist": "Trailer Trash",
-   "venue": "Turf Club - Saint Paul",
-   "city": "Saint Paul",
-   "state": "MN",
-   "original_date": "2026-12-18",
-   "added_date": "2026-12-19",
-   "added_seen": "2026-11-26"
-  },
-  {
-   "artist": "Jackie Evans",
-   "venue": "Seacoast Repertory Theatre",
-   "city": "Portsmouth",
-   "state": "NH",
-   "original_date": "2026-12-29",
-   "added_date": "2026-12-30",
    "added_seen": "2026-11-26"
   }
  ]

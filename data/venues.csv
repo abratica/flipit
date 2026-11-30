@@ -448,7 +448,7 @@ CA|freight and salvage,Freight & Salvage,Berkeley,CA,,2239,,,2026-11-02
 CA|fremont theater,Fremont Theater,San Luis Obispo,CA,ZFr9jZ1a1A,8103,,,2026-11-04
 CA|fremont theater san luis obispo,Fremont Theater - San Luis Obispo,San Luis Obispo,CA,,8103,,,2026-11-02
 CA|frontwave arena,Frontwave Arena,Oceanside,CA,Z7r9jZaAiI,1607898,7500,seatgeek,2026-11-02
-CA|fulton 55,Fulton 55,Fresno,CA,,6898,,,2026-11-02
+CA|fulton 55,Fulton 55,Fresno,CA,rZ7HnEZ17F_OA,6898,,,2026-11-02
 CA|gallagher square petco park,Gallagher Square at Petco Park,San Diego,CA,Z7r9jZa7dQ,,,,2026-11-07
 CA|gallo center for arts,Gallo Center for the Arts,Modesto,CA,ZFr9jZkAv6,50648,,,2026-11-07
 CA|gallo center for arts foster family theater,Gallo Center For The Arts - Foster Family Theatre,Modesto,CA,,60154,,,2026-11-02
@@ -492,6 +492,7 @@ CA|grove house,The Grove House,Mariposa,CA,,522398,,,2026-11-02
 CA|guild theater ca,The Guild Theatre - CA,Menlo Park,CA,Z7r9jZa7m7,521624,,,2026-11-02
 CA|guild theater sacramento,The Guild Theater - Sacramento,Sacramento,CA,,175852,,,2026-11-02
 CA|h and m landing,H&M Landing,San Diego,CA,KovZ917AVtE,1626397,,,2026-11-18
+CA|hacienda mexican grill,Hacienda Mexican Grill,Salinas,CA,rZ7HnEZ17qFAS,,,,2026-11-30
 CA|halcyon san francisco,Halcyon - San Francisco,San Francisco,CA,,419687,,,2026-11-19
 CA|hard rock sacramento,Hard Rock Live Sacramento,Wheatland,CA,KovZ917AESi,520124,,,2026-11-02
 CA|harlow s,Harlow's,Sacramento,CA,rZ7HnEZ178b8P,53582,,,2026-11-04
@@ -593,6 +594,7 @@ CA|mccallum theater,McCallum Theatre,Palm Desert,CA,ZFr9jZev7v,799,,,2026-11-07
 CA|mccallum theater palm desert,McCallum Theatre - Palm Desert,Palm Desert,CA,,799,,,2026-11-02
 CA|merced theater,Merced Theatre,Merced,CA,,76498,,,2026-11-02
 CA|merrow,The Merrow,San Diego,CA,,57365,,,2026-11-02
+CA|mezcal lounge,Mezcal Lounge,Fresno,CA,rZ7HnEZ17fb_4,,,,2026-11-30
 CA|mi hacienda,Mi Hacienda,Pico Rivera,CA,,49348,,,2026-11-22
 CA|mic drop comedy main stage san diego,Mic Drop Comedy - Main Stage - San Diego,San Diego,CA,,521235,,,2026-11-02
 CA|midway,The Midway,San Francisco,CA,Z7r9jZaddg,78766,,,2026-11-04
@@ -729,6 +731,7 @@ CA|roxy,The Roxy,West Hollywood,CA,,13132,,,2026-11-02
 CA|roxy theater ca,Roxy Theatre-CA,West Hollywood,CA,ZFr9jZeA6a,973,,,2026-11-02
 CA|royal exchange,The Royal Exchange,San Francisco,CA,,520060,,,2026-11-26
 CA|royce hall ucla,Royce Hall - UCLA,Los Angeles,CA,,1084,,,2026-11-05
+CA|ruby s nightclub,Ruby's Nightclub,Oxnard,CA,,65015,,,2026-11-30
 CA|ruth bancroft garden,The Ruth Bancroft Garden,Walnut Creek,CA,,13362,,,2026-11-19
 CA|ruth finley person theater luther burbank center,Ruth Finley Person Theater- Luther Burbank Center,Santa Rosa,CA,ZFr9jZAk6v,412,1612,seatgeek,2026-11-07
 CA|saban theater,Saban Theatre,Beverly Hills,CA,ZFr9jZea1v,4393,,,2026-11-02
@@ -849,6 +852,7 @@ CA|venue thunder valley casino resort,The Venue at Thunder Valley Casino Resort,
 CA|vermont hollywood,The Vermont Hollywood,Los Angeles,CA,,519888,,,2026-11-02
 CA|viejas arena aztec bowl,Viejas Arena at Aztec Bowl,San Diego,CA,,1328,12414,seatgeek,2026-11-02
 CA|viejas arena aztec bowl san diego state university,Viejas Arena at Aztec Bowl San Diego State University,San Diego,CA,KovZpZA6AEdA,1328,12414,seatgeek,2026-11-07
+CA|village church,The Village Church,Rancho Santa Fe,CA,,397177,,,2026-11-30
 CA|vina robles amphitheater,Vina Robles Amphitheatre,Paso Robles,CA,KovZpZA77elA,50641,,,2026-11-24
 CA|viper room,The Viper Room,West Hollywood,CA,rZ7HnEZaC3B,2298,250,seatgeek,2026-11-07
 CA|visalia fox theater,Visalia Fox Theatre,Visalia,CA,ZFr9jZAF7a,3231,,,2026-11-02
@@ -937,6 +941,7 @@ CO|goosetown tavern,Goosetown Tavern,Denver,CO,,80283,,,2026-11-26
 CO|gothic theater,Gothic Theatre,Englewood,CO,ZFr9jZdde7,828,,,2026-11-02
 CO|grand junction convention center,Grand Junction Convention Center,Grand Junction,CO,KovZpZA7I1EA,,,,2026-11-02
 CO|grizzly rose,Grizzly Rose,Denver,CO,rZ7HnEZ17uJbA,1318,,,2026-11-02
+CO|grizzly rose co,Grizzly Rose - CO,Denver,CO,Z6r9jZ6FFe,,,,2026-11-30
 CO|hi dive,Hi-Dive,Denver,CO,KovZpZAE7I1A,3364,,,2026-11-02
 CO|hi dive denver,Hi-Dive - Denver,Denver,CO,Z7r9jZadmE,,,,2026-11-02
 CO|holiday theater mca denver,Holiday Theater - MCA Denver,Denver,CO,Z7r9jZaAqy,444483,,,2026-11-02
@@ -1332,6 +1337,7 @@ FL|mattie kelly arts center,Mattie Kelly Arts Center,Niceville,FL,ZFr9jZaAF6,637
 FL|maxwell c king center for performing arts,Maxwell C. King Center for the Performing Arts,Melbourne,FL,Z6r9jZa6ke,152,,,2026-11-02
 FL|mccurdy s comedy theater,McCurdy's Comedy Theatre,Sarasota,FL,,24325,,,2026-11-02
 FL|miami airport convention center,Miami Airport Convention Center,Miami,FL,,66353,,,2026-11-27
+FL|miami beach,Miami Beach,Miami Beach,FL,,506110,,,2026-11-30
 FL|miami beach bandshell,Miami Beach Bandshell,Miami Beach,FL,Z7r9jZadAp,46127,,,2026-11-02
 FL|miami beach fl,"Miami Beach, FL",Miami Beach,FL,,477610,,,2026-11-19
 FL|miami improv comedy club and dinner theater,Miami Improv Comedy Club and Dinner Theater,Doral,FL,,297193,,,2026-11-02
@@ -1509,6 +1515,7 @@ GA|albany civic center,Albany Civic Center,Albany,GA,KovZpZAFFn7A,,,,2026-11-03
 GA|albany municipal auditorium,Albany Municipal Auditorium,Albany,GA,KovZpa4gme,6543,,,2026-11-02
 GA|ameris bank amphitheater,Ameris Bank Amphitheatre,Alpharetta,GA,KovZpZAFFdlA,390,,,2026-11-02
 GA|anderson music hall georgia mountain fairgrounds,Anderson Music Hall - Georgia Mountain Fairgrounds,Hiawassee,GA,ZFr9jZk166,1361,,,2026-11-02
+GA|arena southlake,Arena at Southlake,Morrow,GA,,1611587,,,2026-11-30
 GA|atlanta coliseum,Atlanta Coliseum,Duluth,GA,KovZpZAFF1lA,1507,,,2026-11-02
 GA|atlanta eagles arena,Atlanta Eagles Arena,Atlanta,GA,,1609555,,,2026-11-22
 GA|atlanta symphony hall,Atlanta Symphony Hall,Atlanta,GA,KovZpZAJedlA,1210,,,2026-11-02
@@ -1824,6 +1831,7 @@ IL|granada theater,Granada Theatre,Mt Vernon,IL,,499175,,,2026-11-19
 IL|hard rock rockford,Hard Rock Live Rockford,Rockford,IL,KovZ917ARFY,119836,,,2026-11-02
 IL|harris theater chicago,Harris Theater - Chicago,Chicago,IL,,4060,,,2026-11-02
 IL|harvest new beginnings,Harvest New Beginnings,Oswego,IL,,95973,,,2026-11-22
+IL|headquarters beercade,Headquarters Beercade,Chicago,IL,,218435,,,2026-11-30
 IL|hey nonny,Hey Nonny,Arlington Heights,IL,,464381,,,2026-11-19
 IL|hideout,The Hideout,Chicago,IL,,7854,,,2026-11-19
 IL|hollywood casino aurora,Hollywood Casino Aurora,Aurora,IL,KovZ917AV_p,35056,,,2026-11-20
@@ -1979,6 +1987,7 @@ IN|hobart art theater,Hobart Art Theatre,Hobart,IN,rZ7HnEZ173aaP,455377,,,2026-1
 IN|honeywell center,Honeywell Center,Wabash,IN,ZFr9jZk7vA,1811,,,2026-11-02
 IN|hoosier dome,Hoosier Dome,Indianapolis,IN,,15468,,,2026-11-02
 IN|howard l schrott center for arts,Howard L. Schrott Center for the Arts,Indianapolis,IN,KovZpZAJ6eAA,59272,,,2026-11-02
+IN|indiana state fairgrounds,Indiana State Fairgrounds,Indianapolis,IN,,460,,,2026-11-30
 IN|indiana university auditorium,Indiana University Auditorium,Bloomington,IN,KovZpZAFdIEA,1203,,,2026-11-02
 IN|indianapolis motor speedway,Indianapolis Motor Speedway,Indianapolis,IN,Z6r9jZFa7e,,,,2026-11-29
 IN|irving theater,Irving Theater,Indianapolis,IN,,6954,,,2026-11-26
@@ -2244,6 +2253,7 @@ MA|haymarket lounge city winery boston,The Haymarket Lounge at City Winery - Bos
 MA|iron horse,The Iron Horse,Northampton,MA,ZFr9jZkk1k,,,,2026-11-02
 MA|iron horse music hall,Iron Horse Music Hall,Northampton,MA,,2155,,,2026-11-02
 MA|isaac harris cary memorial hall,Isaac Harris Cary Memorial Hall,Lexington,MA,,58751,,,2026-11-02
+MA|jmac jean mcdonough arts center,JMAC - Jean McDonough Arts Center,Worcester,MA,,1609009,,,2026-11-30
 MA|jordan hall new england conservatory,Jordan Hall at New England Conservatory,Boston,MA,,4282,,,2026-11-02
 MA|larcom theater,Larcom Theatre,Beverly,MA,,58723,,,2026-11-02
 MA|laugh boston,Laugh Boston,Boston,MA,,57227,,,2026-11-26
@@ -3101,6 +3111,7 @@ NJ|wellmont theater,The Wellmont Theater,Montclair,NJ,KovZpZAJvIeA,734,2000,seat
 NJ|wildwoods convention center,Wildwoods Convention Center,Wildwood,NJ,KovZpaoU0e,2610,,,2026-11-02
 NJ|williams center,Williams Center,Rutherford,NJ,Z7r9jZaAzD,251121,,,2026-11-06
 NJ|williams center black box rutherford,Williams Center - Black Box - Rutherford,Rutherford,NJ,rZ7HnEZ17_SFS,1616537,,,2026-11-02
+NJ|williams center cinema underground rutherford,Williams Center - Cinema Underground - Rutherford,Rutherford,NJ,rZ7HnEZ17_VqS,,,,2026-11-30
 NJ|williams center cug cantina rutherford,Williams Center - CUG Cantina - Rutherford,Rutherford,NJ,rZ7HnEZ17jM4S,251121,,,2026-11-02
 NJ|williams center rivoli theater rutherford,Williams Center - Rivoli Theater - Rutherford,Rutherford,NJ,rZ7HnEZ17_Sad,,,,2026-11-02
 NJ|williams center spring hall rutherford,Williams Center - Spring Hall - Rutherford,Rutherford,NJ,rZ7HnEZ17_SaK,,,,2026-11-24
@@ -3319,6 +3330,7 @@ NY|boulton center for performing arts,Boulton Center for the Performing Arts,Bay
 NY|bowery ballroom,Bowery Ballroom,New York,NY,KovZpZA7dkJA,719,575,seatgeek,2026-11-02
 NY|bowery elecenteric,The Bowery Electric,New York,NY,,8564,,,2026-11-22
 NY|bowery palace,Bowery Palace,New York,NY,rZ7HnEZa9V3,1609756,,,2026-11-02
+NY|bric house,BRIC HOUSE,Brooklyn ,NY,KovZpZAEd7kA,,,,2026-11-30
 NY|broadway,The Broadway,Brooklyn,NY,rZ7HnEZ17r8AV,472626,,,2026-11-02
 NY|brooklyn bowl,Brooklyn Bowl,Brooklyn,NY,KovZpZAIetFA,3526,,,2026-11-02
 NY|brooklyn hangar,Brooklyn Hangar,Brooklyn,NY,,77990,,,2026-11-19
@@ -3482,6 +3494,7 @@ NY|patchogue theater,Patchogue Theater,Patchogue,NY,ZFr9jZ7a7e,1768,,,2026-11-02
 NY|photo city improv comedy and music venue,Photo City Improv Comedy and Music Venue,Rochester,NY,,467549,,,2026-11-02
 NY|pioneer works,Pioneer Works,Brooklyn,NY,,71344,,,2026-11-11
 NY|pocket jazz club,The Pocket Jazz Club,New York,NY,rZ7HnEZ17qeuS,,,,2026-11-18
+NY|point of bluff vineyards,Point of the Bluff Vineyards,Hammondsport,NY,,383264,,,2026-11-30
 NY|proctor s theater,Proctor's Theatre,Schenectady,NY,ZFr9jZdFF6,782,,,2026-11-02
 NY|proctors theater,Proctors Theatre,Schenectady,NY,KovZpaFxre,782,,,2026-11-02
 NY|public records,Public Records,Brooklyn,NY,,515818,,,2026-11-02
@@ -3581,6 +3594,7 @@ NY|waterman theater,Waterman Theatre,Rochester,NY,,219756,,,2026-11-02
 NY|watermark bar,Watermark Bar,New York,NY,,315121,,,2026-11-22
 NY|webster hall,Webster Hall,New York,NY,ZFr9jZ7v7k,463,2500,seatgeek,2026-11-02
 NY|west herr auditorium theater west herr performing arts center,West Herr Auditorium Theatre at West Herr Performing Arts Center,Rochester,NY,KovZpaowGe,1201,2421,seatgeek,2026-11-02
+NY|westchester county center,Westchester County Center,White Plains,NY,KovZpZAFdlAA,,,,2026-11-30
 NY|westcott theater syracuse,Westcott Theater - Syracuse,Syracuse,NY,,2149,700,seatgeek,2026-11-02
 NY|whbpac westhampton beach performing arts center,WHBPAC - Westhampton Beach Performing Arts Center,Westhampton Beach,NY,,272,,,2026-11-02
 NY|white plains performing arts center,White Plains Performing Arts Center,White Plains,NY,,51801,,,2026-11-26
@@ -4882,6 +4896,7 @@ VA|funny bone comedy club richmond,Funny Bone Comedy Club - Richmond,Richmond,VA
 VA|gallery 5,Gallery 5,Richmond,VA,,29641,,,2026-11-26
 VA|george mason center for arts,George Mason Center for the Arts,Fairfax,VA,ZFr9jZ6e17,3333,,,2026-11-02
 VA|great country farms,Great Country Farms,Bluemont,VA,,34126,,,2026-11-22
+VA|hampton roads convention center,Hampton Roads Convention Center,Hampton,VA,,7574,,,2026-11-30
 VA|hard rock bristol,Hard Rock Live Bristol,Bristol,VA,KovZ917ARpX,1608510,,,2026-11-02
 VA|harrison opera house,Harrison Opera House,Norfolk,VA,KovZpaogZe,1694,,,2026-11-02
 VA|harvester performance center,Harvester Performance Center,Rocky Mount,VA,Z7r9jZaeUE,516003,,,2026-11-02
@@ -4973,6 +4988,7 @@ WA|calvary chapel tri cities,Calvary Chapel Tri-Cities,Kennewick,WA,rZ7HnEZ17r4k
 WA|cannonball arts,Cannonball Arts,Seattle,WA,Z7r9jZakNb,1625532,,,2026-11-02
 WA|capitol theater olympia,Capitol Theater - Olympia,Olympia,WA,,12393,,,2026-11-14
 WA|cascades amphitheater,Cascades Amphitheater,Ridgefield,WA,KovZpZAJld6A,3062,,,2026-11-20
+WA|chameleon spokane,The Chameleon - Spokane,Spokane,WA,,1608872,,,2026-11-30
 WA|chop suey,Chop Suey,Seattle,WA,rZ7HnEZa7ck,1170,,,2026-11-02
 WA|climate pledge arena,Climate Pledge Arena,Seattle,WA,KovZ917Ahkk,176,15354,seatgeek,2026-11-02
 WA|clock out lounge,Clock-Out Lounge,Seattle,WA,rZ7HnEZ1734_P,451403,,,2026-11-02
@@ -5122,6 +5138,7 @@ WI|milwaukee repertory theater,Milwaukee Repertory Theater,Milwaukee,WI,,7644,,,
 WI|mineral point opera house,Mineral Point Opera House,Mineral Point,WI,,79111,,,2026-11-19
 WI|miramar theater,Miramar Theatre,Milwaukee,WI,ZFr9jZk7Av,1547,,,2026-11-02
 WI|mo s irish pub downtown,Mo's Irish Pub (Downtown),Milwaukee,WI,,141735,,,2026-11-02
+WI|mohican north star casino,Mohican North Star Casino,Bowler,WI,,49004,,,2026-11-30
 WI|oconomowoc arts center,Oconomowoc Arts Center,Oconomowoc,WI,,13638,,,2026-11-26
 WI|orpheum theater,Orpheum Theater,Madison,WI,KovZpZAalItA,1293,,,2026-11-02
 WI|oshkosh arena,Oshkosh Arena,Oshkosh,WI,KovZ917AxCG,437596,,,2026-11-17
