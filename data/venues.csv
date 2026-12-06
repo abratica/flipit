@@ -339,6 +339,7 @@ CA|cal state laxson auditorium,Cal State- Laxson Auditorium,Chico,CA,ZFr9jZkFdA,
 CA|cal state university northridge,Cal State University Northridge,Northridge,CA,,283866,,,2026-11-05
 CA|california automobile museum,California Automobile Museum,Sacramento,CA,,131554,,,2026-11-02
 CA|california center for arts escondido,California Center for the Arts - Escondido,Escondido,CA,,1772,,,2026-11-02
+CA|california exposition and state fair,California Exposition and State Fair,Sacramento,CA,,6099,,,2026-12-06
 CA|california museum,California Museum,Sacramento,CA,,1609465,,,2026-11-02
 CA|california state railroad museum,California State Railroad Museum,Sacramento,CA,,1609466,,,2026-11-02
 CA|california theater,California Theatre,San Jose,CA,KovZpZAa17EA,7594,,,2026-11-11
@@ -457,6 +458,7 @@ CA|felton music hall,Felton Music Hall,Felton,CA,Z7r9jZadDV,471731,,,2026-11-02
 CA|fillmore,The Fillmore,San Francisco,CA,KovZpZAE6eeA,324,1250,seatgeek,2026-11-04
 CA|fillmore san francisco,The Fillmore - San Francisco,San Francisco,CA,,324,1250,seatgeek,2026-11-02
 CA|first congregational church,First Congregational Church,Riverside,CA,,189147,,,2026-12-02
+CA|first presbyterian church,First Presbyterian Church,Santa Monica,CA,,61736,,,2026-12-06
 CA|first street pool and billiard parlor,First Street Pool and Billiard Parlor ,Los Angeles,CA,KovZpZAktaeA,,,,2026-11-07
 CA|fit social san diego,Fit Social - San Diego,San Diego,CA,,1609283,,,2026-11-07
 CA|folsom hotel saloon,Folsom Hotel Saloon,Folsom,CA,,444250,,,2026-11-02
@@ -806,7 +808,7 @@ CA|senator theater,Senator Theatre,Chico,CA,rZ7HnEZa7xu,795,,,2026-11-02
 CA|shadow ultra lounge,Shadow Ultra Lounge,Oakland,CA,,46686,,,2026-11-19
 CA|shelton theater,Shelton Theater,San Francisco,CA,,6945,,,2026-11-27
 CA|shoreline amphitheater,Shoreline Amphitheatre,Mountain View,CA,KovZpZA6ta1A,49,22000,seatgeek,2026-11-02
-CA|show agua caliente casino,The Show - Agua Caliente Casino,Rancho Mirage,CA,ZFr9jZ6k6a,,,,2026-11-07
+CA|show agua caliente casino,The Show - Agua Caliente Casino,Rancho Mirage,CA,ZFr9jZ6k6a,262,,,2026-11-07
 CA|show agua caliente casino rancho mirage,The Show at Agua Caliente Casino Rancho Mirage,Rancho Mirage,CA,KovZ917A2Af,262,,,2026-11-04
 CA|shrine auditorium ca,Shrine Auditorium-CA,Los Angeles,CA,ZFr9jZekAA,1869,6300,seatgeek,2026-11-07
 CA|shrine auditorium los angeles,Shrine Auditorium - Los Angeles,Los Angeles,CA,,1869,6300,seatgeek,2026-11-02
@@ -893,6 +895,7 @@ CA|ucsd mandeville auditorium,UCSD Mandeville Auditorium,La Jolla,CA,,13560,,,20
 CA|uniqlo field dodger stadium,UNIQLO Field at Dodger Stadium,Los Angeles,CA,,1,56000,seatgeek,2026-11-02
 CA|united theater on broadway,The United Theater on Broadway,Los Angeles,CA,ZFr9jZ1a16,57791,,,2026-11-02
 CA|uptown theater napa,Uptown Theatre Napa,Napa,CA,KovZpZAFktdA,2368,,,2026-11-02
+CA|vacaville performing arts theater,Vacaville Performing Arts Theatre,Vacaville,CA,,14662,,,2026-12-06
 CA|vatche and tamar manoukian performing arts center,Vatche and Tamar Manoukian Performing Arts Center,Pasadena,CA,,459656,,,2026-11-11
 CA|venice west,The Venice West,Venice,CA,Z7r9jZa7-r,519827,,,2026-11-03
 CA|ventura music hall,Ventura Music Hall,Ventura,CA,Z7r9jZa7OK,519849,,,2026-11-02
@@ -918,6 +921,7 @@ CA|wayfarer,The Wayfarer,Costa Mesa,CA,,66564,,,2026-11-26
 CA|weill hall green music center sonoma state university,Weill Hall at Green Music Center Sonoma State University,Rohnert Park,CA,,9860,,,2026-11-02
 CA|west end cultural centre oakland,West End Cultural Centre - Oakland,Oakland,CA,,445164,,,2026-11-27
 CA|whisky a go go,Whisky A Go Go,West Hollywood,CA,rZ7HnEZ17FaQ4,2477,,,2026-11-02
+CA|wild west social,Wild West Social,Winchester,CA,rZ7HnEZ17qard,,,,2026-12-06
 CA|william saroyan theater fresno convention and entertainment center,William Saroyan Theatre Fresno Convention & Entertainment Center,Fresno,CA,KovZpa3n3e,1469,,,2026-11-07
 CA|wilshire ebell theater,Wilshire Ebell Theatre,Los Angeles,CA,KovZpZA7v6tA,3798,,,2026-11-11
 CA|wiltern,The Wiltern,Los Angeles,CA,KovZpZAEAl6A,456,2400,seatgeek,2026-11-02
@@ -1207,6 +1211,7 @@ FL|au rene theater broward center,Au-Rene Theater at the Broward Center,Ft Laude
 FL|aventura arts and cultural center,Aventura Arts & Cultural Center,Aventura,FL,KovZpZAEvlAA,4481,,,2026-11-02
 FL|banyan,The Banyan Live,West Palm Beach,FL,Z7r9jZaAKW,1608228,,,2026-11-02
 FL|barbara b mann performing arts hall,Barbara B. Mann Performing Arts Hall,Fort Myers,FL,Z6r9jZ11ke,1356,,,2026-11-02
+FL|barn in sanford,The Barn in Sanford,Sanford,FL,,1958,,,2026-12-06
 FL|barnes and noble orlando,Barnes and Noble - Orlando,Orlando,FL,,522197,,,2026-11-19
 FL|bartow ford,Bartow Ford,Bartow,FL,,1609447,,,2026-11-07
 FL|bayboro brewing,Bayboro Brewing,St. Petersburg,FL,Z7r9jZaAI5,1608116,,,2026-11-20
@@ -3355,6 +3360,7 @@ NV|liv nightclub las vegas,LIV Nightclub Las Vegas,Las Vegas,NV,Z7r9jZaAKM,52234
 NV|m resort spa casino,M Resort Spa Casino,Henderson,NV,KovZpa30ne,525,,,2026-11-02
 NV|magicians room,The Magicians Room,Las Vegas,NV,,1609469,,,2026-11-19
 NV|mandalay bay,Mandalay Bay,Las Vegas,NV,,76046,,,2026-11-19
+NV|mandalay bay beach,Mandalay Bay Beach,Las Vegas,NV,,3745,,,2026-12-06
 NV|marquee nightclub and dayclub,Marquee Nightclub & Dayclub,Las Vegas,NV,Z7r9jZaeYn,11891,,,2026-11-02
 NV|mgm grand garden arena,MGM Grand Garden Arena,Las Vegas,NV,KovZpZAJFJaA,142,17157,seatgeek,2026-11-02
 NV|michelob ultra arena,Michelob ULTRA Arena,Las Vegas,NV,KovZpZAJadaA,2962,12000,seatgeek,2026-11-02
@@ -3691,6 +3697,7 @@ NY|stephen talkhouse amagansett,The Stephen Talkhouse - Amagansett,Amagansett,NY
 NY|stereo garden,Stereo Garden,Patchogue,NY,rZ7HnEZ17o4Q4,434625,,,2026-11-02
 NY|stern auditorium perelman stage carnegie hall,Stern Auditorium / Perelman Stage at Carnegie Hall,New York,NY,ZFr9jZ117e,774,,,2026-11-02
 NY|stone circle theater,Stone Circle Theatre,Queens,NY,,1607967,,,2026-11-02
+NY|strand book store new york,Strand Book Store - New York,New York,NY,,519687,,,2026-12-06
 NY|strand center for arts,Strand Center for the Arts,Plattsburgh,NY,,465719,,,2026-11-26
 NY|suffolk theater,The Suffolk Theater,Riverhead,NY,,42008,,,2026-11-02
 NY|sugar loaf performing arts center,Sugar Loaf Performing Arts Center,Chester,NY,,4003,,,2026-11-02
@@ -4088,6 +4095,7 @@ PA|bethany wesleyan church,Bethany Wesleyan Church,Cherryville,PA,rZ7HnEZ173K_P,
 PA|bethel park high school auditorium,Bethel Park High School Auditorium,Bethel Park,PA,,392584,,,2026-11-19
 PA|block harrah s philadelphia,THE BLOCK at Harrah's Philadelphia,Chester,PA,,1906,,,2026-11-02
 PA|bottlerocket social hall,Bottlerocket Social Hall,Pittsburgh,PA,,521665,,,2026-11-02
+PA|bristol riverside theater,Bristol Riverside Theatre,Bristol,PA,,45815,,,2026-12-06
 PA|brooklyn bowl philadelphia,Brooklyn Bowl Philadelphia,Philadelphia,PA,KovZ917AEtU,519644,,,2026-11-02
 PA|bryce jordan center,Bryce Jordan Center,University Park,PA,KovZpaoUze,108,15261,seatgeek,2026-11-04
 PA|byham theater,Byham Theater,Pittsburgh,PA,KovZpZA1kJlA,803,1300,seatgeek,2026-11-02
@@ -4110,6 +4118,7 @@ PA|colonial theater phoenixville,Colonial Theatre Phoenixville,Phoenixville,PA,Z
 PA|community arts center pa,Community Arts Center - PA,Williamsport,PA,ZFr9jZF7e1,2290,,,2026-11-02
 PA|crafthouse stage and grill,Crafthouse Stage & Grill,Pittsburgh,PA,,228237,,,2026-11-02
 PA|double tree hotel,Double Tree Hotel,Reading,PA,KovZpZAkv6IA,431900,,,2026-11-22
+PA|doubletree by hilton reading,Doubletree by Hilton Reading,Reading,PA,,244228,,,2026-12-06
 PA|eichelberger performing arts center,Eichelberger Performing Arts Center,Hanover,PA,,76955,,,2026-11-02
 PA|eisenhower auditorium,Eisenhower Auditorium,University Park,PA,,2577,,,2026-11-02
 PA|emmaus theater,Emmaus Theatre,Emmaus,PA,,1383090,,,2026-11-26
@@ -4355,6 +4364,7 @@ SC|riverfront park north charleston,Riverfront Park - North Charleston,North Cha
 SC|senate,The Senate,Columbia,SC,KovZ917AxrJ,449242,1200,seatgeek,2026-11-02
 SC|spartanburg memorial auditorium,Spartanburg Memorial Auditorium,Spartanburg,SC,KovZpZAEkAEA,4119,,,2026-11-02
 SC|sumter county patriot hall,Sumter County Patriot Hall,Sumter,SC,,467268,,,2026-11-19
+SC|theater of republic,Theatre of the Republic,Conway,SC,,184138,,,2026-12-06
 SC|township auditorium,Township Auditorium,Columbia,SC,KovZpZAEkkeA,2506,,,2026-11-02
 SC|trio,Trio,Charleston,SC,,32298,,,2026-11-02
 SC|unitarian church,The Unitarian Church,Charleston,SC,,148671,,,2026-11-19
@@ -4739,6 +4749,7 @@ TX|hole in wall,The Hole In the Wall,Austin,TX,,15419,,,2026-11-02
 TX|honky tonk texas,Honky Tonk Texas,Silsbee,TX,,56389,,,2026-12-03
 TX|hoot s pub,Hoot's Pub,Amarillo,TX,,74515,,,2026-11-02
 TX|hoots,Hoots,Burleson,TX,,165996,,,2026-11-09
+TX|hotel turkey,Hotel Turkey,Turkey,TX,,191030,,,2026-12-06
 TX|hotel vegas,HOTEL VEGAS,Austin,TX,,14047,,,2026-11-02
 TX|house of blues dallas,House of Blues Dallas ,Dallas,TX,KovZpZAEAF7A,564,1625,seatgeek,2026-11-02
 TX|house of blues houston,House of Blues Houston,Houston,TX,KovZpZAE6k1A,405,,,2026-11-02

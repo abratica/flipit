@@ -1,5 +1,4 @@
 show_id,artist,name,venue_name,city,state,date,time,reason,pool_size,sg_score_at_add,added
-tm:vvG1zZ_KwYl1sq,Lil Baby,Lil Baby: Fresh Prince of Atlanta Birthday Celebration,State Farm Arena,Atlanta,GA,2026-12-05,20:00:00,second_show,73,0.7144393533,2026-11-20
 sg:18494071,John Summit,JOHN SUMMIT - CTRL ESCAPE TOUR,Los Angeles Memorial Coliseum,Los Angeles,CA,2026-12-12,20:00:00,second_show,114,0.8138448789,2026-12-04
 tm:1AOZk4JGkeXPfxk,Tame Impala,Tame Impala - The Deadbeat Tour ,BOK Center,Tulsa,OK,2027-02-10,19:00:00,second_show,73,0.7002824215,2026-11-20
 tm:16dZZ_p3oG7m3PL,Feid,FEID - FERXXO - THE GREEN STAR Tour 2027,Barclays Center,Brooklyn,NY,2027-03-03,20:00:00,second_show,73,0.5951205217,2026-11-20
@@ -14,6 +13,7 @@ tm:Z7r9jZ1AA7_ae,Turnpike Troubadours,Turnpike Troubadours w/ Amble,Red Rocks Am
 tm:k7vGF_fSxRnwp,Zach Bryan,Zach Bryan,MetLife Stadium,East Rutherford,NJ,2027-05-14,19:00:00,second_show,73,0.6196133089,2026-11-20
 sg:18784656,Kingfishr,Kingfishr: Weight Of The Feather Tour 2027,Citizens House of Blues Boston,Boston,MA,2027-05-16,19:00:00,second_show,73,0.6213055354,2026-11-20
 sg:18760671,Deftones,Deftones - North American Tour 2027,Hollywood Bowl,Hollywood,CA,2027-05-18,19:00:00,second_show,73,0.6218107542,2026-11-20
+tm:vvG1zZ_3NnLpPu,Harry Styles,"Harry Styles: Together, Together",Mercedes-Benz Stadium,Atlanta,GA,2027-05-21,19:45:00,second_show,122,0.7667173902,2026-12-06
 tm:vvG1zZ_fQg7mxj,Lil Baby,Lil Baby: Fresh Prince of Atlanta Birthday Celebration,State Farm Arena,Atlanta,GA,2026-12-04,20:00:00,climber,2353,0.607403952,2026-11-20
 tm:vv177Z_pGklCqrW5,Moneybagg Yo,Moneybagg Yo,Memoire,Everett,MA,2026-12-11,22:00:00,climber,2353,0.3097388793,2026-11-20
 tm:Z7r9jZ1AA7UOY,Young the Giant,Young the Giant,McMenamins Crystal Ballroom,Portland,OR,2026-12-13,20:00:00,climber,2353,0.3865422964,2026-11-20
