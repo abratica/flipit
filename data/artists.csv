@@ -149,6 +149,7 @@ artist_key,name,spotify_id,spotify_name,spotify_followers,spotify_popularity,spo
 80s day disco 21,80s Day Disco - 21+,,,,,,,,not_found,2026-11-07,2026-11-13
 80s day disco 21 event,80s Day Disco (21+ event),,,,,,,,not_found,2026-11-09,2026-11-09
 80s night,80s Night,3S6MlihJhzok5jokmW0wM7,80s Night,,,,0.0,,ok,2026-11-19,2026-11-19
+80s prom,80s Prom,,,,,,,Z7r9jZa1d7,,2026-12-12,
 80s vs 90s dance party,80s vs 90s Dance Party,,,,,,0.0,,not_found,2026-11-06,2026-11-06
 80s vs 90s ugly sweater and speedo party,80s vs 90s: Ugly Sweater and Speedo Party,,,,,,0.0,,not_found,2026-11-02,2026-11-09
 82major,82MAJOR,1wDstpO8XQNU6GV0S92663,82MAJOR,,,,0.41,K8vZ917r1o0,ok,2026-11-02,2026-11-02
@@ -414,9 +415,10 @@ adam neely x lau noah,Adam Neely x Lau Noah,,,,,,,,not_found,2026-11-02,2026-11-
 adam pascal,Adam Pascal,0bvwPCit9Yh0yVdLKGnXRi,Adam Pascal,,,,0.36,,ok,2026-11-02,2026-11-05
 adam port,Adam Port,,,,,,0.48,,,2026-11-26,
 adam rogers quartet,Adam Rogers Quartet,,,,,,,K8vZ917uVzV,,2026-12-11,
-adam sellouk dvirnuns weska,"Adam Sellouk, DvirNuns, Weska",,,,,,,,,2026-12-08,
+adam sellouk dvirnuns weska,"Adam Sellouk, DvirNuns, Weska",,,,,,0.41,,,2026-12-08,
 adam stark and julian gray,Adam Stark & Julian Gray,,,,,,,,not_found,2026-11-02,2026-11-06
 adam weiner,Adam Weiner,,,,,,0.32,K8vZ917bda0,,2026-12-02,
+adams effect a tribute to bryan adams sicktight,"The Adams Effect: A Tribute To Bryan Adams, Sicktight",,,,,,,,,2026-12-12,
 adanna duru,Adanna Duru,3Ov1o1t4WuiZfVcU7rXG90,Adanna Duru,,,,0.27,K8vZ917hsK7,ok,2026-11-02,2026-11-08
 added color,Added Color,1aTnr4XWyegVTZf7kwjnot,Added Color,,,,0.22,Z7r9jZa8Lv,ok,2026-11-19,2026-11-20
 adderall xr,Adderall XR,5Xm83VHco4upg9btdwMvUp,Adderall XR,,,,,,ok,2026-11-02,2026-11-09
@@ -594,6 +596,7 @@ alex weitz quartet,Alex Weitz Quartet,,,,,,,,not_found,2026-11-03,2026-11-05
 alex weitz trio,Alex Weitz Trio,,,,,,,,,2026-11-02,
 alex white,Alex White,5MsRgRCwnEr9N7Ok9XeT1d,Alex White,,,,0.27,K8vZ917hc5f,ok,2026-11-02,2026-11-13
 alexander babu,Alexander Babu,0GgNTvvyJMhQDwbr7PUnRG,Alexander Babu,,,,,K8vZpZAJtFJk,ok,2026-11-20,2026-11-20
+alexander mccabe quartet,Alexander McCabe Quartet,,,,,,,,,2026-12-12,
 alexander star,Alexander Star,2Lnj9ABSs5vEboYzXCSpUA,Alexander Star,,,,0.35,,ok,2026-11-12,2026-11-15
 alexander zonjic,Alexander Zonjic,23TIk45a0EumQgVir5CgS7,Alexander Zonjic,,,,,K8vZ917u9NV,ok,2026-11-17,2026-11-17
 alexandra kay,Alexandra Kay,67ZcPnEGiAlCx2O3sQarWV,Alexandra Kay,,,,0.57,K8vZ917_rk0,ok,2026-11-02,2026-11-02
@@ -609,7 +612,7 @@ ali amran,Ali Amran,,,,,,0.3,,,2026-12-03,
 alice cooper,Alice Cooper,3EhbVgyfGd7HkpsagwL9GS,Alice Cooper,,,,0.5,K8vZ9171ulV,ok,2026-11-02,2026-11-02
 alice howe,Alice Howe,4G9FK6kbQ0hT2s7Cwoh9oO,Alice Howe,,,,0.0,,ok,2026-11-19,2026-11-19
 alice phoebe lou,Alice Phoebe Lou,,,,,,0.52,,,2026-11-24,
-alice smith,Alice Smith,4srikj7R58tanh2S0FpoVw,,,,,,K8vZ917C830,,2026-12-11,
+alice smith,Alice Smith,4srikj7R58tanh2S0FpoVw,,,,,0.34,K8vZ917C830,,2026-12-11,
 alicia maxwell project,Alicia Maxwell Project,4VPw6TbcgkVks5DbAHp4Xh,Alicia Maxwell Project,,,,0.24,K8vZ917qgR0,ok,2026-11-02,2026-11-06
 alicia villarreal,Alicia Villarreal,6Hf2g14O2TP25JUNZuvIgn,Alicia Villarreal,,,,0.43,K8vZ9175znf,ok,2026-11-02,2026-11-02
 alicia waller,Alicia Waller,3crWJgRVRq5e349jXzkTAA,Alicia Waller,,,,0.23,K8vZ917ruU0,ok,2026-11-02,2026-11-06
@@ -634,6 +637,7 @@ all h ours,All(H)Ours,,,,,,0.0,K8vZ917rAvV,,2026-12-09,
 all in music and arts festival,All IN Music & Arts Festival,,,,,,0.3,,,2026-11-02,
 all night boogie band w s g mt erebus,ALL NIGHT BOOGIE BAND w/s/g Mt Erebus,,,,,,,,not_found,2026-11-02,2026-11-11
 all night thing,All Night Thing,,,,,,,,not_found,2026-11-02,2026-11-11
+all out album release with not here album release,"ALL OUT - ALBUM RELEASE with Not Here (Album Release),",,,,,,,,,2026-12-12,
 all out war,All Out War,34jZDyPFvvXhL4YeBICAiV,All Out War,,,,,K8vZ9175-r0,ok,2026-11-02,2026-11-04
 all season brewing battle of bands,All Season Brewing Battle of the Bands,,,,,,,,,2026-11-04,
 all star purple party a prince tribute,All Star Purple Party - A Prince Tribute,,,,,,0.28,,,2026-11-10,
@@ -701,6 +705,7 @@ alvaro torres trio,Álvaro Torres Trio,,,,,,0.42,,,2026-11-22,
 alvin batiste birthday tribute with wess anderson quintet,Alvin Batiste Birthday Tribute with Wess Anderson Quintet,,,,,,,,not_found,2026-11-02,2026-11-04
 always jovi,Always Jovi,,,,,,0.0,,,2026-11-25,
 always loretta ultimate loretta lynn tribute,Always Loretta - The Ultimate Loretta Lynn Tribute,,,,,,0.3,K8vZ917hXUf,not_found,2026-11-02,2026-11-09
+always remain a valentine s evening with kalae kalena,Always Remain: A Valentine's Evening with Kalaʻe + Kalena,,,,,,,,,2026-12-12,
 aly and aj,Aly & AJ,5wugb0kaq0J6nyQ5Xgd17i,Aly & AJ,,,,,K8vZ9175gP0,ok,2026-11-02,2026-11-02
 alysha brilla,Alysha Brilla,72McluarQZqpzSS95goQ0Q,Alysha Brilla,,,,0.0,,ok,2026-11-19,2026-11-20
 alyson chayns,Alyson Chayns,,,,,,,K8vZ91787uf,,2026-12-09,
@@ -764,6 +769,7 @@ amped up party,AMPED UP PARTY ,,,,,,,,not_found,2026-11-10,2026-11-11
 ampfibians,The AmpFibians,395d8hFFFZBqb1Wydi3g1D,The Ampfibians,,,,,,ok,2026-11-02,2026-11-09
 amplify d,Amplify'd,,,,,,,,not_found,2026-11-02,2026-11-04
 amplify d los mambiseros dj elmstreet,"Amplify'd,  Los Mambiseros, DJ Elmstreet",,,,,,,,not_found,2026-11-12,2026-11-12
+amplify d series sagittarius rising w dj nomadik dj luna del flor,"The Amplify'd Series Presents: Sagittarius Rising w/ DJ Nomadik, DJ Luna Del Flor",,,,,,,,,2026-12-12,
 amplify nashville,Amplify Nashville,,,,,,,,not_found,2026-11-02,2026-11-06
 amtrac,Amtrac,3ifxHfYz2pqHku0bwx8H5J,Amtrac,,,,0.35,K8vZ9172eq0,ok,2026-11-02,2026-11-02
 amy ella a jazz tribute to amy winehouse and ella fitzgerald,Amy + Ella - A Live Jazz Tribute to Amy Winehouse and Ella Fitzgerald,,,,,,,,,2026-12-08,
@@ -1088,6 +1094,7 @@ aso s santa s most wanted studio b 18,ASO's Santa's Most Wanted at Studio B ( 18
 assembly of dust,Assembly of Dust,1dwRnam2taNMv8H3VR6isd,Assembly of Dust,,,,0.28,K8vZ917G_jV,ok,2026-11-02,2026-11-19
 assisted living,Assisted Living,,,,,,,,,2026-12-02,
 astral project record release party,Astral Project Record Release Party,,,,,,,,,2026-11-22,
+astro,Astro,,,,,,0.29,,,2026-12-12,
 asu kerr tuesday morning music and tea,ASU Kerr Tuesday Morning Music & Tea,,,,,,,K8vZ9179fF7,not_found,2026-11-02,2026-11-02
 asu maroon and gold bands,ASU Maroon and Gold Bands,,,,,,0.35,K8vZ917rJff,not_found,2026-11-02,2026-11-04
 asu wind ensemble,ASU Wind Ensemble,4OS3VB9Wb6QmWGbhqBh0vf,ASU Wind Ensemble,,,,,K8vZ917rJf0,ok,2026-11-02,2026-11-06
@@ -1505,6 +1512,7 @@ belfast cowboys,The Belfast Cowboys,,,,,,0.24,,,2026-12-04,
 belinda carlisle,Belinda Carlisle,7xkAwz0bQTGDSbkofyQt3U,Belinda Carlisle,,,,0.33,K8vZ9171u5f,ok,2026-11-02,2026-11-04
 bell biv devoe,Bell Biv Devoe,2zFZiWQJFFshzojycnXoTL,,,,,0.46,K8vZ9171aTf,,2026-11-02,
 bell bottom blues,Bell Bottom Blues,,,,,,,,not_found,2026-11-02,2026-11-11
+bell x1,Bell X1,,,,,,0.0,,,2026-12-12,
 bella cain,Bella Cain,,,,,,,,not_found,2026-11-02,2026-11-13
 bella cain performing,Bella Cain Performing Live,,,,,,0.0,,not_found,2026-11-02,2026-11-13
 bella kay,Bella Kay,4Z8MrrKMBHMPa8d04Ivur8,Bella Kay,,,,0.65,K8vZ917rxgf,ok,2026-11-11,2026-11-11
@@ -1703,6 +1711,7 @@ billy f gibbons and bfgs,Billy F. Gibbons and The BFGs,,,,,,0.58,,,2026-12-02,
 billy gibbons,Billy Gibbons,1N4QN8sLiXaeubfBHLdIXf,Billy Gibbons,,,,0.58,,ok,2026-11-02,2026-11-03
 billy gillies,Billy Gillies,,,,,,0.0,,,2026-11-22,
 billy gilman,Billy Gilman,6OqQbeNe7Pi7Zi7SNTi9ko,Billy Gilman,,,,0.29,,ok,2026-11-02,2026-11-16
+billy idol tears for fears smiths clash tributes totally 80 s uk,"Billy Idol, Tears for Fears, The Smiths, The Clash Tributes - Totally 80's UK",,,,,,,,,2026-12-12,
 billy iuso,Billy Iuso,2y2GDrJ10IXjf08XEls0zW,Billy Iuso,,,,0.4,K8vZ917GJ5V,ok,2026-11-02,2026-11-05
 billy joel 2 elton john featuring adam shapiro of billy nation and kenny metcalf,Billy Joel 2 Elton John Featuring Adam Shapiro of Billy Nation and Kenny Metcalf,,,,,,,,not_found,2026-11-07,2026-11-08
 billy joel band,The Billy Joel Band,,,,,,0.38,K8vZ917-JA0,not_found,2026-11-02,2026-11-11
@@ -1829,6 +1838,7 @@ blind pig naughty list rose st germaine 3 hardway supreme court rejects infrario
 blind staggers,The Blind Staggers,7efEu3MrJfBpxr7dw6qubL,Blind Staggers,,,,0.0,,ok,2026-11-19,2026-11-20
 blindspot,Blindspot,,,,,,0.36,,,2026-11-22,
 blindspot boyblue dig a revel kings and constables,Blindspot | Boyblue | Dig A Revel | Kings & Constables,,,,,,,,not_found,2026-11-02,2026-11-11
+blink 180 who with foo for all and semicharmed kinda guys,BLINK 180 WHO with Foo For All and Semicharmed Kinda Guys,,,,,,,,,2026-12-12,
 blink 180true,Blink-180TRUE,,,,,,0.34,,not_found,2026-11-02,2026-11-15
 blink 182 offspring third eye blind dave matthews band tributes 90 s mixtape,BLINK-182 + OFFSPRING + THIRD EYE BLIND + DAVE MATTHEWS BAND TRIBUTES... 90's MIXTAPE!,,,,,,,,,2026-11-22,
 blink fest blink 182 tribute,Blink Fest (Blink 182 Tribute),,,,,,0.0,,,2026-11-26,
@@ -2076,6 +2086,8 @@ boy 2000,boy 2000,352jxy0PhVlrH05EHE78LV,boy 2000,,,,0.3,K8vZpa8QAe,ok,2026-11-2
 boy band all stars,Boy Band All Stars,,,,,,0.32,K8vZpZAE1dJk,,2026-11-20,
 boy band night,The Boy Band Night,,,,,,0.0,K8vZ917KjsV,not_found,2026-11-02,2026-11-06
 boy band project,The Boy Band Project,4AJZYojOtLA7gxfHX42a15,The Boy Band Project,,,,0.28,,ok,2026-11-02,2026-11-04
+boy bandicoot maggie miles lace for leisure,"Boy Bandicoot, Maggie Miles, Lace for Leisure",,,,,,,,,2026-12-12,
+boy bandicoot maggie miles w pbaj,Boy Bandicoot/Maggie Miles w/ PBAJ,,,,,,,,,2026-12-12,
 boy detective w stop presses and prime directive,The Boy Detective w/ Stop the Presses & Prime Directive,,,,,,,,not_found,2026-11-10,2026-11-11
 boy george,Boy George,2BWfZGPtsjRlRp7JTDqI45,Boy George,,,,0.47,K8vZ9171Gq0,ok,2026-11-18,2026-11-18
 boy golden,Boy Golden,4oNZapwLKDfR92AX7LbRk1,Boy Golden,,,,0.29,Z7r9jZa8HK,ok,2026-11-02,2026-11-03
@@ -2209,7 +2221,7 @@ brian simontacchi sextet,Brian Simontacchi Sextet,,,,,,,,not_found,2026-11-02,20
 brian simpson,Brian Simpson,4uIdP3jwyR0xifCS2FYS3o,Brian Simpson,,,,,K8vZ917uljV,ok,2026-11-10,2026-11-11
 brian vander ark,Brian Vander Ark,1LFVx6wcr2zV8G0RqbW4jn,Brian Vander Ark,,,,0.36,,ok,2026-11-19,2026-11-20
 brice long,Brice Long,1qqc4FuGnFEc2McFkP0rfQ,,,,,,K8vZ9174e9V,,2026-11-20,
-brickhouse 70 s disco,Brickhouse - 70's Disco,,,,,,,,,2026-12-11,
+brickhouse 70 s disco,Brickhouse - 70's Disco,,,,,,0.0,,,2026-12-11,
 bricks in wall pink floyd tribute band,Bricks In The Wall - Pink Floyd Tribute Band,,,,,,0.3,,,2026-11-19,
 bricks pink floyd tribute band,Bricks - Pink Floyd Tribute Band,,,,,,0.31,,not_found,2026-11-19,2026-11-19
 bridge city sinners,The Bridge City Sinners,67koLjNJIwd3at8sM8EAkt,The Bridge City Sinners,,,,0.37,,ok,2026-11-02,2026-11-16
@@ -2476,6 +2488,7 @@ caleb tobocman trio,Caleb Tobocman Trio,,,,,,,,not_found,2026-11-07,2026-11-08
 caleb wheeler curtis undercurrents quintet,Caleb Wheeler Curtis Undercurrents Quintet,,,,,,,,,2026-11-26,
 calema,Calema,6PIIKavZx20FlVKyIvb4Um,Calema,,,,0.36,K8vZ917hAZf,ok,2026-11-02,2026-11-02
 calentano fest,Calentano Fest,,,,,,0.0,,not_found,2026-11-19,2026-11-20
+cali 90 s fest with sublime no doubt and green day tributes don t push just a girl and green today,"CALI 90'S FEST with SUBLIME, NO DOUBT and GREEN DAY Tributes DON'T PUSH, JUST A GIRL, and GREEN TODAY",,,,,,,,,2026-12-12,
 cali tucker,Cali Tucker,41uU9UyB58T5gwyC4YqE1y,Cali Tucker,,,,0.31,K8vZ917C3K0,ok,2026-11-02,2026-11-11
 calico,Calico,3KFhHUamOgIf6vtuh53jUL,calico,,,,,Z7r9jZaFQm,ok,2026-11-02,2026-11-13
 calidanza,Calidanza Presents,,,,,,0.34,,,2026-11-02,
@@ -2604,6 +2617,7 @@ carly pearce,Carly Pearce,,,,,,0.63,K8vZ9172_40,,2026-11-22,
 carly rae jepsen,Carly Rae Jepsen,6sFIWsNpZYqfjUpaCgueju,Carly Rae Jepsen,,,,0.53,K8vZ9172pOV,ok,2026-11-02,2026-11-02
 carly winter kadyn lilliana nora connor,Carly Winter / Kadyn Lilliana / Nora Connor,,,,,,,,,2026-11-20,
 carney,Carney,6gisBTxoF4CSmFlpiN5F75,Carney,,,,,K8vZ917uk_0,ok,2026-11-17,2026-11-17
+carnifex,Carnifex,,,,,,0.48,,,2026-12-12,
 carnivore a d,Carnivore A.D.,7Clan2VtR25BwXJiZJ0R1i,Carnivore A.D.,,,,0.26,K8vZ917pKHV,ok,2026-11-02,2026-11-11
 carnivore a d necrostalker karnage,"Carnivore A.D., Necrostalker, Karnage",,,,,,,,not_found,2026-11-02,2026-11-11
 carnivore a d necrostalker liquid damage,Carnivore A.D. / Necrostalker / Liquid Damage,,,,,,,,,2026-11-14,
@@ -2625,6 +2639,7 @@ carolyn leonhart,Carolyn Leonhart,5BhKVPtWam3VvRFBT47Sq5,Carolyn Leonhart,,,,,K8
 carolyn wonderland,Carolyn Wonderland,0XhsEmCqMW2k9yMl4o8t4n,Carolyn Wonderland,,,,0.22,K8vZ917Gsk0,ok,2026-11-02,2026-11-08
 carpenter brut,Carpenter Brut,1l2oLiukA9i5jEtIyNWIEP,,,,,0.51,K8vZ9174ZC0,,2026-12-08,
 carpenters legacy,Carpenters Legacy,7dInWZZF3YgfZd14KCEE6L,Carpenters Legacy,,,,,K8vZ917hYb0,ok,2026-11-02,2026-11-02
+carpenters once more,Carpenters Once More,,,,,,0.31,,,2026-12-12,
 carpenters songbook,The Carpenters Songbook,,,,,,0.31,,not_found,2026-11-02,2026-11-02
 carpenters songbook a celebration,The Carpenters Songbook - A Live Celebration,,,,,,0.31,K8vZ917OeHf,not_found,2026-11-02,2026-11-03
 carpenters songs stories,Carpenters: The Songs. The Stories,,,,,,,K8vZ917-Cwf,not_found,2026-11-02,2026-11-06
@@ -2632,6 +2647,7 @@ carpool,Carpool,1GfHrs9bbnqkN3ektKmGit,Carpool,,,,0.56,K8vZfZ7IvFk,ok,2026-11-19
 carpool tunnel,Carpool Tunnel,,,,,,0.21,,,2026-12-07,
 carr and company mystic mamba rat dreams,Carr And Company * Mystic Mamba * Rat Dreams,,,,,,,,not_found,2026-11-02,2026-11-12
 carrie marshall,Carrie Marshall,,,,,,0.27,,,2026-11-02,
+carrie newcomer,Carrie Newcomer,,,,,,0.21,,,2026-12-12,
 carrie zazz band,Carrie Zazz Band,50bIw2tiBppKp2Op9FfWfn,Carrie Zazz Band,,,,,,ok,2026-11-02,2026-11-11
 carriers,Carriers,03Y6dXzmx4DFtBblTZpAw4,Carriers,,,,,K8vZ917bsMf,ok,2026-11-02,2026-11-12
 carrion kids with m a t b w 9 and dj speedo,"Carrion Kids with M.A.T.B., W-9, and DJ Speedo",,,,,,,,,2026-12-11,
@@ -2805,6 +2821,7 @@ chase huna,Chase Huna,46Aq6cKQa8tV9bQgqyJQMb,Chase Huna,,,,0.26,K8vZ917_WG7,ok,2
 chase matthew,Chase Matthew,7HTLVyjNf0VRxfIgNcfRRH,Chase Matthew,,,,0.59,K8vZ917QKSV,ok,2026-11-02,2026-11-04
 chase petra,Chase Petra,1MTlhWSyxv11aeqREGEeb3,Chase Petra,,,,0.36,K8vZ917_qX0,ok,2026-11-02,2026-11-02
 chase rice,Chase Rice,6pBNfggcZZDCmb0p92OnGn,Chase Rice,,,,0.52,K8vZ917CK80,ok,2026-11-02,2026-11-11
+chaser,Chaser,,,,,,0.0,,,2026-12-12,
 chasewest,ChaseWest,4770WxUOyJMOJ1CHiZi2d6,ChaseWest,,,,0.6,,ok,2026-11-12,2026-11-13
 chasin u a morgan wallen tribute,Chasin’ U: a Morgan Wallen Tribute,,,,,,,,not_found,2026-11-07,2026-11-13
 chasing abbey,Chasing Abbey,6toMXnM9tcozz7OmgxWtZg,Chasing Abbey,,,,0.32,K8vZ917pZ37,ok,2026-11-02,2026-11-02
@@ -2885,6 +2902,7 @@ chiraq to c o,Chiraq to the C.O.,,,,,,,,,2026-11-22,
 chitlins shaelyn band,"The Chitlins, The Shaelyn Band",,,,,,,,not_found,2026-11-02,2026-11-02
 chloe agnew,Chloe Agnew,,,,,,0.0,,,2026-11-26,
 chloe dalzell manuel hodgson maya bhide,Chloe Dalzell | Manuel Hodgson | Maya Bhide,,,,,,,,,2026-11-02,
+chloe foston s carpenters tribute,Chloe Foston's Carpenters Tribute,,,,,,0.28,,,2026-12-12,
 chloe kimes,Chloe Kimes,5klNuPlHTJJE906E5JRCvI,Chloe Kimes,,,,0.35,,ok,2026-11-03,2026-11-05
 chloe kimes daredevil tour,Chloe Kimes The Daredevil Tour,,,,,,,,not_found,2026-11-07,2026-11-12
 chloe scarlett quib cutspace june and her band,"Chloe Scarlett, $quib, .cutspace, June & Her Band",,,,,,,,,2026-12-08,
@@ -2906,6 +2924,7 @@ chris big dog davis,"Chris ""Big Dog"" Davis",,,,,,0.26,K8vZ917_FA0,,2026-11-22,
 chris botti,Chris Botti,3eFo5fMv53RYZBYlvT5Z6a,Chris Botti,,,,0.36,K8vZ9171yZ7,ok,2026-11-02,2026-11-02
 chris brown,Chris Brown,7bXgB6jMjp9ATFy66eO08Z,,,,,0.79,K8vZ9175MQf,,2026-11-04,
 chris byars quartet,Chris Byars Quartet,,,,,,,,,2026-12-03,
+chris byars quintet,Chris Byars Quintet,,,,,,,,,2026-12-12,
 chris cagle,Chris Cagle,1zhIzONVRlTfD1VQRauHMl,Chris Cagle,,,,0.38,K8vZ9171Bjf,ok,2026-11-02,2026-11-04
 chris cain,Chris Cain,,,,,,0.0,,,2026-12-06,
 chris casello trio,Chris Casello Trio,,,,,,,,not_found,2026-11-02,2026-11-09
@@ -3408,6 +3427,7 @@ count basie center gospel choir voices for centennial celebration,Count Basie Ce
 count basie orchestra,Count Basie Orchestra,2Hn9fch2OLB5jZuEAVjTCe,Count Basie Orchestra,,,,0.31,,ok,2026-11-02,2026-11-04
 countdown kickback new year s eve with cecily wilborn,Countdown Kickback: New Year's Eve with Cecily Wilborn,,,,,,,,not_found,2026-11-02,2026-11-05
 countdown new years eve,Countdown New Years Eve,,,,,,0.44,,not_found,2026-11-02,2026-11-17
+countdown nye,Countdown NYE,,,,,,0.46,,,2026-12-12,
 countdown to ecstasy,Countdown To Ecstasy,,,,,,0.33,Z7r9jZa1zc,,2026-11-25,
 countdown to ecstasy steely dan tribute,Countdown to Ecstasy - Steely Dan Tribute,,,,,,0.0,,not_found,2026-11-19,2026-11-19
 countess luann de lesseps,Countess Luann de Lesseps,,,,,,0.32,,not_found,2026-11-02,2026-11-03
@@ -3433,6 +3453,7 @@ country nite,Country Nite!,,,,,,,,,2026-11-23,
 country nite featuring jj rupp matt oakley and jess antonette t,Country Nite featuring *JJ Rupp* Matt Oakley* and Jess Antonette At T,,,,,,,,,2026-12-09,
 country nite only nashville artist based country cover band perf,Country Nite *The Only Nashville Artist Based Country Cover Band* Perf,,,,,,,,,2026-11-02,
 country queens tributes to ella langley miranda lambert lainey wilson,"Country Queens - Tributes to Ella Langley, Miranda Lambert, Lainey Wilson",,,,,,,,,2026-12-11,
+country superstar pam tillis,Country Superstar Pam Tillis,,,,,,,,,2026-12-12,
 country thunder,Country Thunder,,,,,,0.42,K8vZ9174X2f,not_found,2026-11-02,2026-11-03
 countryoke with dj ryan,COUNTRYOKE WITH DJ RYAN,,,,,,,,not_found,2026-11-02,2026-11-04
 couples therapy,Couples Therapy,3VPzVsvUiCIRIz70rw5IuE,Couples Therapy,,,,,K8vZ917qVuf,ok,2026-11-02,2026-11-05
@@ -4332,6 +4353,7 @@ dj dave,DJ_Dave,78ZgfyDjF59qBIWrGHRdme,DJ_Dave,,,,0.43,K8vZ917rUbf,ok,2026-11-02
 dj diesel,DJ Diesel,,,,,,0.54,,,2026-11-22,
 dj e rock,DJ E-Rock,0Xd83dwwJ6BuRLMaVA6QkC,Dj E-Rock,,,,0.33,,ok,2026-11-02,2026-11-15
 dj epic,DJ Epic,6SvF14cIXfW8fIerxHwdc4,DJ EPIC,,,,,,ok,2026-11-16,2026-11-16
+dj ez,DJ EZ,,,,,,0.0,,,2026-12-12,
 dj fallout,DJ Fallout,,,,,,0.0,,not_found,2026-11-17,2026-11-17
 dj five,DJ Five,,,,,,0.3,,,2026-12-04,
 dj franzen,DJ Franzen,,,,,,0.32,,not_found,2026-11-02,2026-11-05
@@ -4609,6 +4631,8 @@ drew copeland,Drew Copeland,,,,,,0.0,,,2026-11-26,
 drew eckmann album listening party,Drew Eckmann Album Listening Party,,,,,,,,,2026-12-02,
 drew greens emc,Drew Greens EMC,6RzJ4hTnCTonPDpbilDKHi,Drew Greens EmC,,,,0.43,K8vZ917-HZ0,ok,2026-11-02,2026-11-13
 drew holcomb,Drew Holcomb,,,,,,0.43,,,2026-11-22,
+drew kennedy,Drew Kennedy,,,,,,0.22,,,2026-12-12,
+drew lowe group,Drew Lowe Group,,,,,,,,,2026-12-12,
 drew petersen,Drew Petersen,,,,,,0.0,,,2026-12-09,
 drezo,DREZO,,,,,,0.33,,,2026-11-19,
 drifters,The Drifters,1FqqOl9itIUpXr4jZPIVoT,The Drifters,,,,0.32,,ok,2026-11-02,2026-11-03
@@ -4831,7 +4855,7 @@ eden s blessing with hiding in walls idle moves and sevenstone,"Eden's Blessing 
 eden s blessing with no rum,Eden's Blessing with No Rum,,,,,,,,not_found,2026-11-20,2026-11-20
 eden s blessing with no rum and gatorbaby,Eden's Blessing with No Rum and GatorBaby,,,,,,,,,2026-11-27,
 edgar alejandro,Edgar Alejandro,2bCTVmSdXV1fwUmt2qpkri,Edgar Alejandro,,,,0.33,K8vZ917qF1f,ok,2026-11-02,2026-11-03
-edgar barrera,Edgar Barrera,,,,,,,K8vZ917NdXV,,2026-12-11,
+edgar barrera,Edgar Barrera,,,,,,0.0,K8vZ917NdXV,,2026-12-11,
 edgar meyer,Edgar Meyer,7jkhwa4XMe9XSt1r0AWNqD,Edgar Meyer,,,,0.29,,ok,2026-11-19,2026-11-20
 edgardo nunez,Edgardo Nuñez,0mA4dkNGiN4fqTBi2SLlAv,Edgardo Nuñez,,,,0.61,K8vZ917QzG7,ok,2026-11-02,2026-11-04
 edgewater and feds,Edgewater & The Feds,,,,,,0.31,,not_found,2026-11-02,2026-11-16
@@ -4895,6 +4919,7 @@ elder,Elder,1687IqXRdWmbRshgn194tT,Elder,,,,0.48,K8vZ91722B7,ok,2026-11-03,2026-
 elderbrook,Elderbrook,2vf4pRsEY6LpL5tKmqWb64,Elderbrook,,,,0.44,K8vZ917KzlV,ok,2026-11-02,2026-11-02
 elders,The Elders,1vV4PNRH6SBycDRxAz4YXt,The Elders,,,,0.32,K8vZ917Gmk0,ok,2026-11-02,2026-11-12
 eldon,ELDON,04GW9HXt9A5aPSNIVBf6m4,eldon,,,,0.28,K8vZ917hZP7,ok,2026-11-02,2026-11-04
+eldridge gravy and court supreme,Eldridge Gravy & The Court Supreme,,,,,,0.3,,,2026-12-12,
 ele yan,Ele Yan,,,,,,0.35,K8vZ917LrU7,not_found,2026-11-02,2026-11-04
 elecenteric avenue,Electric Avenue,4zZltZN52KGWA53x8ILybr,Electric Avenue,,,,0.33,Z7r9jZa19c,ok,2026-11-02,2026-11-05
 elecenteric avenue 80 s mtv experience,Electric Avenue - The 80's MTV Experience,,,,,,0.33,K8vZ917b2jf,not_found,2026-11-02,2026-11-04
@@ -5338,6 +5363,7 @@ fascination street,Fascination Street,6CgMKcF3O23DaqIWZaK3ri,Fascination Street,
 fashawn,Fashawn,6sDyTDjzGxcvyhLn5x9RyY,,,,,0.0,K8vZ917uDlV,,2026-11-24,
 fashion killer dance party,FASHION KILLER DANCE PARTY,,,,,,,,not_found,2026-11-13,2026-11-13
 fast fashion depeche mode experience,Fast Fashion - The Depeche Mode Experience,,,,,,0.0,,not_found,2026-11-19,2026-11-20
+fast five,Fast Five,,,,,,0.24,,,2026-12-12,
 fast times,Fast Times,,,,,,0.28,K8vZ9173mrV,,2026-12-02,
 fastball,Fastball,7FtVJzRtpQpU61nBwB7cKN,Fastball,,,,0.44,K8vZ91719w7,ok,2026-11-02,2026-11-05
 faster pussycat,Faster Pussycat,1FwGBBwUviGVIeDIByO7u7,Faster Pussycat,,,,0.34,K8vZ9171C5f,ok,2026-11-02,2026-11-08
@@ -5348,7 +5374,7 @@ father frank and under canopy,Father Frank & Under The Canopy,,,,,,,,,2026-11-02
 father john misty,Father John Misty,2kGBy2WHvF0VdZyqiVCkDT,Father John Misty,,,,0.49,K8vZ9172jSV,ok,2026-11-02,2026-11-03
 father of peace,Father of Peace,27nYMwQ6QyHV76mzwXarkO,Father Of Peace,,,,0.39,K8vZ917OAQf,ok,2026-11-02,2026-11-02
 father of peace year of madness and mystery century tour,FATHER OF PEACE - THE YEAR OF MADNESS & THE MYSTERY CENTURY TOUR,,,,,,,,not_found,2026-11-02,2026-11-08
-fatima hajji,Fatima Hajji,,,,,,0.46,,,2026-12-04,
+fatima hajji,Fatima Hajji,,,,,,0.46,Z7r9jZaoCX,,2026-12-04,
 fatt smaxk,Fatt Smaxk,0RRUXaSteOOZzo5gMCAeuX,Fatt Smaxk,,,,,K8vZ917OXfV,ok,2026-11-07,2026-11-08
 faun,Faun,2wPOgnQ6eW3X73uIJZ4YFE,Faun,,,,0.28,K8vZ917GCQV,ok,2026-11-02,2026-11-02
 fausto leali,Fausto Leali,1O60mnSM6G8r2Reuw5jTgk,Fausto Leali,,,,,K8vZ9173gt7,ok,2026-11-02,2026-11-11
@@ -5557,6 +5583,7 @@ flower face,Flower Face,0sYlth2PW1zWJMEU2vCukz,Flower Face,,,,0.26,K8vZ917QfIV,o
 floyd america s pink floyd experience,Floyd Live - America's Pink Floyd Experience,,,,,,,,not_found,2026-11-02,2026-11-13
 floyd nation,Floyd Nation,0QyuViVYHRZ1wMucU8eXda,Floyd Nation,,,,0.3,K8vZ917Qxk7,ok,2026-11-02,2026-11-03
 floyds row,Floyds Row,3FqD8Y4MuYGa2LcNVN8MhR,Floyds Row,,,,0.25,K8vZpZAklkvk,ok,2026-11-02,2026-11-06
+flozone,Flozone,,,,,,0.44,,,2026-12-12,
 fluff and gravy holiday party,Fluff and Gravy Holiday Party,,,,,,0.0,,,2026-11-24,
 fluff and gravy records 15th anniversary celebration night two featuring alela diane anna tivel and more,"Fluff and Gravy Records 15th Anniversary Celebration Night Two featuring Alela Diane, Anna Tivel, and more",,,,,,,,,2026-12-10,
 fluff and gravy records 15th anniversary night 1,FLUFF & GRAVY RECORDS 15TH ANNIVERSARY ~ NIGHT 1,,,,,,,,not_found,2026-11-02,2026-11-12
@@ -5624,7 +5651,7 @@ forbidden kingdom music festival,Forbidden Kingdom Music Festival,4L3rVAQC54Fh7m
 force fields music festival,Force Fields Music Festival,,,,,,0.42,,,2026-12-03,
 foreign hands,Foreign Hands,09RKiiT2NAJ7qYoAGOYu9w,Foreign Hands,,,,0.31,,ok,2026-11-19,2026-11-19
 foreign journey tribute to foreigner and journey,Foreign Journey - Tribute to Foreigner and Journey,,,,,,0.34,,not_found,2026-11-19,2026-11-19
-foreign journey ultimate foreigner journey tribute,Foreign Journey - The Ultimate Foreigner-journey Tribute,,,,,,,,,2026-12-11,
+foreign journey ultimate foreigner journey tribute,Foreign Journey - The Ultimate Foreigner-journey Tribute,,,,,,0.32,,,2026-12-11,
 foreigner,Foreigner,6IRouO5mvvfcyxtPDKMYFN,Foreigner,,,,0.52,K8vZ9171CG7,ok,2026-11-02,2026-11-02
 foreigners journey with rudy cardenas,Foreigners Journey with Rudy Cardenas,,,,,,0.3,K8vZ917KyQ0,,2026-11-20,
 forest bailey,Forest Bailey,,,,,,0.0,,,2026-12-09,
@@ -5710,6 +5737,7 @@ frank catalano quintet feat randy brecker,Frank Catalano Quintet feat. Randy Bre
 frank foster,Frank Foster,77GSkIzDaduRlIbNjlvefc,Frank Foster,,,,0.33,K8vZ91723C0,ok,2026-11-02,2026-11-03
 frank hurricane,Frank Hurricane,,,,,,,K8vZ917LkT7,,2026-12-09,
 frank lacy quartet,Frank Lacy Quartet,,,,,,,,,2026-12-05,
+frank lacy quintet,Frank Lacy Quintet,,,,,,,,,2026-12-12,
 frank mccomb,Frank McComb,0wbDq3eOvenJ6l0gYhUNqt,,,,,,K8vZ9175Uhf,,2026-11-27,
 frank reyes,Frank Reyes,4vQV1LCGBdYAt5rIIPjSFZ,Frank Reyes,,,,0.39,K8vZ917uZqf,ok,2026-11-02,2026-11-09
 frank santorelli,Frank Santorelli,,,,,,,K8vZ917GJ8V,not_found,2026-11-11,2026-11-13
@@ -5779,6 +5807,7 @@ free show cloud types tombstones in their eyes cielo drive,FREE SHOW: CLOUD TYPE
 free show colin aberdeen,FREE SHOW - Colin Aberdeen,,,,,,,,not_found,2026-11-12,2026-11-12
 free show coyote aguilar sympathy of all things fae,FREE SHOW: COYOTE AGUILAR / THE SYMPATHY OF ALL THINGS / FAE,,,,,,,,,2026-11-29,
 free show flood in library black empathy rage below necroticism,FREE SHOW: FLOOD IN THE LIBRARY / BLACK EMPATHY / THE RAGE BELOW / NECROTICISM,,,,,,,,not_found,2026-11-18,2026-11-18
+free show flood in library violent offender legions formido,FREE SHOW: FLOOD IN THE LIBRARY / VIOLENT OFFENDER / LEGIONS / FORMIDO,,,,,,,,,2026-12-12,
 free show funk disco and freestyle dj night,"FREE SHOW: FUNK, DISCO & FREESTYLE DJ NIGHT",,,,,,,,not_found,2026-11-07,2026-11-08
 free show glass generation get well semi auto suburban burnouts,FREE SHOW: GLASS GENERATION / GET WELL / SEMI AUTO / SUBURBAN BURNOUTS,,,,,,,,not_found,2026-11-07,2026-11-08
 free show heavy temple boozewa mercury transfer,FREE SHOW: HEAVY TEMPLE / BOOZEWA / MERCURY TRANSFER,,,,,,,,,2026-12-11,
@@ -5983,6 +6012,7 @@ garth guy,Garth Guy,,,,,,0.43,K8vZ917C_D0,,2026-11-20,
 garth guy garth brooks tribute,The Garth Guy- Garth Brooks Tribute,,,,,,0.0,,not_found,2026-11-19,2026-11-20
 garth tribute to garth brooks,GARTH LIVE! - Tribute to Garth Brooks,,,,,,0.31,K8vZ917b6df,not_found,2026-11-02,2026-11-04
 gary allan,Gary Allan,37W8SKV5Vc8lcGtdyWCA5m,Gary Allan,,,,0.52,K8vZ9171bnf,ok,2026-11-02,2026-11-02
+gary clark jr,Gary Clark Jr.,01aC2ikO4Xgb2LUpf9JfKp,,,,,,K8vZ917Cpd0,,2026-12-12,
 gary ho ho hoey s rockin holiday show,Gary Ho Ho Hoey's Rockin' Holiday Show,,,,,,,,not_found,2026-11-07,2026-11-08
 gary hoey,Gary Hoey,1so07AHiowjXxc3KVUqp76,Gary Hoey,,,,0.25,K8vZ9171cyf,ok,2026-11-02,2026-11-03
 gary levox,Gary LeVox,6daR4Ec3o6K4VJnRcPM6w6,Gary LeVox,,,,0.59,K8vZ917_rt0,ok,2026-11-02,2026-11-12
@@ -6055,6 +6085,7 @@ geoffrey keezer,Geoffrey Keezer,6blxY1iqiaDxSkZ1OGPUZ7,Geoffrey Keezer,,,,,K8vZ9
 geordie kieffer,Geordie Kieffer,4jZfJWTKg0oea9gn2EER4C,Geordie Kieffer,,,,0.32,K8vZ917jmf7,ok,2026-11-02,2026-11-03
 george barrie band album release w squirrelers woodlands tavern,George Barrie Band Album Release w/ The Squirrelers at Woodlands Tavern,,,,,,,,,2026-11-02,
 george barrie band happy hour concert,George Barrie Band - Happy Hour Concert,,,,,,,,,2026-12-03,
+george barrie band happy hour concert band includes members of hoodoo soul,George Barrie Band Happy Hour Concert (Band includes members of Hoodoo Soul! ),,,,,,,,,2026-12-12,
 george barrie band happy hour concert ft members of hoodoo soul band,George Barrie Band - Happy Hour Concert ft. members of Hoodoo Soul Band,,,,,,,,,2026-12-04,
 george birge,George Birge,27R1aBy7FfkYevfYen4sMp,George Birge,,,,0.56,K8vZ917hZ90,ok,2026-11-02,2026-11-03
 george birge wsg deltona and glenbrooke,GEORGE BIRGE wsg Deltona and GlenBrooke,,,,,,,,not_found,2026-11-02,2026-11-09
@@ -6348,6 +6379,7 @@ gravagerz,Gravagerz,2zoy9aYWHueNXCIqh2MStc,Gravagerz,,,,0.32,,ok,2026-11-19,2026
 grave digger,Grave Digger,6mfghV4I1CD17FOhDKq7cJ,Grave Digger,,,,0.0,,ok,2026-11-05,2026-11-15
 grave rave,Grave Rave,7FQT5Zd7PrEIH96j0P0ZSJ,GRAVE RAVE,,,,,,ok,2026-11-07,2026-11-08
 gravedgr,GRAVEDGR,1kiZfWU37oS0pCOV7Os1Pj,GRAVEDGR,,,,0.44,K8vZ9179qk0,ok,2026-11-19,2026-11-20
+gravezig sedated motorcityhead,"Gravezig, Sedated, Motorcityhead",,,,,,,,,2026-12-12,
 gravity three wicked voices,Gravity - Three Wicked Voices,,,,,,0.29,,not_found,2026-11-02,2026-11-04
 grayscale,Grayscale,6Xq9CIMYWK4RCrMVtfEOM0,Grayscale,,,,0.43,K8vZ917KM-0,ok,2026-11-02,2026-11-04
 grayskull booking seven spires aether realm lords of trident,"Grayskull Booking Presents : Seven Spires, Aether Realm, Lords of The Trident",,,,,,,rZ5wJzynMZyJyZ1AejZp3,,2026-12-02,
@@ -6511,6 +6543,7 @@ gyasi,Gyasi,58hf5laRpsJcrGFitleHuj,Gyasi,,,,0.28,K8vZ917hGkV,ok,2026-11-02,2026-
 gyasi daisychain,Gyasi / Daisychain,,,,,,,,,2026-11-20,
 gyasi with special guest sweat,Gyasi with Special Guest Sweat,,,,,,,,,2026-12-05,
 gyedu blay ambolley,Gyedu-Blay Ambolley,3K7G8Czqv2acbaWlxFfjbj,Gyedu-Blay Ambolley,,,,0.23,,ok,2026-11-19,2026-11-20
+gyedu blay ambolley orchestra gold,"Gyedu-Blay Ambolley, Orchestra Gold",,,,,,0.28,,,2026-12-12,
 gyedu bley ambolley orchestra gold,"Gyedu-Bley Ambolley, Orchestra Gold",,,,,,,,,2026-12-09,
 gym class heroes,Gym Class Heroes,4IJczjB0fJ04gs4uvP0Fli,Gym Class Heroes,,,,0.44,K8vZ9175n_V,ok,2026-11-02,2026-11-04
 gypsy dreams,Gypsy Dreams,2mK6vxzNcssYEPliVqL6EX,Gypsy Dreams,,,,0.35,K8vZ917hN0V,ok,2026-11-07,2026-11-09
@@ -6576,6 +6609,7 @@ hank williams tribute,Hank Williams Tribute,,,,,,0.33,,not_found,2026-11-08,2026
 hannah cohen,Hannah Cohen,,,,,,0.55,,,2026-11-19,
 hannah dasher,Hannah Dasher,60JD0JML3KiTHFkKNGv16e,Hannah Dasher,,,,0.55,,ok,2026-11-16,2026-11-16
 hannah harper,Hannah Harper,12KuYODdkDwx58jM1jjPPa,Hannah Harper,,,,0.36,K8vZ917LxH0,ok,2026-11-02,2026-11-05
+hannah laing,Hannah Laing,,,,,,0.5,,,2026-12-12,
 hannah marks quartet,Hannah Marks Quartet,,,,,,,,not_found,2026-11-02,2026-11-05
 hannah mcfarland,Hannah McFarland,6wOUwj1qttEQHIkyFjlMdp,Hannah McFarland,,,,,,ok,2026-11-09,2026-11-09
 hannah mcfarland gage cowart,"Hannah McFarland  , Gage Cowart   ",,,,,,,,not_found,2026-11-02,2026-11-05
@@ -6738,6 +6772,7 @@ hed pe,Hed PE,,,,,,0.44,,,2026-12-04,
 hedex,Hedex,22I9QWygJ2IfxR855VsA3t,Hedex,,,,0.51,,ok,2026-11-19,2026-11-19
 hedras,Hedras,,,,,,0.0,,,2026-11-19,
 heeters,The Heeters,3udU86r3gFBgv6YK93JjKe,The Heeters,,,,0.27,,ok,2026-11-02,2026-11-13
+heidi clark,Heidi Clark,,,,,,,,,2026-12-12,
 heidi lawden,Heidi Lawden,78kOxZT91FGSl9PJRc0YTS,Heidi Lawden,,,,0.37,,ok,2026-11-12,2026-11-15
 heilung,Heilung,7sTKZr30LqC928DZ5P9mNQ,,,,,0.55,K8vZ917bZo0,,2026-12-07,
 heists,Heists,7i04oRstVv5xfCRMppUxuF,,,,,,K8vZpZAEkAkk,,2026-11-27,
@@ -6884,6 +6919,7 @@ holiday family singalong w tunes with tim,Holiday Family Singalong w/ TUNES WITH
 holiday film with orchestra,The Holiday - Film with Live Orchestra,,,,,,0.3,,,2026-11-22,
 holiday gala,Holiday Gala,,,,,,0.0,,,2026-11-26,
 holiday hangover,Holiday Hangover,,,,,,0.32,,not_found,2026-11-03,2026-11-15
+holiday hangover show nick w redbyrd reverent paint shop band guntram and firefly weather,"Holiday Hangover Show at The Nick w/ ...  RedByrd,   The Reverent, Paint shop band Guntram & the firefly weather",,,,,,,,,2026-12-12,
 holiday hell abaloo,Holiday Hell-abaloo,,,,,,,,not_found,2026-11-07,2026-11-13
 holiday hootenanny,Holiday Hootenanny,1Hd9m8apHJ0XhsMr184OUa,Holiday Hootenanny,,,,0.36,,ok,2026-11-02,2026-11-04
 holiday in concert,The Holiday in Concert,,,,,,,K8vZ917qdc0,not_found,2026-11-07,2026-11-08
@@ -6902,6 +6938,7 @@ holliday hop and roll starring louie lee and friends,Holliday Hop & Roll Starrin
 hollier,Hollier,,,,,,0.33,,,2026-12-04,
 hollow,Hollow,64uA1WO40WSspFUnUYirSt,Hollow,,,,0.3,K8vZ9174wA7,ok,2026-11-02,2026-11-09
 holly bowling,Holly Bowling,71Mye1Ra0QWncFulgq354r,Holly Bowling,,,,0.43,,ok,2026-11-19,2026-11-19
+holly near,Holly Near,,,,,,0.0,,,2026-12-12,
 hollywood nights,Hollywood Nights,,,,,,0.29,K8vZ917GIG7,not_found,2026-11-02,2026-11-05
 hollywood nights tribute to bob seger,Hollywood Nights - Tribute to Bob Seger,,,,,,0.29,,not_found,2026-11-02,2026-11-03
 hollywood roses,Hollywood Roses,40Fj1Jy564GRfvoFRQgCrJ,Hollywood Roses,,,,0.23,,ok,2026-11-02,2026-11-13
@@ -6967,7 +7004,7 @@ hooligans,The Hooligans,0BYqIEHjGNZorMKpmqTCwZ,The Hooligans,,,,0.28,,ok,2026-11
 hooly j chan,Hooly J Chan,6bHhG1DFxG6in7PNlrsVN4,Hooly J Chan,,,,0.0,,ok,2026-11-19,2026-11-20
 hooten hallers,The Hooten Hallers,7AtcML9ORkrIUVvpdPHyo9,The Hooten Hallers,,,,0.32,K8vZ9178nLV,ok,2026-11-02,2026-11-09
 hooters,The Hooters,7uhvDINTTiD0XBrP9fquN1,The Hooters,,,,0.44,K8vZ9178Xe0,ok,2026-11-02,2026-11-05
-hopelessly devoted a tribute to olivia newton john,Hopelessly Devoted: A Tribute to Olivia Newton-John,,,,,,,,,2026-12-09,
+hopelessly devoted a tribute to olivia newton john,Hopelessly Devoted: A Tribute to Olivia Newton-John,,,,,,0.34,,,2026-12-09,
 horizon wireless,Horizon Wireless,7gxYWUgSRdIWrDPkonzeWD,Horizon Wireless,,,,0.37,K8vZ917C7Jf,ok,2026-11-05,2026-11-12
 horny for santa,Horny for Santa,,,,,,,,not_found,2026-11-02,2026-11-09
 horse feathers,Horse Feathers,0lO2c86rQmrRJArBxgw0v8,Horse Feathers,,,,0.23,,ok,2026-11-19,2026-11-19
@@ -7405,7 +7442,7 @@ ivy queen,Ivy Queen,6p2442ymrT9lZEuCZJdYcH,Ivy Queen,,,,0.49,K8vZ917GIL7,ok,2026
 iyaz,Iyaz,5tKXB9uuebKE34yowVaU3C,Iyaz,,,,0.0,K8vZ917uunf,ok,2026-11-02,2026-11-09
 izcalli,Izcalli,3Ha0TO43zWQsD2ySFmmp8C,Izcalli,,,,0.25,K8vZ9179pq7,ok,2026-11-02,2026-11-06
 izzy chase and friends,Izzy Chase & Friends,,,,,,,,not_found,2026-11-18,2026-11-18
-izzy escobar,Izzy Escobar,63iuP8EumHpqaaMKyi0pxO,,,,,,K8vZ917rlUf,,2026-12-08,
+izzy escobar,Izzy Escobar,63iuP8EumHpqaaMKyi0pxO,,,,,0.63,K8vZ917rlUf,,2026-12-08,
 izzy vadim,Izzy Vadim,,,,,,0.22,,,2026-11-02,
 j edwards and friends featuring shelby raye charlie argo and special guests cricket davis and more,"J Edwards & Friends featuring Shelby Raye, Charlie Argo & special guests Cricket Davis & More",,,,,,,,,2026-12-08,
 j ember that graduate," J Ember, That Graduate",,,,,,,,not_found,2026-11-02,2026-11-09
@@ -7449,6 +7486,7 @@ jackie evans sold out,Jackie Evans SOLD OUT,,,,,,0.41,,not_found,2026-11-02,2026
 jackie evans w elli rowe,JACKIE EVANS W/ ELLI ROWE,,,,,,0.41,,,2026-11-07,
 jackie greene,Jackie Greene,5idHaEmJbiGTZ2MBmhmGMV,Jackie Greene,,,,0.38,K8vZ9175nQ7,ok,2026-11-02,2026-11-03
 jackie hill perry,Jackie Hill Perry,0Lf9qKpKwy6fJtfM7UWLV0,Jackie Hill Perry,,,,0.39,K8vZ917rcb7,ok,2026-11-09,2026-11-09
+jackie hollander,Jackie Hollander,,,,,,0.69,,,2026-12-12,
 jackie venson,Jackie Venson,2HlgRiOR33BVVE9hdEftxg,Jackie Venson,,,,0.45,K8vZ917fIqV,ok,2026-11-02,2026-11-03
 jackiem joyner,Jackiem Joyner,7v8LpmcY0BFVhJCispRDgg,Jackiem Joyner,,,,0.28,Z7r9jZausF,ok,2026-11-07,2026-11-08
 jackopierce,Jackopierce,1D9nOrYVEVg5nRbUABsrcW,Jackopierce,,,,0.32,K8vZ91714WV,ok,2026-11-02,2026-11-12
@@ -7543,6 +7581,7 @@ jami templeton quartet,Jami Templeton Quartet,,,,,,,,not_found,2026-11-19,2026-1
 jami templeton trio,Jami Templeton Trio,,,,,,,,not_found,2026-11-11,2026-11-11
 jamiah rogers and dirty chxrch band demetria taylor and her bad boys,"Jamiah Rogers & the Dirty CHXRCH Band, Demetria Taylor & Her Bad Boys",,,,,,,,,2026-11-20,
 jamie duffy flaneur tour,Jamie Duffy - FLÂNEUR TOUR,,,,,,,,not_found,2026-11-07,2026-11-09
+jamie jones,Jamie Jones,,,,,,0.52,,,2026-12-12,
 jamie kent,Jamie Kent,0sNCC6sO8DrdckHySzepEo,Jamie Kent,,,,0.29,K8vZ9178Zf0,ok,2026-11-02,2026-11-13
 jamie macdonald,Jamie MacDonald,0cZttbEqSCC76paqdgVLL4,Jamie MacDonald,,,,0.53,K8vZ917rfAf,ok,2026-11-02,2026-11-02
 jamie mclean band,Jamie McLean Band,7BmTWkpFsdye9kPkTVZBLX,Jamie McLean Band,,,,0.2,,ok,2026-11-02,2026-11-15
@@ -7554,6 +7593,7 @@ jamison ross and uno all stars,Jamison Ross & UNO All Stars,,,,,,,,not_found,202
 jammy buffet,Jammy Buffet,2gYTWrlVtX32Mj4FwbFcYY,Jammy Buffet,,,,,K8vZ917rr2V,ok,2026-11-07,2026-11-08
 jammy buffet jimmy buffett tribute,Jammy Buffet - Jimmy Buffett Tribute,,,,,,0.49,,not_found,2026-11-02,2026-11-05
 jamo,JAMO,,,,,,0.21,,not_found,2026-11-19,2026-11-20
+jamora w s g jake lozo band,JAMORA w/s/g Jake Lozo Band,,,,,,,,,2026-12-12,
 jane doe second hand something phodunk blue spruce,Jane Doe | Second Hand Something | Phodunk | Blue Spruce,,,,,,,,,2026-11-02,
 jane eugene,Jane Eugene,1yJyEqi0cz3SWlVYfL3vFA,Jane Eugene,,,,0.0,,ok,2026-11-19,2026-11-19
 jane irving,Jane Irving,7G95Mm9YuoIPGM4iYvxgZD,Jane Irving,,,,,K8vZpZAJF7Ek,ok,2026-11-02,2026-11-04
@@ -7579,6 +7619,7 @@ jared james nichols,Jared James Nichols,2l7Z2HP9bqMaMFSdPP012g,Jared James Nicho
 jaren,Jaren,0YY5XUHt2suAzSiPMLx5Wm,Jaren,,,,,,ok,2026-11-02,2026-11-11
 jarlath regan,Jarlath Regan,,,,,,0.36,,not_found,2026-11-02,2026-11-15
 jarobi of a tribe called quest and friends with band,Jarobi of A Tribe Called Quest & Friends with Live Band,,,,,,,,not_found,2026-11-02,2026-11-04
+jarod clemons,Jarod Clemons,,,,,,0.49,,,2026-12-12,
 jarrod lawson,Jarrod Lawson,4iWcAreTBOIi9hUBa1TM2f,Jarrod Lawson,,,,0.4,K8vZ917K_C7,ok,2026-11-02,2026-11-13
 jarrod morris,Jarrod Morris,,,,,,0.57,Z7r9jZa8cU,,2026-11-27,
 jarrod walker,Jarrod Walker,1jehOH4d6ecvtyFnzgIjF4,Jarrod Walker,,,,0.25,K8vZ917-SKf,ok,2026-11-02,2026-11-03
@@ -7951,6 +7992,7 @@ joey cash,Joey Cash,6pvE3aqOyzjdcaReOneQjf,Joey Cash,,,,0.27,K8vZ917ODFf,ok,2026
 joey cash dgnr8,"Joey Cash, dgnr8",,,,,,0.3,,not_found,2026-11-14,2026-11-15
 joey green,Joey Green,,,,,,0.0,,,2026-11-19,
 joey harkum,Joey Harkum,72SpvqbeEYsAqZddWryI0m,Joey Harkum,,,,0.23,K8vZ9172CB7,ok,2026-11-02,2026-11-05
+joey quinones,Joey Quinones,,,,,,0.45,,,2026-12-12,
 joey s song,Joey's Song,,,,,,0.32,K8vZ917hhmf,not_found,2026-11-02,2026-11-04
 johanna warren,Johanna Warren,2K5c4N7j15hUwrvv0ejlvV,Johanna Warren,,,,,,ok,2026-11-12,2026-11-12
 john 5,John 5,7mAqCk75DUBWgcC0sqhzwX,John 5,,,,0.31,K8vZ917Kar0,ok,2026-11-02,2026-11-08
@@ -8096,6 +8138,7 @@ jonathan ellison band,Jonathan Ellison Band,,,,,,,,not_found,2026-11-02,2026-11-
 jonathan karrant,Jonathan Karrant,511z0K0agPmhb6kelHp8Cq,Jonathan Karrant,,,,0.25,,ok,2026-11-02,2026-11-15
 jonathan lee,Jonathan Lee,2TXF68WgfTZlipUvLBsQre,Jonathan Lee,,,,0.47,K8vZ9173OrV,ok,2026-11-02,2026-11-08
 jonathan mcreynolds,Jonathan McReynolds,5ItTHwcEtFh6DEOBheMub9,,,,,0.39,K8vZ917Kxf7,,2026-11-22,
+jonathan michel caribbean connection trio,Jonathan Michel: Caribbean Connection Trio,,,,,,,,,2026-12-12,
 jonathan michel quartet,Jonathan Michel Quartet,,,,,,,,,2026-12-03,
 jonathan richman,Jonathan Richman,6hkch2KhRl0tywpeVK5xR5,Jonathan Richman,,,,0.31,K8vZ91713sV,ok,2026-11-02,2026-11-08
 jonathan van ness,Jonathan Van Ness,,,,,,0.33,,not_found,2026-11-02,2026-11-04
@@ -8293,6 +8336,7 @@ justin laboy,Justin LaBoy,3GYMPUqeYsJmuru3cqmL5z,Justin LaBoy,,,,0.42,K8vZ917-Rs
 justin martin,Justin Martin,4FN8WHqUbwkd97WEjoCu7B,Justin Martin,,,,0.35,,ok,2026-11-13,2026-11-13
 justin moore,Justin Moore,30e8DmahrEamvLbFRPdWmk,Justin Moore,,,,0.61,K8vZ917G_If,ok,2026-11-02,2026-11-02
 justin nozuka,Justin Nozuka,1uquUYtkdKei0zuhBY9P0t,Justin Nozuka,,,,0.29,K8vZ917G6p0,ok,2026-11-02,2026-11-19
+justin roberts,Justin Roberts,,,,,,0.31,,,2026-12-12,
 justin robinson,Justin Robinson,,,,,,,,,2026-11-02,
 justin robinson quartet,Justin Robinson Quartet,,,,,,,,not_found,2026-11-02,2026-11-04
 justin wert,Justin Wert,,,,,,,K8vZpZAJF71k,not_found,2026-11-02,2026-11-04
@@ -8533,6 +8577,7 @@ keys vs strings,Keys Vs Strings,,,,,,,,not_found,2026-11-16,2026-11-16
 keyshia cole,Keyshia Cole,1vfezMIyCr4XUdYRaKIKi3,Keyshia Cole,,,,0.53,K8vZ9175z97,ok,2026-11-02,2026-11-12
 khaki blazer doxa side part hen of woods stereotypewriters,"Khaki Blazer, the Doxa, Side Part, Hen of the Woods, Stereotypewriters",,,,,,,,not_found,2026-11-07,2026-11-09
 khantrast,Khantrast,1MOetFIO4hBem9p9FVP9Jo,Khantrast,,,,0.24,K8vZ917qDWf,ok,2026-11-02,2026-11-06
+kick in eye goth night with modele last grasp offerings and dj smilin dan,"“Kick in the Eye” Goth Night with Modele, Last Grasp, Offerings, and DJ Smilin' Dan",,,,,,,,,2026-12-12,
 kickin it with carol and southbound,Kickin' It With Carol and Southbound,,,,,,,,,2026-11-20,
 kickin valentina,Kickin Valentina,4lclYDTyJ9fDW0SZZAjrEb,Kickin Valentina,,,,,Z7r9jZaG0R,ok,2026-11-04,2026-11-04
 kickstand productions couch dog w special guests tba,Kickstand Productions Presents Couch Dog w/ Special Guests TBA,,,,,,,,,2026-12-09,
@@ -8818,9 +8863,10 @@ la priest,LA Priest,2JYMUWD8r1jFFjD1V3WcCX,LA Priest,,,,0.32,,ok,2026-11-19,2026
 la pysch fest,LA PYSCH FEST,,,,,,,,not_found,2026-11-02,2026-11-09
 la reezy,La Reezy,2uVTJrWgoWoJmImS2I0KVE,La Reezy,,,,0.25,K8vZ917jnV7,ok,2026-11-02,2026-11-06
 la reezy skiddle bandana tour,La Reezy presents: SKIDDLE BANDANA Tour,,,,,,,,not_found,2026-11-02,2026-11-08
+la reunion nortena,La Reunion Nortena,,,,,,0.0,,,2026-12-12,
 la reunion nortena morro y su reunion,La Reunion Nortena - Morro y Su Reunión,,,,,,,,not_found,2026-11-02,2026-11-06
 la roux,La Roux,3K2zB87GZv1krx031en5VA,La Roux,,,,0.62,K8vZ917G930,ok,2026-11-02,2026-11-02
-la santa cecilia,La Santa Cecilia,,,,,,0.39,,,2026-11-02,
+la santa cecilia,La Santa Cecilia,,,,,,0.39,K8vZ917C_A0,,2026-11-02,
 la securite,La Securite,5ijO3JnnKpoAOTU4QaDgdW,La Sécurité,,,,,K8vZ917jDi7,ok,2026-11-02,2026-11-05
 la sonora dinamita,La Sonora Dinamita,,,,,,0.46,,,2026-11-23,
 la sonora tropicana,La Sonora Tropicana,0XKgjkHamDZy6obrO52fIs,Sonora Tropicana,,,,0.0,K8vZ917bct7,ok,2026-11-04,2026-11-04
@@ -8926,6 +8972,7 @@ last revel w last wild buffalo,The Last Revel w. The Last Wild Buffalo,,,,,,,,,2
 last revel w last wild buffalo woodlands tavern,The Last Revel w/  The Last Wild Buffalo at Woodlands Tavern,,,,,,,,not_found,2026-11-09,2026-11-12
 last revel with last wild buffalo,The Last Revel with The Last Wild Buffalo,,,,,,,,not_found,2026-11-10,2026-11-12
 last revel woodlands tavern,The Last Revel at Woodlands Tavern,,,,,,,,,2026-11-02,
+last scouts boy clothes rylie mckinney,"Last Scouts, Boy Clothes, Rylie McKinney",,,,,,,,,2026-12-12,
 last shadow and claw larkspur,"LAST , Shadow and Claw, Larkspur",,,,,,,,,2026-11-02,
 last ten seconds of life,The Last Ten Seconds of Life,3AESf0xMv9HSc3svVqypnY,,,,,,K8vZ9178YCf,,2026-12-08,
 last train home,Last Train Home,4Cti1Yj97wIAziClFhnup4,Last Train Home,,,,0.22,K8vZ9179_Z7,ok,2026-11-02,2026-11-13
@@ -9330,6 +9377,7 @@ little venom and tripe,Little Venom & Tripe,,,,,,,,not_found,2026-11-13,2026-11-
 little venom tripe understater,"Little Venom, Tripe, Understater",,,,,,,,not_found,2026-11-16,2026-11-16
 liv bell with keaton schiller and mae magdalene,Liv Bell with Keaton Schiller and Mae Magdalene,,,,,,,,not_found,2026-11-04,2026-11-09
 liv warfield,Liv Warfield,,,,,,0.0,,,2026-12-06,
+livecode boston bass64 w boba lee dj yunomi finnymax mod op glyph maude bunny kick dm radio franny,"Livecode Boston Presents: BASS64 w/ Boba Lee, DJ Yunomi, Finnymax, MOD.OP, Glyph Maude, Bunny_Kick, DM.Radio, Franny",,,,,,,,,2026-12-12,
 livecode no recipe 2 ft sara adkins glyph maude bryce avx mod op elecenteric flesh glyph maude dm radio ludens dj yunomi other marys wet carp damondium,"Livecode Presents: No Recipe 2 ft. Sara Adkins, Glyph Maude, bryce.avx, _mod.op, Electric Flesh, Glyph Maude, dm_radio, ludens, DJ Yunomi, other marys, Wet Carp, Damondium",,,,,,,,,2026-12-02,
 liverpool legends,Liverpool Legends,5sZSs0fWUIR7bX96zsa3rr,Liverpool Legends,,,,0.32,K8vZ917GC77,ok,2026-11-02,2026-11-03
 liverpool legends complete beatles experience,Liverpool Legends: The Complete Beatles Experience!,,,,,,0.33,,not_found,2026-11-02,2026-11-02
@@ -9435,6 +9483,7 @@ lorrie morgan and pam tillis,Lorrie Morgan and Pam Tillis,,,,,,0.34,K8vZ917Ckf7,
 los acosta,Los Acosta,1sxekzjeHJaqkZbpaaGR9x,Los Acosta,,,,0.39,,ok,2026-11-02,2026-11-15
 los amigos invisibles,Los Amigos Invisibles,5x3mrCTZmkoTXURN7pWdGN,Los Amigos Invisibles,,,,0.45,,ok,2026-11-19,2026-11-20
 los angeles guitar quartet,Los Angeles Guitar Quartet,,,,,,0.19,,,2026-12-09,
+los angeles negros,Los Angeles Negros,,,,,,0.0,,,2026-12-12,
 los angeles philharmonic,Los Angeles Philharmonic,6yeL5iw4hXNZtd8T7FOoFU,Los Angeles Philharmonic,,,,,K8vZ917uP07,ok,2026-11-07,2026-11-08
 los angeles symphony,Los Angeles Symphony,,,,,,,,not_found,2026-11-07,2026-11-08
 los blancos,Los Blancos,7hOFE5FvQqED2iz01yOJXd,Los Blancos,,,,,K8vZ917oso0,ok,2026-11-16,2026-11-16
@@ -9467,6 +9516,7 @@ los palominos,Los Palominos,,,,,,0.36,,,2026-11-22,
 los parras,Los Parras,1mXD3HVrObKWyjMvRjfsXp,Los Parras,,,,0.51,K8vZ917rrn7,ok,2026-11-02,2026-11-03
 los pescadores del rio conchos,Los Pescadores Del Rio Conchos,3h88VTqRj3GbUd2W41ZY5U,Los Pescadores Del Rio Conchos,,,,0.68,,ok,2026-11-15,2026-11-15
 los ramones,Los Ramones,,,,,,0.27,,,2026-12-10,
+los razos,Los Razos,,,,,,0.0,,,2026-12-12,
 los rehenes,Los Rehenes,,,,,,0.28,,,2026-11-02,
 los rieleros del norte,Los Rieleros Del Norte,,,,,,0.5,,,2026-11-02,
 los rugar las lluvias del norte los tauros del norte,Los Rugar - Las Lluvias Del Norte - Los Tauros Del Norte,,,,,,,,not_found,2026-11-02,2026-11-06
@@ -9636,7 +9686,7 @@ lunachicks,Lunachicks,,,,,,0.49,,,2026-11-27,
 lunar new year,Lunar New Year,,,,,,0.35,,not_found,2026-11-19,2026-11-20
 lunar new year gala,Lunar New Year Gala,,,,,,0.37,,,2026-11-22,
 lunar pilots album release,Lunar Pilots Album Release,,,,,,,,not_found,2026-11-02,2026-11-13
-lunar vacation,Lunar Vacation,7EEefVBNBS3ckwouEl62oB,,,,,,K8vZ9174n8V,,2026-12-08,
+lunar vacation,Lunar Vacation,7EEefVBNBS3ckwouEl62oB,,,,,0.35,K8vZ9174n8V,,2026-12-08,
 lunasa,Lunasa,020YMlk8jpd2AKUi5B0OK1,Lúnasa,,,,0.25,K8vZ9171PQf,ok,2026-11-02,2026-11-03
 lunch money bullies,Lunch Money Bullies,,,,,,,,not_found,2026-11-02,2026-11-13
 lupe fiasco,Lupe Fiasco,01QTIT5P1pFP3QnnFSdsJf,Lupe Fiasco,,,,0.45,K8vZ9175W37,ok,2026-11-02,2026-11-03
@@ -9905,7 +9955,7 @@ marcy playground,Marcy Playground,7AQzXO3NPNQsI7oNu5rC3r,Marcy Playground,,,,0.5
 mardi gras celebration w cj chenier and red hot lousiana band,Mardi Gras Celebration w/ CJ CHENIER & The Red Hot Lousiana Band!,,,,,,,,,2026-11-20,
 mardi gras mambo,Mardi Gras Mambo,4Qc5e0yLm4Jnz0Q2UM4nai,Mardi Gras Mambo,,,,0.0,,ok,2026-11-19,2026-11-20
 mardi gras mambo stir pot,Mardi Gras Mambo: Stir the Pot!,,,,,,0.0,,not_found,2026-11-19,2026-11-19
-maren morris,Maren Morris,,,,,,0.56,,,2026-12-09,
+maren morris,Maren Morris,6WY7D3jk8zTrHtmkqqo5GI,,,,,0.56,K8vZ917KWbV,,2026-12-09,
 mareux,Mareux,7riQPkkGZBnTh9ve5qIhYo,Mareux,,,,0.47,,ok,2026-11-19,2026-11-19
 marfa,Marfa,,,,,,0.42,,,2026-11-26,
 margaret glaspy,Margaret Glaspy,13YVfXddjRIUrubItJjadb,Margaret Glaspy,,,,0.31,K8vZ9172PLV,ok,2026-11-02,2026-11-02
@@ -9946,7 +9996,7 @@ mariee siou,MARIEE SIOU,0MHcaxRSYyXEIJWsB2VF6B,Mariee Sioux,,,,0.3,,ok,2026-11-1
 mariee siou with tispur,Mariee Siou with Tispur,,,,,,0.33,,,2026-12-10,
 mariel buckley,Mariel Buckley,,,,,,0.3,,,2026-11-26,
 marielle kraft,Marielle Kraft,2RQN5dFKtdR5cXWsZtSldV,,,,,0.27,K8vZ917_sgV,,2026-12-09,
-marielle kraft rich tour,Marielle Kraft - The RICH Tour,,,,,,,,,2026-12-09,
+marielle kraft rich tour,Marielle Kraft - The RICH Tour,,,,,,0.27,,,2026-12-09,
 marilyn maye,Marilyn Maye,2t3QtAfLrYWErvBCi3Bgfv,Marilyn Maye,,,,0.31,K8vZ917uHuV,ok,2026-11-02,2026-11-02
 marilyn maye christmas,Marilyn Maye Christmas,,,,,,0.31,,not_found,2026-11-02,2026-11-04
 marino despite smoke colin campbell,Marino | Despite the Smoke | Colin Campbell,,,,,,,,,2026-12-09,
@@ -9961,6 +10011,7 @@ mark arthur miller soul searching motown story you never heard,Mark Arthur Mille
 mark braud s jazz giants ft craig klein gerald french tyler thomson bruce brackman and mari watanabe,"Mark Braud's Jazz Giants ft. Craig Klein,  Gerald French, Tyler Thomson, Bruce Brackman and Mari Watanabe",,,,,,,,,2026-11-02,
 mark chalifoux,Mark Chalifoux,2yqt97qYI6iDZGmEK6sEqM,Mark Chalifoux,,,,0.0,,ok,2026-11-19,2026-11-19
 mark chesnutt,Mark Chesnutt,2cNV8vNe2fPFf6OfGOBbSS,Mark Chesnutt,,,,0.51,K8vZ9171aGV,ok,2026-11-02,2026-11-03
+mark curry musician,Mark Curry (Musician),,,,,,0.26,,,2026-12-12,
 mark erelli,Mark Erelli,7s3wus2jgjwHQXjFXAQfB2,Mark Erelli,,,,0.26,K8vZ9175GXf,ok,2026-11-02,2026-11-09
 mark farina,Mark Farina,3Nk2T3DZVBvPRO5BBSrklE,Mark Farina,,,,0.33,K8vZ9171OGf,ok,2026-11-07,2026-11-08
 mark farner,Mark Farner,6EIXFRkQvNMjdmgoBz2Gb7,Mark Farner,,,,0.35,K8vZ9171xq0,ok,2026-11-02,2026-11-04
@@ -10020,6 +10071,7 @@ martin garrix,Martin Garrix,60d24wfXkVzDSfLS6hyCjZ,Martin Garrix,,,,0.59,K8vZ917
 martin hayes,Martin Hayes,46PiSMoqr45oKsBesjqlKv,Martin Hayes,,,,0.33,K8vZ9178250,ok,2026-11-02,2026-11-12
 martin krusche,Martin Krusche,3dNkvcJW0ks7H0il8LU5KV,Martin Krusche,,,,,,ok,2026-11-02,2026-11-09
 martin luke brown,Martin Luke Brown,7L2rePM60cIztWZ7cLlskE,,,,,0.31,K8vZ917KhGf,,2026-12-10,
+martin nievera,Martin Nievera,,,,,,0.38,,,2026-12-12,
 martin sexton,Martin Sexton,16HLVuiCN8iGYhBca7lsqE,Martin Sexton,,,,0.32,K8vZ9171Q37,ok,2026-11-02,2026-11-02
 marty ehrlich trio,Marty Ehrlich Trio,,,,,,,,not_found,2026-11-02,2026-11-05
 marty ehrlich trio exaltation,Marty Ehrlich Trio Exaltation,,,,,,,,,2026-11-30,
@@ -10166,6 +10218,7 @@ may rio,May Rio,1SlT1K1OULPzNSwmieTA2w,May Rio,,,,,K8vZ917_yT0,ok,2026-11-11,202
 maya de vitry,Maya de Vitry,183NiypM74rwjSbeava1pq,Maya De Vitry,,,,0.22,K8vZ917hLAf,ok,2026-11-02,2026-11-05
 mayday,Mayday!,71WhWdsVNTLxsnfe8M3Peh,,,,,0.0,K8vZ9172q67,,2026-12-03,
 mayday mae,mayday mae!,,,,,,,,,2026-11-20,
+mayer hawthorne,Mayer Hawthorne,,,,,,0.49,,,2026-12-12,
 maylene and sons of disaster,Maylene and the Sons of Disaster,5qSQDLG1CdotFh8eWhm7yT,Maylene And The Sons Of Disaster,,,,0.31,K8vZ917GFd7,ok,2026-11-02,2026-11-04
 mayn groove bridj williams,"Mayn Groove, Bridj Williams",,,,,,,,not_found,2026-11-05,2026-11-06
 mayn groove bridj williams tribal invaders,"Mayn Groove, Bridj Williams, Tribal Invaders",,,,,,,,,2026-11-24,
@@ -10416,6 +10469,7 @@ midnight legends,Midnight Legends,,,,,,,,,2026-11-25,
 midnight masquerade,Midnight at the Masquerade,,,,,,0.0,,,2026-12-05,
 midnight masquerade nye 2027,Midnight Masquerade: NYE 2027,,,,,,,,,2026-11-20,
 midnight mirror ball roshane unlimited orchestra 21 event,Midnight Mirror Ball - Roshane Unlimited Orchestra 21+ Event,,,,,,,,not_found,2026-11-02,2026-11-02
+midnight mutation an immersive nye of music and art upstairs,Midnight Mutation - An Immersive NYE of Music & Art - The Upstairs,,,,,,,,,2026-12-12,
 midnight service,Midnight Service,0208xm4rajjMMCPejgVsuL,Midnight Service,,,,0.31,,ok,2026-11-12,2026-11-15
 midnight special,The Midnight Special,6lsjxyf9quPzpY2nfiq8AF,The Midnight Specials,,,,,,ok,2026-11-02,2026-11-03
 midnight sun,Midnight Sun,,,,,,,K8vZ917uwB0,,2026-11-25,
@@ -10489,7 +10543,7 @@ mike troy quartet,Mike Troy Quartet,,,,,,,,not_found,2026-11-06,2026-11-06
 mike tucker,Mike Tucker,1tlG601BjK26NAtZbfyt7k,Mike Tucker,,,,0.0,,ok,2026-11-19,2026-11-20
 mike tucker tucker antell friendly fire,MIKE TUCKER TUCKER ANTELL - FRIENDLY FIRE,,,,,,,,not_found,2026-11-02,2026-11-09
 mike viola,Mike Viola,7027i6bTkbkTpEmIeEBIHy,Mike Viola,,,,0.27,K8vZ917uqCf,ok,2026-11-02,2026-11-04
-mike watt,Mike Watt,1MGR2y3msa1wBK06SSUNaf,,,,,,K8vZ9171b20,,2026-12-10,
+mike watt,Mike Watt,1MGR2y3msa1wBK06SSUNaf,,,,,0.28,K8vZ9171b20,,2026-12-10,
 mike watt and missingmen, mike watt & the missingmen,,,,,,,,,2026-12-10,
 mike watt missingmen,Mike Watt + the Missingmen,,,,,,0.0,K8vZ917uYy0,,2026-12-10,
 mike watt missingmen static tour 2027,mike watt + the missingmen: static tour 2027,,,,,,,,,2026-12-10,
@@ -10796,6 +10850,7 @@ mountain grass unit,Mountain Grass Unit,0FWlJ725NEZpxqxjZG3yGl,Mountain Grass Un
 mountain jam,Mountain Jam,,,,,,0.3,,,2026-12-03,
 mountain stage,Mountain Stage,,,,,,,K8vZ917uyGV,,2026-11-02,
 mouse powell,Mouse Powell,75kFbUAkohoxDCLjF7IOFn,Mouse Powell,,,,0.21,K8vZ9178oV7,ok,2026-11-02,2026-11-04
+mouthfeel with lexi nevermind and male biter,MOUTHFEEL with Lexi Nevermind and Male Biter,,,,,,,,,2026-12-12,
 move where faith finds its rhythm,MOVE: Where Faith Finds Its Rhythm,,,,,,,,,2026-11-20,
 moved to domino lounge mike baggetta and eli winter double solos tour 2026 with chris alford and justin peake,MOVED TO DOMINO LOUNGE: Mike Baggetta & Eli Winter - Double Solos Tour 2026 ​​​​​​​with Chris Alford & Justin Peake,,,,,,,,not_found,2026-11-04,2026-11-09
 movement,The Movement,1qwdTaVUdjYJLLoxtFmsqr,The Movement,,,,0.5,K8vZ917GmFf,ok,2026-11-02,2026-11-02
@@ -10886,6 +10941,7 @@ mustard plug,Mustard Plug,5UDSYxxqcF7prMrO2opRhu,Mustard Plug,,,,0.32,K8vZ9171Q1
 mustard s retreat,Mustard's Retreat,,,,,,0.0,,,2026-11-26,
 mutate luciid w callush 360,Mutate: LUCIID w/ Callush 360°,,,,,,,,not_found,2026-11-07,2026-11-08
 mvson,MVSON,1IS9RUsehKk7PkAsCmH5B8,MVSON,,,,0.0,,ok,2026-11-11,2026-11-15
+my blue sky,My Blue Sky,,,,,,0.0,,,2026-12-12,
 my cousin vlad,My Cousin Vlad,5XfEa34C4E4mzbKJts2EuF,MY COUSIN VLAD,,,,0.0,,ok,2026-11-19,2026-11-20
 my emo nightmare,MY Emo Nightmare,,,,,,,,not_found,2026-11-14,2026-11-15
 my life in black and white dry county crooks cd release party,MY LIFE IN BLACK & WHITE + DRY COUNTY CROOKS CD Release Party,,,,,,,,not_found,2026-11-19,2026-11-19
@@ -11127,6 +11183,7 @@ new year s eve party with it s good to be here dj crew,NEW YEAR'S EVE PARTY WITH
 new year s eve w big sam s funky nation,New Year's Eve w/ Big Sam's Funky Nation,,,,,,,,,2026-12-02,
 new year s eve w eric lindell and west side summer league,New Year's Eve w/ ERIC LINDELL & The West Side Summer League,,,,,,,,,2026-11-20,
 new year s eve with strangelove depeche mode experience,NEW YEAR'S EVE with STRANGELOVE! THE DEPECHE MODE EXPERIENCE,,,,,,0.35,,not_found,2026-11-07,2026-11-08
+new year s eve with strangelove depeche mode experience obscure tribute to cure,NEW YEAR'S EVE with STRANGELOVE! THE DEPECHE MODE EXPERIENCE + THE OBSCURE! Tribute to THE CURE,,,,,,0.33,,,2026-12-12,
 new year s hank o rama,New Year's Hank-O-Rama,,,,,,,,not_found,2026-11-06,2026-11-12
 new years adam w real pretenders,NEW YEARS ADAM w/ THE REAL PRETENDERS!,,,,,,,,,2026-11-27,
 new years eve,New Years Eve,,,,,,0.38,,not_found,2026-11-02,2026-11-13
@@ -11196,6 +11253,7 @@ nicky jam,Nicky Jam,1SupJlEpv7RS2tPNRaHViT,Nicky Jam,,,,0.53,K8vZ917K8F7,ok,2026
 nico moreno,Nico Moreno,6fjhNhp9IoeiZpEXq9AT2S,Nico Moreno,,,,0.49,K8vZ917juMf,ok,2026-11-02,2026-11-06
 nico suave,Nico Suave,41jCtf6mrXCaBNcEsEFPhW,Nico Suave,,,,,K8vZ9172Qu0,ok,2026-11-09,2026-11-12
 nico suave and mothership ft cotter ellis of goose playing music of led zeppelin and all night boogie band plays allman bros,Nico Suave & The Mothership ft. Cotter Ellis of Goose Playing The Music of Led Zeppelin & All Night Boogie Band: Plays Allman Bros,,,,,,,,not_found,2026-11-09,2026-11-12
+nicola cruz,Nicola Cruz,,,,,,0.29,,,2026-12-12,
 nicolas reyes,Nicolas Reyes,4ZEbnHVcQHXbtkOhg8mDAT,Nicolas Reyes,,,,0.41,,ok,2026-11-02,2026-11-03
 nicole atkins,Nicole Atkins,4ab2tQaaTr2TnairelOwvO,Nicole Atkins,,,,0.27,K8vZ917GzP7,ok,2026-11-02,2026-11-02
 nicole henry,Nicole Henry,17lVE8O9nHn3WWc6Csy2Sn,Nicole Henry,,,,0.29,K8vZ917uWK7,ok,2026-11-02,2026-11-15
@@ -11358,6 +11416,7 @@ noise dept baxbys,"noise dept., The Baxbys",,,,,,0.72,,not_found,2026-11-19,2026
 noise pollution,Noise Pollution,4DFo7VXG3XV5jiBZ1jpFbq,Noise Pollution,,,,0.27,K8vZ917KiQ0,ok,2026-11-02,2026-11-03
 noise pollution ac dc experience,Noise Pollution: The AC/DC Experience,,,,,,,,not_found,2026-11-02,2026-11-11
 noise pollution ac dc experience paisty jenny,"Noise Pollution: The AC/DC Experience, Paisty Jenny",,,,,,,,,2026-11-23,
+noise pop festival,Noise Pop Festival,,,,,,0.0,,,2026-12-12,
 noizu,Noizu,3VRyybsQu0MDG0F2LBxnv7,Noizu,,,,0.48,K8vZ917pOc0,ok,2026-11-02,2026-11-08
 nola resistance,NOLA Resistance,3y2zJ71Mcq1sV8h1MhH2E2,Nola Resistance,,,,,,ok,2026-11-20,2026-11-20
 nolan taylor,Nolan Taylor,,,,,,0.54,,,2026-11-19,
@@ -11525,6 +11584,7 @@ off site a charlie brown christmas happy hour cheney mansion,***OFF-SITE*** A Ch
 off wall,Off the Wall,17H3NBSLDidwg9UFgJKEXO,Off The Wall,,,,,K8vZ9175nqf,ok,2026-11-02,2026-11-09
 offended by everything,Offended by Everything,,,,,,0.0,,,2026-11-19,
 offering,The Offering,,,,,,,,,2026-11-29,
+offering with brock betz band,The Offering with Brock Betz Band,,,,,,,,,2026-12-12,
 official freestyle afterparty,Official Freestyle afterparty,,,,,,0.39,,not_found,2026-11-02,2026-11-11
 official santa con sf bar crawl,The Official Santa Con SF Bar Crawl,,,,,,,,not_found,2026-11-19,2026-11-19
 offset,Offset,,,,,,0.68,K8vZ9179DM7,,2026-12-07,
@@ -12030,6 +12090,7 @@ pesado,Pesado,4BwiodzEp9Hwes5HeFjMVK,Pesado,,,,0.61,K8vZ9175_H0,ok,2026-11-18,20
 pet fest,Pet Fest,,,,,,0.32,,,2026-11-02,
 pet rock,Pet Rock,6A82pWcMo0AaIy7ACPvehz,Pet Rock,,,,0.24,Z7r9jZa5mm,ok,2026-11-02,2026-11-05
 pete brainin quartet,Pete Brainin Quartet,,,,,,,,not_found,2026-11-06,2026-11-06
+pete brainin sextet,Pete Brainin Sextet,,,,,,,,,2026-12-12,
 pete caldera,Pete Caldera,,,,,,0.0,,,2026-11-26,
 pete escovedo,Pete Escovedo,3EXBBqXojqnitE9lPX0uUZ,Pete Escovedo,,,,0.26,K8vZ917C9MV,ok,2026-11-16,2026-11-16
 pete malinverni trio,Pete Malinverni Trio,7eofXtGm0SPcneUyTyZMj8,The Pete Malinverni Trio,,,,,,ok,2026-11-02,2026-11-03
@@ -12175,7 +12236,7 @@ pistolas de oro final show hard rock cafe san antonio,Pistolas De Oro: THE FINAL
 pitbull,Pitbull,,,,,,0.67,,,2026-11-26,
 pittsburgh oldies all stars,Pittsburgh Oldies All Stars,,,,,,0.0,,not_found,2026-11-19,2026-11-20
 pittsburgh symphony orchestra,Pittsburgh Symphony Orchestra,7oOCHAPJjD7IARb5hrzvw9,Pittsburgh Symphony Orchestra,,,,,K8vZ9171q90,ok,2026-11-07,2026-11-08
-pity party girls club,Pity Party (Girls Club),5J3QKfJDFyjR3Q2qRcRaIU,,,,,,K8vZ917qkS7,,2026-12-09,
+pity party girls club,Pity Party (Girls Club),5J3QKfJDFyjR3Q2qRcRaIU,,,,,0.33,K8vZ917qkS7,,2026-12-09,
 pivot gang,Pivot Gang,0kDgxQlVYVecF6MCNWJTYE,Pivot Gang,,,,0.0,K8vZ917bpZf,ok,2026-11-10,2026-11-10
 pj morton,PJ Morton,2FMOHE79X98yptp4RpPrt7,PJ Morton,,,,0.4,K8vZ917CL3V,ok,2026-11-02,2026-11-03
 plack blague,Plack Blague,1ecZEAmsvio3SN6qDlS1z7,Plack Blague,,,,0.0,,ok,2026-11-19,2026-11-20
@@ -12454,6 +12515,7 @@ qa testing,QA Testing,,,,,,,K8vZ917riQf,not_found,2026-11-02,2026-11-06
 qdot jaxxxon and friends nick 12 5,QDOT + Jaxxxon & Friends at The Nick 12/5,,,,,,,,not_found,2026-11-02,2026-11-05
 qdot jaxxxon and friends nick late night,QDOT + Jaxxxon & Friends at The Nick Late Night,,,,,,,,not_found,2026-11-15,2026-11-15
 qendresa,Qendresa,6FnMmUQSUGpOE3P9QePPqI,Qendresa,,,,0.35,K8vZ917r8j7,ok,2026-11-02,2026-11-03
+qrion,Qrion,,,,,,0.47,,,2026-12-12,
 quadeca,Quadeca,3zz52ViyCBcplK0ftEVPSS,Quadeca,,,,0.57,K8vZ917QRyf,ok,2026-11-02,2026-11-03
 quail,Quail,,,,,,0.0,,,2026-12-09,
 quail macclenny tour,Quail - The Macclenny Tour,,,,,,,,,2026-12-09,
@@ -12595,6 +12657,7 @@ rare americans,Rare Americans,0e5Rda7VQAY786739xp0Jt,Rare Americans,,,,0.31,K8vZ
 rare earth,Rare Earth,6eEsIl4wosvhuWI0mfXxAF,Rare Earth,,,,0.29,K8vZ917GIqf,ok,2026-11-02,2026-11-06
 rare essence,Rare Essence,,,,,,0.26,,,2026-11-22,
 rascal flatts,Rascal Flatts,0a1gHP0HAqALbEyxaD5Ngn,Rascal Flatts,,,,0.6,K8vZ9171nF7,ok,2026-11-02,2026-11-04
+rascalin,Rascalin,,,,,,,K8vZ9175I6V,,2026-12-12,
 rascals,The Rascals,5g2n2H9ndqvejERtwZ1rHh,The Rascals,,,,0.33,K8vZ917GaKV,ok,2026-11-02,2026-11-03
 rasputina,Rasputina,4DeF1n7pWrs52PhWd2sEyr,Rasputina,,,,0.0,K8vZ9175Gk7,ok,2026-11-17,2026-11-17
 rat motel s 3rd annual holiday show,Rat Motel's 3rd Annual Holiday Show!,,,,,,,,not_found,2026-11-02,2026-11-12
@@ -12754,7 +12817,7 @@ remakes,The REMakes,,,,,,0.34,,,2026-11-24,
 remakes rem tribute,The REMakes - REM Tribute,,,,,,,Z7r9jZa8QK,,2026-12-04,
 remedy tree,Remedy Tree,3AoE6mSp0igl2Wkqy5SyxG,Remedy Tree,,,,0.39,,ok,2026-11-02,2026-11-15
 remember jones,Remember Jones,4SXnoMaOo9vexDzu5yxr6E,Remember Jones,,,,0.31,K8vZ9174O17,ok,2026-11-02,2026-11-03
-remember sports,Remember Sports,2DftUzexejBW6l00wmnMoc,,,,,,K8vZ91799LV,,2026-12-09,
+remember sports,Remember Sports,2DftUzexejBW6l00wmnMoc,,,,,0.47,K8vZ91799LV,,2026-12-09,
 remember tomorrow iron maiden tribute,Remember Tomorrow - Iron Maiden Tribute,,,,,,,,not_found,2026-11-02,2026-11-12
 remember when ultimate tribute to alan jackson,Remember When - The Ultimate Tribute to Alan Jackson,,,,,,0.3,,not_found,2026-11-03,2026-11-13
 remembering bobby vee,Remembering Bobby Vee,,,,,,0.28,,,2026-12-03,
@@ -12784,7 +12847,7 @@ replica,REPLICA,,,,,,,,,2026-11-26,
 reprise,Reprise,74ZhutV2geFmPMB2R4B4w0,Reprise,,,,,K8vZ917qDF7,ok,2026-11-02,2026-11-03
 reprise a phish experience,Reprise - A Phish Experience,,,,,,0.23,,not_found,2026-11-02,2026-11-02
 requiem,Requiem,,,,,,0.27,,not_found,2026-11-19,2026-11-20
-res,Res,,,,,,,K8vZ9175FLV,,2026-12-11,
+res,Res,,,,,,0.39,K8vZ9175FLV,,2026-12-11,
 resavoir,Resavoir,4Sl3fpSDeo9cMb3ouKm0rV,Resavoir,,,,0.2,K8vZ917bVyV,ok,2026-11-02,2026-11-04
 rescheduled lily bomb zero sun two dollar bills,RESCHEDULED: Lily Bomb + Zero Sun + Two Dollar Bills,,,,,,,,,2026-12-07,
 rescues,The Rescues,,,,,,0.0,,,2026-11-26,
@@ -12858,6 +12921,7 @@ ric wilson,Ric Wilson,,,,,,,K8vZ9179IUV,,2026-12-03,
 ricardo arjona,Ricardo Arjona,0h1zs4CTlU9D2QtgPxptUD,Ricardo Arjona,,,,0.59,K8vZ9171hk0,ok,2026-11-18,2026-11-18
 ricardo grilli trio,Ricardo Grilli Trio,,,,,,,,not_found,2026-11-02,2026-11-05
 riccardo muti,Riccardo Muti,7silW8RiEOoLBgAg5JBCL1,Riccardo Muti,,,,,Z7r9jZaALX,ok,2026-11-02,2026-11-06
+rich girls,The Rich Girls,,,,,,0.19,,,2026-12-12,
 rich medina,Rich Medina,,,,,,0.41,,,2026-11-02,
 richard bona,Richard Bona,70wm2qxYZ4i2KqcyyH2GyT,Richard Bona,,,,0.0,K8vZ9171HXV,ok,2026-11-02,2026-11-02
 richard clayderman,Richard Clayderman,0h885xmyK9xHfhyXQr37L6,Richard Clayderman,,,,0.4,K8vZ917GpIf,ok,2026-11-16,2026-11-16
@@ -12908,6 +12972,7 @@ ricky sebastian quartet,Ricky Sebastian Quartet,,,,,,,,not_found,2026-11-19,2026
 ricky sebastian quintet,Ricky Sebastian Quintet,,,,,,,,,2026-11-28,
 ricky skaggs,Ricky Skaggs,0uNC9XuH437fKCCMuzvSks,Ricky Skaggs,,,,0.37,K8vZ91711vf,ok,2026-11-02,2026-11-02
 ricky skaggs and kentucky thunder,Ricky Skaggs & Kentucky Thunder,0tZXIKicDn0plFuK1Gpik1,"Ricky Skaggs, Kentucky Thunder",,,,0.37,,ok,2026-11-02,2026-11-02
+rico jones bearer of awakening,Rico Jones’ “Bearer of the Awakening”,,,,,,,,,2026-12-12,
 rico jones quartet,Rico Jones Quartet,,,,,,,,,2026-12-03,
 rico mcfarland blues band joanna connor blues band,Rico McFarland Blues Band/Joanna Connor Blues Band,,,,,,,,not_found,2026-11-02,2026-11-03
 rico mcfarland blues band sheryl youngblood blues band,Rico McFarland Blues Band/Sheryl Youngblood Blues Band,,,,,,,,not_found,2026-11-02,2026-11-04
@@ -13339,6 +13404,7 @@ salinas tribal fest,SALINAS TRIBAL FEST,,,,,,,,,2026-11-30,
 saliva,Saliva,5S6hjAxgxjsLylsTtMIimO,Saliva,,,,0.52,K8vZ9171tif,ok,2026-11-02,2026-11-05
 sallie ford,Sallie Ford,4rMQavr1TbDnDvx47xTv5p,Sallie Ford,,,,0.0,,ok,2026-11-19,2026-11-20
 sally baby s silver dollars,Sally Baby's Silver Dollars,42XIeRrKLiC60JkfeFM7ql,Sally Baby's Silver Dollars,,,,,,ok,2026-11-02,2026-11-09
+sally baby s silver dollars nye,Sally Baby's Silver Dollars NYE!!!,,,,,,,,,2026-12-12,
 sally rose with work wear,Sally Rose with Work Wear,,,,,,,,not_found,2026-11-02,2026-11-13
 salon republic holiday party,Salon Republic Holiday Party,,,,,,,,not_found,2026-11-07,2026-11-08
 salsa and bachata sundays,SALSA & BACHATA SUNDAYS,,,,,,,,not_found,2026-11-02,2026-11-02
@@ -13353,6 +13419,7 @@ sam burchfield,Sam Burchfield,2S8ft2HNlQ2Ox9ltQZM1A5,Sam Burchfield,,,,0.46,K8vZ
 sam burton,Sam Burton,,,,,,0.41,,,2026-11-26,
 sam bush,Sam Bush,3Fud2i8WgXSZCVmi961lXm,Sam Bush,,,,0.35,K8vZ9171V47,ok,2026-11-02,2026-11-03
 sam dillon quartet,Sam Dillon Quartet,,,,,,,,not_found,2026-11-06,2026-11-06
+sam dillon quintet,Sam Dillon Quintet,,,,,,,,,2026-12-12,
 sam divine,Sam Divine,029RjYsk0DU8LKC92sUyXZ,Sam Divine,,,,,K8vZ91731hf,ok,2026-11-02,2026-11-06
 sam donald and jon kott band,Sam Donald & Jon Kott Band,,,,,,,,not_found,2026-11-02,2026-11-09
 sam feldt,Sam Feldt,20gsENnposVs2I4rQ5kvrf,Sam Feldt,,,,0.59,,ok,2026-11-19,2026-11-19
@@ -13576,6 +13643,7 @@ school of rock west seattle performs my chemical romance all ages,School of Rock
 school of rock west seattle performs radiohead all ages,School of Rock West Seattle Performs: Radiohead (all ages),,,,,,,,not_found,2026-11-17,2026-11-17
 school of rock west seattle whole lotta homme all ages,School of Rock West Seattle Presents: Whole Lotta Homme (all ages),,,,,,,,not_found,2026-11-17,2026-11-17
 schwefelgelb,Schwefelgelb,,,,,,0.28,,,2026-11-02,
+scientist,Scientist,,,,,,0.0,,,2026-12-12,
 scoochie boochie in orlando,Scoochie Boochie in Orlando,,,,,,,,not_found,2026-11-02,2026-11-06
 scoot gotti,Scoot Gotti,1LWA3jQQSYBbIfozKAc1o9,Scoot Gotti,,,,,,ok,2026-11-02,2026-11-09
 scorched waves,Scorched Waves,2KHHbImgf9i4Ja2N6UQHCO,Scorched Waves,,,,0.23,K8vZ917jmW7,ok,2026-11-02,2026-11-13
@@ -14064,6 +14132,7 @@ slim kings,The Slim Kings,0LhcJOSPCu7MwB2o3tZuxf,The Slim Kings,,,,0.0,,ok,2026-
 slim man,Slim Man,7aoy2mQT2WrUiMY902IYz2,Slim Man,,,,0.27,K8vZ917QJUV,ok,2026-11-02,2026-11-09
 slim thug,Slim Thug,0st5vgzw9XkH5ALJiUM1lE,Slim Thug,,,,0.39,K8vZ917fWxV,ok,2026-11-02,2026-11-05
 slipbizkit,SlipBizkit,,,,,,,K8vZ917rj00,not_found,2026-11-04,2026-11-04
+slipknot afi deftones tributes nu attraction mayhem rock night,"Slipknot, AFI, Deftones Tributes + Nu Attraction - Mayhem Rock Night",,,,,,,,,2026-12-12,
 slippery when wet ultimate bon jovi tribute,Slippery When Wet - The Ultimate Bon Jovi Tribute,,,,,,,,not_found,2026-11-09,2026-11-09
 slobberbone,Slobberbone,,,,,,0.0,,,2026-11-19,
 slocan ramblers,The Slocan Ramblers,1F81FTiMCbp4fxZ1EMStbk,The Slocan Ramblers,,,,0.0,K8vZ917K-Yf,ok,2026-11-02,2026-11-12
@@ -14222,6 +14291,7 @@ solo kei jiwon jonny darko,"Solo Kei, Jiwon, Jonny Darko",,,,,,,,not_found,2026-
 solo kei jiwon tba,"Solo Kei, Jiwon, Tba",,,,,,,,not_found,2026-11-02,2026-11-06
 solo para mujeres,Solo Para Mujeres,,,,,,0.0,,,2026-11-19,
 solo piano with andrea domenici,Solo Piano with Andrea Domenici,,,,,,,,,2026-12-05,
+solo piano with janice friedman,Solo Piano with Janice Friedman,,,,,,,,,2026-12-12,
 solo piano with jill mccarron,Solo Piano with Jill McCarron,,,,,,,,,2026-12-05,
 solo piano with raphael d lugoff,Solo Piano with Raphael D'Lugoff,,,,,,,,,2026-12-05,
 solo piano with vahagn hayrapetyan,Solo Piano with Vahagn Hayrapetyan,,,,,,,,,2026-12-11,
@@ -14427,6 +14497,7 @@ spirit ghost consumables wyyrrd,"Spirit Ghost, Consumables, Wyyrrd",,,,,,,,not_f
 spirit of america all american musical celebration,Spirit of America: The All-American Musical Celebration,,,,,,0.31,,not_found,2026-11-02,2026-11-04
 spirit of bear,Spirit Of The Bear,5nGmm4hwsRfS0XrD5ZcSCb,Spirit of the Bear,,,,0.26,Z7r9jZaovo,ok,2026-11-02,2026-11-05
 spirit possession,Spirit Possession,,,,,,0.26,K8vZ917hd1V,,2026-11-22,
+spirits and sirens,SPIRITS AND SIRENS,,,,,,,,,2026-12-12,
 spirits with hard pill drawn by knives these cursed hands and pitch black mass,"SPIRITS with Hard Pill, Drawn By Knives, These Cursed Hands, & Pitch Black Mass",,,,,,,,,2026-11-02,
 spit for athena man arms paucity strange plains,Spit For Athena + Man At Arms + Paucity + Strange Plains,,,,,,,,not_found,2026-11-13,2026-11-13
 spitalfield,Spitalfield,7AJguctH9H80EfjY6d273A,Spitalfield,,,,0.4,K8vZ9175jb0,ok,2026-11-02,2026-11-06
@@ -14439,7 +14510,7 @@ splintered sunlight grateful dead tribute,Splintered Sunlight - Grateful Dead Tr
 splintermount me you,"SplinterMount , ME::YOU",,,,,,,,not_found,2026-11-02,2026-11-12
 split lip rayfield,Split Lip Rayfield,,,,,,0.0,,,2026-11-22,
 spokane symphony,Spokane Symphony,,,,,,,Z7r9jZa709,not_found,2026-11-02,2026-11-02
-spokey speaky,Spokey Speaky,,,,,,,K8vZ917prb7,,2026-12-11,
+spokey speaky,Spokey Speaky,,,,,,0.26,K8vZ917prb7,,2026-12-11,
 sponges,The Sponges,3cj6O7NrjS5l0CVo8LhpV1,The Sponges,,,,0.21,,ok,2026-11-19,2026-11-20
 spook lights,The Spook Lights,,,,,,0.25,,,2026-11-02,
 spooklights,The Spooklights,75oSyyET6r1Cvzj0HAV5Hj,The Spooklights,,,,0.25,K8vZ9171pmV,ok,2026-11-02,2026-11-09
@@ -14645,8 +14716,10 @@ steve sandberg trio,Steve Sandberg Trio,,,,,,,,not_found,2026-11-02,2026-11-05
 steve slagle quartet,Steve Slagle Quartet,,,,,,,,not_found,2026-11-02,2026-11-03
 steve turre sextet,Steve Turre Sextet,,,,,,0.0,,,2026-11-26,
 steve winwood,Steve Winwood,5gxynDEKwNDgxGJmJjZyte,Steve Winwood,,,,0.54,K8vZ9171GS0,ok,2026-11-02,2026-11-08
+steven adler,Steven Adler,,,,,,0.33,,,2026-12-12,
 steven curtis chapman,Steven Curtis Chapman,3vcFXwLEUdfWMu7gTQKyot,Steven Curtis Chapman,,,,0.35,K8vZ9171K87,ok,2026-11-02,2026-11-02
 steven feifke and friends 10th album celebration,STEVEN FEIFKE & FRIENDS - 10TH ALBUM CELEBRATION,,,,,,,,not_found,2026-11-02,2026-11-04
+steven maglio,Steven Maglio,,,,,,0.32,,,2026-12-12,
 steven page,Steven Page,160fRY4TZO7VQmKFQWNBV4,Steven Page,,,,0.29,K8vZ917GHof,ok,2026-11-02,2026-11-02
 steven salcedo,Steven Salcedo,5pfQncUmILL9hy7R1QA4tz,Steven Salcedo,,,,,K8vZ917hxLf,ok,2026-11-02,2026-11-11
 stevie b,Stevie B,6V7pNWhlJpD0s0bMdB1PU9,,,,,0.47,K8vZ91715X7,,2026-11-25,
@@ -14906,6 +14979,7 @@ superunknown 35 tour,Superunknown: The 35 Tour,,,,,,,,not_found,2026-11-07,2026-
 supervillains,The Supervillains,0LN8DYo6VtPVK0WQ3g6AXJ,The Supervillains,,,,,K8vZ917uKp0,ok,2026-11-19,2026-11-19
 suplecs,Suplecs,2lR1UH6CweMGHp5TfLz3j9,Suplecs,,,,,K8vZ917u9c7,ok,2026-11-02,2026-11-09
 surabhi ensemble,Surabhi Ensemble,,,,,,0.33,,,2026-11-26,
+surefire hive dead awake inherit earth,"Surefire, Hive, Dead/Awake, Inherit the Earth",,,,,,,,,2026-12-12,
 surefire soul ensemble,Surefire Soul Ensemble,5vdTwIo9GoUu8IVLyJavsZ,The Sure Fire Soul Ensemble,,,,0.0,,ok,2026-11-19,2026-11-19
 surely tempo,Surely Tempo,70zssbn2dycY2RzSGLbWGQ,Surely Tempo,,,,0.31,K8vZ917hdIV,ok,2026-11-02,2026-11-02
 surely tempo carver commodore,"Surely Tempo, Carver Commodore",,,,,,,,not_found,2026-11-07,2026-11-08
@@ -15135,6 +15209,7 @@ techno,TECHNO,,,,,,0.26,,not_found,2026-11-17,2026-11-17
 ted nugent,Ted Nugent,21ysNsPzHdqYN2fQ75ZswG,Ted Nugent,,,,0.4,K8vZ91718jV,ok,2026-11-02,2026-11-13
 ted rosenthal,Ted Rosenthal,6lEBH5FZT6TwLtvr7pMW9R,Ted Rosenthal,,,,,K8vZ9175uvf,ok,2026-11-02,2026-11-05
 ted sablay celebrates beatles,Ted Sablay Celebrates The Beatles,,,,,,,,,2026-11-30,
+ted torres martin,Ted Torres Martin,,,,,,0.29,,,2026-12-12,
 ted vigil,Ted Vigil,4CueeabkvIoUky2eFqEgrA,Ted Vigil,,,,0.24,K8vZ917CBxf,ok,2026-11-02,2026-11-03
 tedd firth big band,Tedd Firth Big Band,,,,,,,,,2026-11-02,
 teddy and rough riders,Teddy and the Rough Riders,,,,,,0.29,,,2026-11-22,
@@ -15297,6 +15372,7 @@ this is kit,This Is The Kit,0ZUyFEafMwocvApBjTXvdo,This Is The Kit,,,,0.31,,ok,2
 this is lorelei,This Is Lorelei,0GmYGGZZIU8vHbI0bAXZun,This Is Lorelei,,,,0.46,K8vZ917jsV7,ok,2026-11-02,2026-11-03
 this might get weird,This Might Get Weird,,,,,,0.36,,not_found,2026-11-02,2026-11-05
 this must be place black friday,This Must Be The Place: Black Friday,,,,,,,,not_found,2026-11-02,2026-11-12
+this never happened,This Never Happened,,,,,,0.35,,,2026-12-12,
 thom chapman w boy orbison and larcine,Thom Chapman w/ Boy Orbison and Larcine,,,,,,,,,2026-11-20,
 thomas cain,Thomas Cain,6jO1jasSekKgUBMgl7FDx8,Thomas Cain,,,,0.3,K8vZ917j9O0,ok,2026-11-02,2026-11-09
 thomas csorba,Thomas Csorba,,,,,,0.15,,,2026-11-28,
@@ -15562,6 +15638,7 @@ touche amore,Touche Amore,16QCJENzcdhwka9bTKYMVB,Touché Amoré,,,,0.41,K8vZ917G
 toure,Toure,1OXhvSQDWPFqq6v2bhY17X,Toure,,,,,K8vZ917bKr0,ok,2026-11-06,2026-11-06
 tove lo,Tove Lo,4NHQUGzhtTLFvgF5SZesLK,Tove Lo,,,,0.57,K8vZ9173pH7,ok,2026-11-02,2026-11-02
 tower of power,Tower of Power,0JCxGVxsISZzJHJPUOtceB,Tower Of Power,,,,0.43,K8vZ9171GZf,ok,2026-11-02,2026-11-03
+town pants,The Town Pants,,,,,,0.0,,,2026-12-12,
 township rebellion,Township Rebellion,4gGD7nrLZRnnCSz3KGEu4R,Township Rebellion,,,,,K8vZ917u53f,ok,2026-11-03,2026-11-11
 tox c and dj baby van beezly flirt a wlw and flinta event,ToX!c and DJ Baby Van Beezly Present: Flirt… A WLW & FLINTA event,,,,,,,,not_found,2026-11-02,2026-11-13
 toxe deer park,"Toxe, Deer park",,,,,,,,not_found,2026-11-17,2026-11-17
@@ -15645,7 +15722,7 @@ trey anastasio,Trey Anastasio,3Felk6Y6jjU00yE1XTOqKZ,Trey Anastasio,,,,0.55,K8vZ
 trey daniels,Trey Daniels,7AbIL3K96H9M8v0otlxqpD,Trey Daniels,,,,0.0,,ok,2026-11-10,2026-11-11
 trey gonzalez,Trey Gonzalez,0WiEyzCMXJJhI4ereD3urR,Trey Gonzalez,,,,0.29,,ok,2026-11-03,2026-11-16
 trey hensley,Trey Hensley,,,,,,0.35,,,2026-11-20,
-trey lewis,TREY LEWIS,15tTVhFpH8EFXeDgO9xkRO,Trey Lewis,,,,0.68,,ok,2026-11-02,2026-11-06
+trey lewis,TREY LEWIS,15tTVhFpH8EFXeDgO9xkRO,Trey Lewis,,,,0.68,K8vZ917QJMV,ok,2026-11-02,2026-11-06
 trey lewis hardcore country tour,Trey Lewis - Hardcore Country Tour,,,,,,,,,2026-12-09,
 trey magnifique,Trey Magnifique,61U1gh2h6YJoQQp8EBSd4e,Trey Magnifique,,,,0.0,K8vZ917jC_V,ok,2026-11-10,2026-11-11
 trey magnifique chaki funk wizard,Trey Magnifique | Chaki the Funk Wizard,,,,,,,,not_found,2026-11-10,2026-11-11
@@ -15692,7 +15769,7 @@ triptides mobius trip eunoian,"Triptides, Mobius Trip, Eunoian",,,,,,,,not_found
 triptych,Triptych,,,,,,0.3,,,2026-11-22,
 triptykh,TRIPTYKH,3MOapFRDlfT55vNqZgf026,TRIPTYKH,,,,0.27,,ok,2026-11-02,2026-11-16
 trish toledo,Trish Toledo,2ZZZ8cXLBRgiH6fiwaA0Ah,Trish Toledo,,,,0.37,K8vZ9179G97,ok,2026-11-02,2026-11-02
-trish toledo charities,"Trish Toledo, The Charities",,,,,,,,,2026-12-08,
+trish toledo charities,"Trish Toledo, The Charities",,,,,,0.37,,,2026-12-08,
 trish toledo mananas,"Trish Toledo, the Mananas",,,,,,,,,2026-11-02,
 trisha paytas,Trisha Paytas,5XfBH1AT964RDzmE8MZURI,Trisha Paytas,,,,0.52,K8vZ9179qkf,ok,2026-11-02,2026-11-03
 tristan damron followed by sinferno cabaret,TRISTAN DAMRON followed by Sinferno Cabaret,,,,,,,,not_found,2026-11-14,2026-11-15
@@ -15743,6 +15820,7 @@ true north jazz project,True North Jazz Project,3wYQP6Zs9TGw5JANGdeupz,True Nort
 true widow,True Widow,7fS59zKuYPKhYlTGdg2PyM,True Widow,,,,0.27,K8vZ917uUtf,ok,2026-11-02,2026-11-08
 truman flyer,Truman Flyer,4OCvhW1RJGxHlT7jNjlLvq,Truman Flyer,,,,0.29,K8vZ917rmGV,ok,2026-11-13,2026-11-13
 truman sinclair,Truman Sinclair,6blV8nsJMWan2a2sYFyxVG,Truman Sinclair,,,,0.47,K8vZ917ra-0,ok,2026-11-02,2026-11-08
+truslow,Truslow,,,,,,0.0,,,2026-12-12,
 truslow woodlands tavern,TRUSLOW at Woodlands Tavern,,,,,,,,,2026-11-26,
 truss sarah cowan dimwit,Truss * Sarah Cowan * Dimwit,,,,,,,,,2026-11-30,
 truss w sarah cowan and dimwit,Truss w/ Sarah Cowan & Dimwit,,,,,,,,,2026-11-24,
@@ -16004,6 +16082,7 @@ uptown jazz orchestra,Uptown Jazz Orchestra,6zzy3fPEsHaIcjOC34FzQ2,Uptown Jazz O
 uptown jazz orchestra with scott johnson,The Uptown Jazz Orchestra with Scott Johnson,,,,,,,,not_found,2026-11-02,2026-11-04
 uptown music collective,Uptown Music Collective,,,,,,0.0,,not_found,2026-11-19,2026-11-19
 ural thomas and pain,Ural Thomas & The Pain,,,,,,0.0,,,2026-12-04,
+urban music festival,Urban Music Festival,,,,,,0.0,,,2026-12-12,
 urban waste,Urban Waste,,,,,,,K8vZ917uVN0,,2026-11-22,
 urbana tacos and tequila tour,Urbana Tacos and Tequila Tour,,,,,,0.37,,,2026-12-03,
 urge,The Urge,3ewpPJWBH1eiTYj9cZEce2,The Urge,,,,0.4,K8vZ9171pkf,ok,2026-11-02,2026-11-09
@@ -16199,6 +16278,7 @@ violet,Violet,,,,,,0.0,,not_found,2026-11-19,2026-11-20
 violet and undercurrents,Violet and the Undercurrents,6ho9R2GeEphDsRUl6jIklo,Violet and the Undercurrents,,,,0.23,K8vZ917jjJV,ok,2026-11-02,2026-11-09
 violet grohl,Violet Grohl,3PbVZAe3y6cQKBDdG2YASB,Violet Grohl,,,,0.4,K8vZ917Qlcf,ok,2026-11-02,2026-11-03
 viot,VIOT,,,,,,0.4,,,2026-11-26,
+virginia,Virginia,,,,,,0.0,,,2026-12-12,
 virginia arts festival,Virginia Arts Festival,,,,,,0.34,,not_found,2026-11-19,2026-11-19
 virginia coalition,Virginia Coalition,7AtJQjZylo8J5Ow69TXACZ,Virginia Coalition,,,,0.37,K8vZ9171XK7,ok,2026-11-02,2026-11-06
 virginia craft beer and wine festival,Virginia Craft Beer and Wine Festival,,,,,,0.37,,not_found,2026-11-02,2026-11-16
@@ -16235,6 +16315,7 @@ voltaege fest 2026 kept on hold wipeout follow protocol nicole alexis when sun s
 voltaege fest 2026 kept on hold wipeout follow protocol vampire cowgirl,"Voltaege Fest 2026, Kept on Hold, WIPEOUT, Follow The Protocol, Vampire Cowgirl",,,,,,,,not_found,2026-11-18,2026-11-18
 voltaege fest 2026 love circle blank heartbreak america marble teeth post eden capstone volunteers,"Voltaege Fest 2026, Love Circle, The Blank, Heartbreak America, marble teeth, Post Eden, The Capstone Volunteers",,,,,,,,not_found,2026-11-02,2026-11-09
 voltaege fest 2026 love circle heartbreak america marble teeth post eden capstone volunteers,"Voltaege Fest 2026, Love Circle, Heartbreak America, marble teeth, Post Eden, The Capstone Volunteers",,,,,,,,,2026-11-22,
+vonda shepard,Vonda Shepard,,,,,,0.0,,,2026-12-12,
 vonoff1700,VonOff1700,47UhY4DqayBiq2gp43WOcZ,VonOff1700,,,,0.46,K8vZ917qA80,ok,2026-11-02,2026-11-09
 voodoo allman brothers band,Voodoo Allman Brothers Band,,,,,,,,not_found,2026-11-10,2026-11-11
 voodoo beatles,Voodoo Beatles,492ikonfOO7PtNtQZECrqR,Voodoo Beats,,,,,,ok,2026-11-02,2026-11-09
@@ -16259,7 +16340,7 @@ voyage a journey tribute band,Voyage - A Journey Tribute Band,,,,,,0.34,,not_fou
 voyage celebrating music of journey,Voyage - Celebrating The Music of Journey,,,,,,0.34,K8vZ917Gm77,not_found,2026-11-02,2026-11-03
 voyager,Voyager,,,,,,0.29,,,2026-11-22,
 voz de mando,Voz De Mando,5sLCZx5RvQ1Cv6kguDLCLx,Voz De Mando,,,,0.4,K8vZ917ubD0,ok,2026-11-02,2026-11-09
-vreid,Vreid,2KvwC4Kmp2U8XnKr5Yr1hm,,,,,,K8vZ917GoX0,,2026-12-10,
+vreid,Vreid,2KvwC4Kmp2U8XnKr5Yr1hm,,,,,0.31,K8vZ917GoX0,,2026-12-10,
 vs self,Vs Self,4417xRt2a90h8KtmfsaWL8,Vs Self,,,,0.6,K8vZ917h8E7,ok,2026-11-11,2026-11-11
 vulgar display of pantera,Vulgar Display Of Pantera,,,,,,0.29,,not_found,2026-11-02,2026-11-05
 vyntyge skynyrd,Vyntyge Skynyrd,,,,,,0.36,K8vZ917fK2V,not_found,2026-11-02,2026-11-12
@@ -16294,6 +16375,7 @@ walker and royce,Walker & Royce,1lAwVq9MxNJkB0dEY6xNoV,Walker & Royce,,,,0.57,,o
 walker montgomery,Walker Montgomery,,,,,,0.6,K8vZ917ph6V,,2026-12-02,
 walker roaders,The Walker Roaders,2n5eQP4bGPvmr0VKQKgspg,The Walker Roaders,,,,,K8vZpZA6datk,ok,2026-11-16,2026-11-16
 walkin line,Walkin the Line,,,,,,0.3,,,2026-11-26,
+walking blue with palova catnap and foxlair,"Walking Blue with Palova, Catnap, and Foxlair",,,,,,,,,2026-12-12,
 wall of sound,Wall of Sound,6EhZ1dystuVLBs6eFvHcLE,Wall Of Sound,,,,,,ok,2026-11-12,2026-11-12
 wall of sound allman jerry band,Wall of Sound + Allman Jerry Band,,,,,,,,,2026-12-09,
 wall street rocks,Wall Street Rocks,,,,,,,K8vZ9178xQ0,,2026-11-02,
@@ -16569,7 +16651,7 @@ wild child jim morrison celebration w santana ways,Wild Child - Jim Morrison Cel
 wild feathers,The Wild Feathers,5YENCIQVzziCFdoVWc26Bn,The Wild Feathers,,,,0.38,K8vZ9172aq7,ok,2026-11-10,2026-11-11
 wild horses,Wild Horses,5uUudUq1Ignnm2v3BMX88D,Wild Horses,,,,0.48,K8vZ9171Xe0,ok,2026-11-02,2026-11-06
 wild pink,Wild Pink,2BS3fywRW33o5GygfzZaOZ,Wild Pink,,,,0.42,K8vZ9179SR0,ok,2026-11-02,2026-11-04
-wild rumours,Wild Rumours,,,,,,,,,2026-12-10,
+wild rumours,Wild Rumours,,,,,,0.31,,,2026-12-10,
 wild rumours a fleetwood mac experience,Wild Rumours: A Fleetwood Mac Experience,,,,,,0.29,,not_found,2026-11-03,2026-11-06
 wild rumours fleetwood mac tribute,Wild Rumours - Fleetwood Mac Tribute,,,,,,0.27,Z7r9jZaoAq,not_found,2026-11-02,2026-11-05
 wild west fest,The Wild West Fest,,,,,,0.0,,not_found,2026-11-19,2026-11-20
@@ -16585,6 +16667,7 @@ wildwoods,THE WILDWOODS,2wPWBhOid8BNr5lgEf8GKe,The Wildwoods,,,,0.0,K8vZ917rR-V,
 wildwoods building,"The Wildwoods, The Building",,,,,,0.0,,not_found,2026-11-02,2026-11-11
 will bernard,Will Bernard,,,,,,,K8vZ9175-GV,,2026-12-02,
 will circle be unbroken,Will The Circle Be Unbroken,,,,,,0.28,K8vZ917L9s7,not_found,2026-11-02,2026-11-06
+will clarke,Will Clarke,,,,,,0.51,,,2026-12-12,
 will dempsey,Will Dempsey,6EwJep0jBRD2MMG3BLH6dd,Will Dempsey,,,,0.29,K8vZ917r8q7,ok,2026-11-02,2026-11-03
 will donato,Will Donato,0m8061Uhsuwz9fv6AJGOs9,Will Donato,,,,0.19,K8vZ917qFI0,ok,2026-11-02,2026-11-08
 will downing,Will Downing,69k2JfIQxMpBbc1wtmHWZY,Will Downing,,,,0.41,K8vZ9171pVf,ok,2026-11-02,2026-11-03
@@ -16617,6 +16700,7 @@ willy chirino,Willy Chirino,4dvonCK12HCv1UUryzRppO,Willy Chirino,,,,0.37,,ok,202
 willy chirino and lissette navidad en familia,Willy Chirino & Lissette Navidad en Familia,,,,,,0.37,K8vZ917_JuV,not_found,2026-11-19,2026-11-19
 willy porter,Willy Porter,25T5lTKkgpYSdPuj2oCMH4,Willy Porter,,,,0.41,K8vZ9171QuV,ok,2026-11-02,2026-11-06
 willy rodriguez quartet,Willy Rodriguez Quartet,,,,,,,,not_found,2026-11-06,2026-11-06
+willy rodriguez quintet,Willy Rodriguez Quintet,,,,,,,,,2026-12-12,
 wilmah,Wilmah,3alzUqwOo4TgcCuzQKME9J,Wilmah,,,,0.24,K8vZ917_E_f,ok,2026-11-02,2026-11-11
 wilmington symphony orchestra,Wilmington Symphony Orchestra,,,,,,,Z7r9jZa1oe,not_found,2026-11-02,2026-11-03
 wilson fairchild,Wilson Fairchild,,,,,,0.38,,,2026-11-22,
@@ -16809,6 +16893,7 @@ yacht rock revue,Yacht Rock Revue,5vJbbFDnRQql9BtSgR9vZH,Yacht Rock Revue,,,,0.4
 yacht rock schooner,Yacht Rock Schooner,,,,,,0.27,,,2026-11-26,
 yacht rocket,Yacht Rocket,,,,,,,,,2026-11-02,
 yachtley crew,Yachtley Crew,1MKnjx7jf1vRZEUz6gfQv5,Yächtley Crëw,,,,0.45,K8vZ917paLf,ok,2026-11-02,2026-11-04
+yachtopia s band new years day yacht rock party,Yachtopia's Live Band New Years Day Yacht Rock Party!,,,,,,,,,2026-12-12,
 yachtopia s band yacht rock party,Yachtopia's Live Band Yacht Rock Party!,,,,,,,,not_found,2026-11-02,2026-11-12
 yachty by nature,Yachty By Nature,,,,,,0.22,,,2026-12-02,
 yachty by nature america s yacht rock band,Yachty By Nature (America's Yacht Rock Band),,,,,,,,,2026-12-05,
@@ -16959,6 +17044,7 @@ zen tricksters,Zen Tricksters,,,,,,0.0,,,2026-11-26,
 zendog,Zendog,,,,,,0.0,,,2026-11-19,
 zepalive,ZepAlive ,,,,,,,,,2026-11-02,
 zephyr love grizzlies and jackie and idiots,"Zephyr Love, Grizzlies, and Jackie & The Idiots",,,,,,,,,2026-11-03,
+zephyr love w rellick,Zephyr Love W/ Rellick,,,,,,,,,2026-12-12,
 zepparella,Zepparella,7bJESjC0NLhCxBCIRzLkiv,Zepparella,,,,0.26,K8vZ917GIif,ok,2026-11-02,2026-11-08
 zepparella female led zeppelin tribute,Zepparella (Female Led Zeppelin Tribute),,,,,,0.26,,not_found,2026-11-02,2026-11-04
 zeppelin usa,Zeppelin USA,,,,,,0.36,K8vZ917oD87,not_found,2026-11-02,2026-11-03
