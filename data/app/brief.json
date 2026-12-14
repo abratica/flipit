@@ -1,44 +1,18 @@
 {
- "generated_at": "2026-12-13T01:29:36.442989+00:00",
- "date": "2026-12-12",
- "days_collected": 39,
+ "generated_at": "2026-12-14T01:18:09.648961+00:00",
+ "date": "2026-12-13",
+ "days_collected": 40,
  "breakeven_markup": 1.41,
  "tracking": {
-  "upcoming_shows": 44168,
-  "venues": 5664,
-  "artists": 17077,
-  "new_shows_today": 467,
-  "new_venues_today": 19,
+  "upcoming_shows": 43438,
+  "venues": 5672,
+  "artists": 17117,
+  "new_shows_today": 339,
+  "new_venues_today": 8,
   "shows_with_resale_data": 0,
   "completed_shows_scored": 0
  },
  "onsales_this_week": [
-  {
-   "show": "SMASH disco~glam~metal~punk-hiphop",
-   "artist": "SMASH disco~glam~metal~punk-hiphop",
-   "venue": "Dante's",
-   "city": "Portland",
-   "state": "OR",
-   "date": "2026-12-26",
-   "face_min": 1.05,
-   "url": "https://www.ticketweb.com/event/smash-discoglammetalpunk-hiphop-dantes-tickets/14053144",
-   "onsale_at": "2026-12-13T07:30:00Z",
-   "spotify_followers": null,
-   "city_dates": 8.0
-  },
-  {
-   "show": "Gianmarco",
-   "artist": "Gian Marco",
-   "venue": "Howard Theatre",
-   "city": "Washington",
-   "state": "DC",
-   "date": "2027-04-18",
-   "face_min": 116.71,
-   "url": "https://www.ticketweb.com/event/gianmarco-howard-theatre-tickets/15106193",
-   "onsale_at": "2026-12-13T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
   {
    "show": "Country Superstar Pam Tillis",
    "artist": "Country Superstar Pam Tillis",
@@ -53,14 +27,14 @@
    "city_dates": 1.0
   },
   {
-   "show": "In The Round with Carolyn Dawn Johnson, Rebecca Lynn Howard & Rachel Thibodeau",
-   "artist": "Carolyn Dawn Johnson",
+   "show": "In The Round with Jenn Bostic, Emily Shackelton, Sarah Darling & Brian Sutherland",
+   "artist": "Sarah Darling",
    "venue": "The Bluebird Cafe",
    "city": "Nashville",
    "state": "TN",
    "date": "2026-12-18",
-   "face_min": 27.63,
-   "url": "https://www.ticketweb.com/event/in-the-round-with-carolyn-the-bluebird-cafe-tickets/14444484",
+   "face_min": 21.49,
+   "url": "https://www.ticketweb.com/event/in-the-round-with-jenn-the-bluebird-cafe-tickets/14444474",
    "onsale_at": "2026-12-14T14:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
@@ -79,6 +53,19 @@
    "city_dates": 4.0
   },
   {
+   "show": "Sunday Spotlight with Anna Wescoat; Presented by Southbound Tequila",
+   "artist": "Sunday Spotlight with Anna Wescoat; Presented by Southbound Tequila",
+   "venue": "The Bluebird Cafe",
+   "city": "Nashville",
+   "state": "TN",
+   "date": "2026-12-20",
+   "face_min": 21.49,
+   "url": "https://www.ticketweb.com/event/sunday-spotlight-with-anna-wescoat-the-bluebird-cafe-tickets/14444514",
+   "onsale_at": "2026-12-14T14:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
    "show": "In The Round with Dylan Altman, Marshall Altman & Brice Long",
    "artist": "Brice Long",
    "venue": "The Bluebird Cafe",
@@ -92,27 +79,14 @@
    "city_dates": 1.0
   },
   {
-   "show": "Writers Night hosted by Steve Goodie",
-   "artist": "Writers Night hosted by Steve Goodie",
-   "venue": "The Bluebird Cafe",
-   "city": "Nashville",
-   "state": "TN",
-   "date": "2026-12-20",
-   "face_min": 4.86,
-   "url": "https://www.ticketweb.com/event/writers-night-hosted-by-steve-the-bluebird-cafe-tickets/14444524",
-   "onsale_at": "2026-12-14T14:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 7.0
-  },
-  {
-   "show": "In The Round with Jenn Bostic, Emily Shackelton, Sarah Darling & Brian Sutherland",
-   "artist": "Sarah Darling",
+   "show": "In The Round with Carolyn Dawn Johnson, Rebecca Lynn Howard & Rachel Thibodeau",
+   "artist": "Carolyn Dawn Johnson",
    "venue": "The Bluebird Cafe",
    "city": "Nashville",
    "state": "TN",
    "date": "2026-12-18",
-   "face_min": 21.49,
-   "url": "https://www.ticketweb.com/event/in-the-round-with-jenn-the-bluebird-cafe-tickets/14444474",
+   "face_min": 27.63,
+   "url": "https://www.ticketweb.com/event/in-the-round-with-carolyn-the-bluebird-cafe-tickets/14444484",
    "onsale_at": "2026-12-14T14:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
@@ -131,17 +105,30 @@
    "city_dates": 1.0
   },
   {
-   "show": "Sunday Spotlight with Anna Wescoat; Presented by Southbound Tequila",
-   "artist": "Sunday Spotlight with Anna Wescoat; Presented by Southbound Tequila",
+   "show": "Writers Night hosted by Steve Goodie",
+   "artist": "Writers Night hosted by Steve Goodie",
    "venue": "The Bluebird Cafe",
    "city": "Nashville",
    "state": "TN",
    "date": "2026-12-20",
-   "face_min": 21.49,
-   "url": "https://www.ticketweb.com/event/sunday-spotlight-with-anna-wescoat-the-bluebird-cafe-tickets/14444514",
+   "face_min": 4.86,
+   "url": "https://www.ticketweb.com/event/writers-night-hosted-by-steve-the-bluebird-cafe-tickets/14444524",
    "onsale_at": "2026-12-14T14:00:00Z",
    "spotify_followers": null,
-   "city_dates": 1.0
+   "city_dates": 7.0
+  },
+  {
+   "show": "Talib Kweli",
+   "artist": "Talib Kweli",
+   "venue": "Jimmy's Jazz and Blues Club",
+   "city": "Portsmouth",
+   "state": "NH",
+   "date": "2027-02-27",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/talib-kweli-portsmouth-new-hampshire-02-27-2027/event/0100658B2A93C510",
+   "onsale_at": "2026-12-14T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 4.0
   },
   {
    "show": "K\u00e4\u00e4rij\u00e4 - Eurodisko World Tour",
@@ -162,9 +149,9 @@
    "venue": "Jimmy's Jazz and Blues Club",
    "city": "Portsmouth",
    "state": "NH",
-   "date": "2027-02-27",
+   "date": "2027-02-26",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/talib-kweli-portsmouth-new-hampshire-02-27-2027/event/0100658B21E5B2C9",
+   "url": "https://www.ticketmaster.com/talib-kweli-portsmouth-new-hampshire-02-26-2027/event/0100658B1EC4AAB8",
    "onsale_at": "2026-12-14T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 4.0
@@ -203,33 +190,20 @@
    "state": "NH",
    "date": "2027-02-27",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/talib-kweli-portsmouth-new-hampshire-02-27-2027/event/0100658B2A93C510",
+   "url": "https://www.ticketmaster.com/talib-kweli-portsmouth-new-hampshire-02-27-2027/event/0100658B21E5B2C9",
    "onsale_at": "2026-12-14T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 4.0
   },
   {
-   "show": "Talib Kweli",
-   "artist": "Talib Kweli",
-   "venue": "Jimmy's Jazz and Blues Club",
-   "city": "Portsmouth",
-   "state": "NH",
-   "date": "2027-02-26",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/talib-kweli-portsmouth-new-hampshire-02-26-2027/event/0100658B1EC4AAB8",
-   "onsale_at": "2026-12-14T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 4.0
-  },
-  {
-   "show": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Chicago, IL!",
+   "show": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Phoenix, AZ!",
    "artist": "ONEWE",
-   "venue": "Studebaker Theater",
-   "city": "Chicago",
-   "state": "IL",
-   "date": "2027-01-15",
+   "venue": "The Nile Theater",
+   "city": "Mesa",
+   "state": "AZ",
+   "date": "2027-01-27",
    "face_min": 25.23,
-   "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-studebaker-theater-tickets/15094183",
+   "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-the-nile-theater-tickets/15094233",
    "onsale_at": "2026-12-14T16:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
@@ -248,6 +222,45 @@
    "city_dates": 1.0
   },
   {
+   "show": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Kansas City, MO!",
+   "artist": "ONEWE",
+   "venue": "Gem Theater",
+   "city": "Kansas City",
+   "state": "MO",
+   "date": "2027-01-19",
+   "face_min": 25.23,
+   "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-gem-theater-tickets/15094203",
+   "onsale_at": "2026-12-14T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Minneapolis, MN!",
+   "artist": "ONEWE",
+   "venue": "The Cowles Center",
+   "city": "Minneapolis",
+   "state": "MN",
+   "date": "2027-01-17",
+   "face_min": 25.23,
+   "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-the-cowles-center-tickets/15094193",
+   "onsale_at": "2026-12-14T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Detroit, MI!",
+   "artist": "ONEWE",
+   "venue": "Garden Theater at Midtown",
+   "city": "Detroit",
+   "state": "MI",
+   "date": "2027-01-13",
+   "face_min": 25.23,
+   "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-garden-theater-at-midtown-tickets/15094173",
+   "onsale_at": "2026-12-14T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
    "show": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in San Antonio, TX!",
    "artist": "ONEWE",
    "venue": "The Rock Box",
@@ -256,6 +269,19 @@
    "date": "2027-01-24",
    "face_min": 25.23,
    "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-the-rock-box-tickets/15094223",
+   "onsale_at": "2026-12-14T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Washington, D.C.!",
+   "artist": "ONEWE",
+   "venue": "Bethesda Theater",
+   "city": "Bethesda",
+   "state": "MD",
+   "date": "2027-01-08",
+   "face_min": 25.23,
+   "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-bethesda-theater-tickets/15094143",
    "onsale_at": "2026-12-14T16:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
@@ -274,14 +300,40 @@
    "city_dates": 1.0
   },
   {
-   "show": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Kansas City, MO!",
+   "show": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Chicago, IL!",
    "artist": "ONEWE",
-   "venue": "Gem Theater",
-   "city": "Kansas City",
-   "state": "MO",
-   "date": "2027-01-19",
+   "venue": "Studebaker Theater",
+   "city": "Chicago",
+   "state": "IL",
+   "date": "2027-01-15",
    "face_min": 25.23,
-   "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-gem-theater-tickets/15094203",
+   "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-studebaker-theater-tickets/15094183",
+   "onsale_at": "2026-12-14T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Columbus, OH!",
+   "artist": "ONEWE",
+   "venue": "The King of Clubs",
+   "city": "Columbus",
+   "state": "OH",
+   "date": "2027-01-12",
+   "face_min": 25.23,
+   "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-the-king-of-clubs-tickets/15094163",
+   "onsale_at": "2026-12-14T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Dallas, TX!",
+   "artist": "ONEWE",
+   "venue": "Gilley's Dallas",
+   "city": "Dallas",
+   "state": "TX",
+   "date": "2027-01-21",
+   "face_min": 25.23,
+   "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-gilleys-dallas-tickets/15094213",
    "onsale_at": "2026-12-14T16:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
@@ -313,80 +365,15 @@
    "city_dates": 1.0
   },
   {
-   "show": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Washington, D.C.!",
-   "artist": "ONEWE",
-   "venue": "Bethesda Theater",
-   "city": "Bethesda",
-   "state": "MD",
-   "date": "2027-01-08",
-   "face_min": 25.23,
-   "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-bethesda-theater-tickets/15094143",
-   "onsale_at": "2026-12-14T16:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Dallas, TX!",
-   "artist": "ONEWE",
-   "venue": "Gilley's Dallas",
-   "city": "Dallas",
-   "state": "TX",
-   "date": "2027-01-21",
-   "face_min": 25.23,
-   "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-gilleys-dallas-tickets/15094213",
-   "onsale_at": "2026-12-14T16:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Columbus, OH!",
-   "artist": "ONEWE",
-   "venue": "The King of Clubs",
-   "city": "Columbus",
-   "state": "OH",
-   "date": "2027-01-12",
-   "face_min": 25.23,
-   "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-the-king-of-clubs-tickets/15094163",
-   "onsale_at": "2026-12-14T16:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Detroit, MI!",
-   "artist": "ONEWE",
-   "venue": "Garden Theater at Midtown",
-   "city": "Detroit",
-   "state": "MI",
-   "date": "2027-01-13",
-   "face_min": 25.23,
-   "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-garden-theater-at-midtown-tickets/15094173",
-   "onsale_at": "2026-12-14T16:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Minneapolis, MN!",
-   "artist": "ONEWE",
-   "venue": "The Cowles Center",
-   "city": "Minneapolis",
-   "state": "MN",
-   "date": "2027-01-17",
-   "face_min": 25.23,
-   "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-the-cowles-center-tickets/15094193",
-   "onsale_at": "2026-12-14T16:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Phoenix, AZ!",
-   "artist": "ONEWE",
-   "venue": "The Nile Theater",
-   "city": "Mesa",
-   "state": "AZ",
-   "date": "2027-01-27",
-   "face_min": 25.23,
-   "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-the-nile-theater-tickets/15094233",
-   "onsale_at": "2026-12-14T16:00:00Z",
+   "show": "Chris Cagle",
+   "artist": "Chris Cagle",
+   "venue": "8 Seconds Saloon",
+   "city": "Indianapolis",
+   "state": "IN",
+   "date": "2027-03-20",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/chris-cagle-indianapolis-indiana-03-20-2027/event/0500658B451241D2",
+   "onsale_at": "2026-12-14T17:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
@@ -402,6 +389,19 @@
    "onsale_at": "2026-12-14T17:00:00Z",
    "spotify_followers": null,
    "city_dates": 7.0
+  },
+  {
+   "show": "K\u00e4\u00e4rij\u00e4",
+   "artist": "K\u00e4\u00e4rij\u00e4",
+   "venue": "Meow Wolf Denver",
+   "city": "Denver",
+   "state": "CO",
+   "date": "2027-03-14",
+   "face_min": null,
+   "url": "https://tickets.meowwolf.com/denver/events/kaarija2/",
+   "onsale_at": "2026-12-14T17:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 3.0
   }
  ],
  "movers": [],
@@ -413,30 +413,30 @@
   "sources": {
    "ticketmaster": {
     "ok": true,
-    "calls": 182,
+    "calls": 178,
     "errors": 0,
     "last_error": null,
-    "events": 26290,
+    "events": 25793,
     "failed_states": [],
     "skipped_events": 0
    },
    "seatgeek": {
     "ok": true,
-    "calls": 374,
+    "calls": 367,
     "errors": 0,
     "last_error": null,
-    "events": 34315,
+    "events": 33861,
     "failed_states": []
    }
   },
   "notes": [],
   "face_value_missing_pct": 77.3,
-  "match_rate_pct": 61.2,
-  "seatgeek_only_shows": 18228,
+  "match_rate_pct": 61.5,
+  "seatgeek_only_shows": 17988,
   "onsale_time_known_pct": 99.9,
-  "run_minutes": 7.9,
+  "run_minutes": 7.2,
   "seatgeek_status_values": {
-   "normal": 34315
+   "normal": 33861
   },
   "ok": true,
   "watchlist": {
@@ -447,8 +447,8 @@
   }
  },
  "stubhub": {
-  "days_checked": 23,
-  "shows_with_prices": 67,
+  "days_checked": 24,
+  "shows_with_prices": 68,
   "rising": [
    {
     "show_id": "tm:G5viZ_plKWTt5",
@@ -459,10 +459,10 @@
     "date": "2027-02-06",
     "first_day": "2026-11-20",
     "first_price": 81.0,
-    "latest_price": 183.0,
-    "growth": 2.26,
-    "days": 23,
-    "cheapest_listings_gone_overnight": 0.25
+    "latest_price": 184.0,
+    "growth": 2.27,
+    "days": 24,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "sg:18784656",
@@ -475,8 +475,8 @@
     "first_price": 134.0,
     "latest_price": 266.0,
     "growth": 1.99,
-    "days": 23,
-    "cheapest_listings_gone_overnight": 0.14
+    "days": 24,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:vv177Z_4GkwLmmiX",
@@ -491,20 +491,6 @@
     "growth": 1.62,
     "days": 6,
     "cheapest_listings_gone_overnight": 0.75
-   },
-   {
-    "show_id": "tm:k7vGF_98BUUGu",
-    "artist": "AD\u00c9LA",
-    "venue": "Brooklyn Paramount",
-    "city": "Brooklyn",
-    "state": "NY",
-    "date": "2027-04-24",
-    "first_day": "2026-11-29",
-    "first_price": 208.0,
-    "latest_price": 336.0,
-    "growth": 1.62,
-    "days": 14,
-    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:vv177Z_pGklCqrW5",
@@ -531,8 +517,22 @@
     "first_price": 55.0,
     "latest_price": 87.0,
     "growth": 1.58,
-    "days": 16,
-    "cheapest_listings_gone_overnight": 0.62
+    "days": 17,
+    "cheapest_listings_gone_overnight": 0.12
+   },
+   {
+    "show_id": "tm:k7vGF_98BUUGu",
+    "artist": "AD\u00c9LA",
+    "venue": "Brooklyn Paramount",
+    "city": "Brooklyn",
+    "state": "NY",
+    "date": "2027-04-24",
+    "first_day": "2026-11-29",
+    "first_price": 208.0,
+    "latest_price": 310.0,
+    "growth": 1.49,
+    "days": 15,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "sg:18762145",
@@ -545,8 +545,36 @@
     "first_price": 142.0,
     "latest_price": 206.0,
     "growth": 1.45,
-    "days": 23,
+    "days": 24,
     "cheapest_listings_gone_overnight": 0.0
+   },
+   {
+    "show_id": "tm:Z7r9jZ1AA7UOY",
+    "artist": "Young the Giant",
+    "venue": "McMenamins Crystal Ballroom",
+    "city": "Portland",
+    "state": "OR",
+    "date": "2026-12-13",
+    "first_day": "2026-11-20",
+    "first_price": 91.0,
+    "latest_price": 129.0,
+    "growth": 1.42,
+    "days": 24,
+    "cheapest_listings_gone_overnight": 0.17
+   },
+   {
+    "show_id": "tm:vvG1zZ_pwZ97kW",
+    "artist": "Moneybagg Yo",
+    "venue": "Columbus Civic Center",
+    "city": "Columbus",
+    "state": "GA",
+    "date": "2026-12-19",
+    "first_day": "2026-11-20",
+    "first_price": 64.0,
+    "latest_price": 81.0,
+    "growth": 1.27,
+    "days": 24,
+    "cheapest_listings_gone_overnight": 0.25
    },
    {
     "show_id": "sg:18494071",
@@ -563,34 +591,6 @@
     "cheapest_listings_gone_overnight": 1.0
    },
    {
-    "show_id": "tm:k7vGF_pl5MLgi",
-    "artist": "EJAE",
-    "venue": "Bowery Ballroom",
-    "city": "New York",
-    "state": "NY",
-    "date": "2026-12-14",
-    "first_day": "2026-11-20",
-    "first_price": 172.0,
-    "latest_price": 213.0,
-    "growth": 1.24,
-    "days": 17,
-    "cheapest_listings_gone_overnight": 1.0
-   },
-   {
-    "show_id": "tm:vvG1zZ_pwZ97kW",
-    "artist": "Moneybagg Yo",
-    "venue": "Columbus Civic Center",
-    "city": "Columbus",
-    "state": "GA",
-    "date": "2026-12-19",
-    "first_day": "2026-11-20",
-    "first_price": 64.0,
-    "latest_price": 78.0,
-    "growth": 1.22,
-    "days": 23,
-    "cheapest_listings_gone_overnight": 0.88
-   },
-   {
     "show_id": "tm:Z7r9jZ1AA7yJ3",
     "artist": "Warren Haynes",
     "venue": "Heinz Hall",
@@ -599,10 +599,10 @@
     "date": "2027-03-30",
     "first_day": "2026-11-20",
     "first_price": 70.0,
-    "latest_price": 81.0,
-    "growth": 1.16,
-    "days": 15,
-    "cheapest_listings_gone_overnight": 1.0
+    "latest_price": 82.0,
+    "growth": 1.17,
+    "days": 16,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "sg:18674845",
@@ -615,7 +615,21 @@
     "first_price": 208.0,
     "latest_price": 236.0,
     "growth": 1.13,
-    "days": 23,
+    "days": 24,
+    "cheapest_listings_gone_overnight": 0.0
+   },
+   {
+    "show_id": "tm:k7vGF_pl5MLgi",
+    "artist": "EJAE",
+    "venue": "Bowery Ballroom",
+    "city": "New York",
+    "state": "NY",
+    "date": "2026-12-14",
+    "first_day": "2026-11-20",
+    "first_price": 172.0,
+    "latest_price": 190.0,
+    "growth": 1.1,
+    "days": 18,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -627,24 +641,10 @@
     "date": "2027-04-14",
     "first_day": "2026-11-20",
     "first_price": 151.0,
-    "latest_price": 168.0,
-    "growth": 1.11,
-    "days": 23,
-    "cheapest_listings_gone_overnight": 0.25
-   },
-   {
-    "show_id": "tm:k7vGF_4nHl9NN",
-    "artist": "Cody Johnson",
-    "venue": "MVP Arena",
-    "city": "Albany",
-    "state": "NY",
-    "date": "2027-03-13",
-    "first_day": "2026-11-20",
-    "first_price": 93.0,
-    "latest_price": 102.0,
-    "growth": 1.1,
-    "days": 23,
-    "cheapest_listings_gone_overnight": 0.12
+    "latest_price": 165.0,
+    "growth": 1.09,
+    "days": 24,
+    "cheapest_listings_gone_overnight": 0.29
    },
    {
     "show_id": "sg:18674837",
@@ -655,10 +655,10 @@
     "date": "2027-04-24",
     "first_day": "2026-11-20",
     "first_price": 331.0,
-    "latest_price": 363.0,
-    "growth": 1.1,
-    "days": 23,
-    "cheapest_listings_gone_overnight": 0.12
+    "latest_price": 351.0,
+    "growth": 1.06,
+    "days": 24,
+    "cheapest_listings_gone_overnight": 0.25
    }
   ],
   "falling": [
@@ -673,7 +673,7 @@
     "first_price": 176.0,
     "latest_price": 71.0,
     "growth": 0.4,
-    "days": 22,
+    "days": 23,
     "cheapest_listings_gone_overnight": 0.25
    },
    {
@@ -687,8 +687,8 @@
     "first_price": 535.0,
     "latest_price": 217.0,
     "growth": 0.41,
-    "days": 5,
-    "cheapest_listings_gone_overnight": 0.5
+    "days": 6,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:vvG1zZ_fQg7mxj",
@@ -713,9 +713,9 @@
     "date": "2027-03-05",
     "first_day": "2026-12-05",
     "first_price": 436.0,
-    "latest_price": 222.0,
+    "latest_price": 224.0,
     "growth": 0.51,
-    "days": 8,
+    "days": 9,
     "cheapest_listings_gone_overnight": 0.12
    },
    {
@@ -729,8 +729,8 @@
     "first_price": 514.0,
     "latest_price": 303.0,
     "growth": 0.59,
-    "days": 4,
-    "cheapest_listings_gone_overnight": 0.12
+    "days": 5,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "sg:18763089",
@@ -743,7 +743,7 @@
     "first_price": 82.0,
     "latest_price": 52.0,
     "growth": 0.63,
-    "days": 23,
+    "days": 24,
     "cheapest_listings_gone_overnight": 0.25
    },
    {
@@ -755,38 +755,10 @@
     "date": "2027-03-12",
     "first_day": "2026-11-20",
     "first_price": 72.0,
-    "latest_price": 52.0,
-    "growth": 0.72,
-    "days": 23,
-    "cheapest_listings_gone_overnight": 0.0
-   },
-   {
-    "show_id": "tm:G5viZ_ploiLrd",
-    "artist": "Garth Brooks",
-    "venue": "Simmons Bank Arena",
-    "city": "North Little Rock",
-    "state": "AR",
-    "date": "2027-02-05",
-    "first_day": "2026-11-20",
-    "first_price": 206.0,
-    "latest_price": 159.0,
-    "growth": 0.77,
-    "days": 23,
-    "cheapest_listings_gone_overnight": 0.0
-   },
-   {
-    "show_id": "sg:18822736",
-    "artist": "Le Youth",
-    "venue": "Meow Wolf - Santa Fe",
-    "city": "Santa Fe",
-    "state": "NM",
-    "date": "2027-03-05",
-    "first_day": "2026-11-20",
-    "first_price": 70.0,
-    "latest_price": 54.0,
-    "growth": 0.77,
-    "days": 23,
-    "cheapest_listings_gone_overnight": 0.0
+    "latest_price": 53.0,
+    "growth": 0.74,
+    "days": 24,
+    "cheapest_listings_gone_overnight": 0.25
    },
    {
     "show_id": "tm:1AvfZ_pGkmH2D5-",
@@ -799,12 +771,112 @@
     "first_price": 81.0,
     "latest_price": 63.0,
     "growth": 0.78,
-    "days": 23,
+    "days": 24,
     "cheapest_listings_gone_overnight": 0.0
+   },
+   {
+    "show_id": "tm:Z7r9jZ1AA7oZ9",
+    "artist": "Shane Smith and the Saints",
+    "venue": "Cain's Ballroom",
+    "city": "Tulsa",
+    "state": "OK",
+    "date": "2026-12-03",
+    "first_day": "2026-11-20",
+    "first_price": 61.0,
+    "latest_price": 48.0,
+    "growth": 0.79,
+    "days": 14,
+    "cheapest_listings_gone_overnight": 0.5
+   },
+   {
+    "show_id": "tm:vvG1zZ_KwYl1sq",
+    "artist": "Lil Baby",
+    "venue": "State Farm Arena",
+    "city": "Atlanta",
+    "state": "GA",
+    "date": "2026-12-05",
+    "first_day": "2026-11-20",
+    "first_price": 290.0,
+    "latest_price": 233.0,
+    "growth": 0.8,
+    "days": 16,
+    "cheapest_listings_gone_overnight": 1.0
    }
   ]
  },
  "second_show_added": [
+  {
+   "artist": "Face Vocal Band",
+   "venue": "Paramount Theatre - CO",
+   "city": "Denver",
+   "state": "CO",
+   "original_date": "2026-12-20",
+   "added_date": "2026-12-19",
+   "added_seen": "2026-12-13"
+  },
+  {
+   "artist": "Guster",
+   "venue": "Apres Only at Field Guide Lodge",
+   "city": "Stowe",
+   "state": "VT",
+   "original_date": "2027-01-29",
+   "added_date": "2027-01-20",
+   "added_seen": "2026-12-13"
+  },
+  {
+   "artist": "Camoufly",
+   "venue": "99 Scott",
+   "city": "Brooklyn",
+   "state": "NY",
+   "original_date": "2027-01-30",
+   "added_date": "2027-01-29",
+   "added_seen": "2026-12-13"
+  },
+  {
+   "artist": "Johnny Gill",
+   "venue": "T-Mobile Arena",
+   "city": "Las Vegas",
+   "state": "NV",
+   "original_date": "2027-01-30",
+   "added_date": "2027-02-05",
+   "added_seen": "2026-12-13"
+  },
+  {
+   "artist": "Johnnyswim",
+   "venue": "Carolina Theatre - Durham",
+   "city": "Durham",
+   "state": "NC",
+   "original_date": "2027-02-11",
+   "added_date": "2027-02-04",
+   "added_seen": "2026-12-13"
+  },
+  {
+   "artist": "Insomniac x Tomorrowland: UNITY",
+   "venue": "Sphere",
+   "city": "Las Vegas",
+   "state": "NV",
+   "original_date": "2027-02-13",
+   "added_date": "2027-02-12",
+   "added_seen": "2026-12-13"
+  },
+  {
+   "artist": "Yacht House",
+   "venue": "Amos' Southend",
+   "city": "Charlotte",
+   "state": "NC",
+   "original_date": "2027-03-26",
+   "added_date": "2027-03-25",
+   "added_seen": "2026-12-13"
+  },
+  {
+   "artist": "Yo La Tengo",
+   "venue": "Revolution Hall - Portland",
+   "city": "Portland",
+   "state": "OR",
+   "original_date": "2027-06-12",
+   "added_date": "2027-06-13",
+   "added_seen": "2026-12-13"
+  },
   {
    "artist": "Jessica Lynn",
    "venue": "Paramount Hudson Valley Theater",
@@ -815,48 +887,12 @@
    "added_seen": "2026-12-12"
   },
   {
-   "artist": "Face Vocal Band",
-   "venue": "Paramount Theatre - CO",
-   "city": "Denver",
-   "state": "CO",
-   "original_date": "2026-12-20",
-   "added_date": "2026-12-19",
-   "added_seen": "2026-12-12"
-  },
-  {
-   "artist": "Johnny Gill",
-   "venue": "T-Mobile Arena",
-   "city": "Las Vegas",
-   "state": "NV",
-   "original_date": "2027-01-30",
-   "added_date": "2027-02-05",
-   "added_seen": "2026-12-12"
-  },
-  {
-   "artist": "Johnnyswim",
-   "venue": "Carolina Theatre - Durham",
-   "city": "Durham",
-   "state": "NC",
-   "original_date": "2027-02-11",
-   "added_date": "2027-02-04",
-   "added_seen": "2026-12-12"
-  },
-  {
    "artist": "Camoufly",
    "venue": "The Roxy Theatre - Los Angeles",
    "city": "Los Angeles",
    "state": "CA",
    "original_date": "2027-02-12",
    "added_date": "2027-02-11",
-   "added_seen": "2026-12-12"
-  },
-  {
-   "artist": "Insomniac x Tomorrowland: UNITY",
-   "venue": "Sphere",
-   "city": "Las Vegas",
-   "state": "NV",
-   "original_date": "2027-02-13",
-   "added_date": "2027-02-12",
    "added_seen": "2026-12-12"
   },
   {
@@ -1037,42 +1073,6 @@
    "state": "MD",
    "original_date": "2027-05-04",
    "added_date": "2027-05-03",
-   "added_seen": "2026-12-11"
-  },
-  {
-   "artist": "Django Festival Allstars",
-   "venue": "Miner Auditorium at SFJAZZ Center",
-   "city": "San Francisco",
-   "state": "CA",
-   "original_date": "2027-05-09",
-   "added_date": "2027-05-10",
-   "added_seen": "2026-12-11"
-  },
-  {
-   "artist": "Milwaukee Metal Fest",
-   "venue": "The Rave - Eagles Club",
-   "city": "Milwaukee",
-   "state": "WI",
-   "original_date": "2027-05-14",
-   "added_date": "2027-05-15",
-   "added_seen": "2026-12-11"
-  },
-  {
-   "artist": "Fences",
-   "venue": "Mark Taper Forum",
-   "city": "Los Angeles",
-   "state": "CA",
-   "original_date": "2027-06-05",
-   "added_date": "2027-06-12",
-   "added_seen": "2026-12-11"
-  },
-  {
-   "artist": "Lizzy & The Triggermen",
-   "venue": "Segerstrom Center For The Arts - Samueli Theater",
-   "city": "Costa Mesa",
-   "state": "CA",
-   "original_date": "2027-06-10",
-   "added_date": "2027-06-12",
    "added_seen": "2026-12-11"
   }
  ]
