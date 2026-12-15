@@ -15,6 +15,7 @@ AL|bama theater,Bama Theatre,Tuscaloosa,AL,,1065,,,2026-11-19
 AL|bb king s blues club montgomery,BB King's Blues Club - Montgomery,Montgomery,AL,rZ7HnEZ17804A,,,,2026-11-02
 AL|bjcc concert hall,BJCC Concert Hall,Birmingham,AL,KovZpZAdEEIA,1281,,,2026-11-02
 AL|bjcc theater,BJCC Theatre,Birmingham,AL,KovZpZAdnnvA,2324,,,2026-11-02
+AL|capri theater,Capri Theatre,Montgomery,AL,,33717,,,2026-12-15
 AL|church wills creek,The Church at Wills Creek,Gadsden,AL,,447183,,,2026-11-02
 AL|circlewood baptist church,Circlewood Baptist Church,tuscaloosa,AL,,385541,,,2026-12-04
 AL|coca cola amphitheater,Coca-Cola Amphitheater,Birmingham,AL,KovZ917ARgY,1608484,,,2026-11-14
@@ -250,6 +251,7 @@ AZ|walter wherehouse,Walter WhereHouse,Phoenix,AZ,Z7r9jZa7TF,522226,,,2026-11-02
 AZ|warehouse215,Warehouse215,Phoenix,AZ,,1608015,,,2026-11-02
 AZ|we ko pa casino,We-Ko-Pa Casino,Fort McDowell,AZ,ZFr9jZAded,519557,,,2026-11-02
 AZ|westworld,Westworld,Scottsdale,AZ,,465199,,,2026-11-02
+AZ|wild horse pass festival grounds,Wild Horse Pass Festival Grounds,Chandler,AZ,,1608303,,,2026-12-15
 AZ|xantolo night club,Xantolo Night Club,Phoenix,AZ,Z7r9jZakJ6,,,,2026-11-02
 AZ|yucca tap room,Yucca Tap Room,Tempe,AZ,KovZ917AxxX,7701,,,2026-11-02
 CA|1015 folsom,1015 Folsom,San Francisco,CA,Z7r9jZaeiE,8102,,,2026-11-02
@@ -780,6 +782,7 @@ CA|queen mary long beach,The Queen Mary - Long Beach,Long Beach,CA,,12124,6000,s
 CA|rady shell jacobs park,The Rady Shell at Jacobs Park,San Diego,CA,KovZ917AJ-O,519004,,,2026-11-02
 CA|rail,The Rail,San Diego,CA,,461616,,,2026-12-09
 CA|rainbow ballroom,Rainbow Ballroom,Fresno,CA,ZFr9jZAFd6,1716,,,2026-11-02
+CA|rainbow bar and grill,Rainbow Bar & Grill,West Hollywood,CA,rZ7HnEZ178-OP,,,,2026-12-15
 CA|ralph freud playhouse,Ralph Freud Playhouse,Los Angeles,CA,,3146,,,2026-11-02
 CA|rat king studios,Rat King Studios,San Bernardino,CA,KovZpZAJA7dA,,,,2026-11-07
 CA|red museum,The Red Museum,Sacramento,CA,,273909,,,2026-11-02
@@ -1283,6 +1286,7 @@ FL|benchmark international arena,Benchmark International Arena,Tampa,FL,KovZpZA6
 FL|bethesda by sea,Bethesda-by-the-Sea,Fort Lauderdale,FL,,1629309,,,2026-12-05
 FL|bienes center st thomas aquinas,Bienes Center at St. Thomas Aquinas,Ft. Lauderdale,FL,rZ7HnEZa2WL,,,,2026-11-02
 FL|bilheimer capitol theater,Bilheimer Capitol Theatre,Clearwater,FL,ZFr9jZFeA7,1873,,,2026-11-02
+FL|biltmore hotel,The Biltmore Hotel,Coral Gables,FL,,4505,,,2026-12-15
 FL|block,The Block,Fort Walton Beach,FL,Z7r9jZakv3,,,,2026-11-02
 FL|blue bamboo center for arts,Blue Bamboo Center for the Arts,Winter Park,FL,,407803,,,2026-11-19
 FL|blue jay listening room,Blue Jay Listening Room,Jacksonville Beach,FL,,258402,,,2026-11-19
@@ -1323,6 +1327,7 @@ FL|club la,Club LA,Destin,FL,Z7r9jZaeS5,9793,,,2026-11-02
 FL|club space miami,Club Space Miami,Miami,FL,,7844,,,2026-11-02
 FL|coastline community church,Coastline Community Church,Indian Harbour Beach,FL,rZ7HnEZ17jsCK,254057,,,2026-11-02
 FL|cocoa riverfront park,Cocoa Riverfront Park,Cocoa,FL,,8667,,,2026-11-10
+FL|coconut grove,Coconut Grove,Miami,FL,,55850,,,2026-12-15
 FL|coffee butler amphitheater,Coffee Butler Amphitheater,Key West,FL,Z7r9jZad_g,39424,,,2026-11-02
 FL|colonial oak music park,Colonial Oak Music Park,St Augustine,FL,KovZpZA776nA,1608147,,,2026-11-02
 FL|colonial quarter saint augustine,Colonial Quarter Saint Augustine,St Augustine,FL,,74229,,,2026-11-02
@@ -1628,7 +1633,7 @@ FL|van wezel performing arts hall,Van Wezel Performing Arts Hall,Sarasota,FL,ZFr
 FL|vanguard,The Vanguard,Orlando,FL,KovZpZAaldFA,1579,,,2026-11-19
 FL|vanguard orlando,Vanguard - Orlando,Orlando,FL,Z7r9jZa79b,1579,,,2026-11-02
 FL|victory church,Victory Church,Lakeland,FL,,26977,,,2026-11-19
-FL|victory church lakeland,Victory Church Lakeland,Lakeland,FL,rZ7HnEZ17jbkK,,,,2026-12-11
+FL|victory church lakeland,Victory Church Lakeland,Lakeland,FL,rZ7HnEZ17jbkK,26977,,,2026-12-11
 FL|village baptist church,Village Baptist Church,Destin,FL,,104314,,,2026-11-19
 FL|village baptist church destin,Village Baptist Church - Destin,Destin,FL,Z7r9jZaA1h,,,,2026-11-11
 FL|village church, Village Church,Destin,FL,rZ7HnEZ17qkqS,104314,,,2026-11-20
@@ -1765,7 +1770,7 @@ GA|rivercenter for performing arts,RiverCenter For The Performing Arts,Columbus,
 GA|roswell cultural arts center,Roswell Cultural Arts Center,Roswell,GA,,14670,,,2026-12-10
 GA|saddle bags savannah,Saddle Bags Savannah,Savannah,GA,,36745,,,2026-11-06
 GA|sanctuary,The Sanctuary,Evans,GA,,39312,,,2026-11-02
-GA|sandy springs performing arts center,Sandy Springs Performing Arts Center,Sandy Springs,GA,Z7r9jZadi0,,,,2026-12-12
+GA|sandy springs performing arts center,Sandy Springs Performing Arts Center,Sandy Springs,GA,Z7r9jZadi0,451150,,,2026-12-12
 GA|sanford stadium,Sanford Stadium,Athens,GA,KovZpa3jbe,2771,92746,seatgeek,2026-11-02
 GA|savannah civic center johnny mercer theater,Savannah Civic Center - Johnny Mercer Theatre,Savannah,GA,KovZ917A0Wp,989,2524,seatgeek,2026-11-02
 GA|scana energy amphitheater lakewood,SCANA Energy Amphitheatre at Lakewood,Atlanta,GA,KovZpZAEkeFA,3705,18920,seatgeek,2026-11-10
@@ -2262,7 +2267,7 @@ KS|wichita orpheum theater,Wichita Orpheum Theatre,Wichita,KS,KovZpZA1I67A,2602,
 KS|wichita union stockyards,Wichita Union Stockyards,Wichita,KS,,1618938,,,2026-11-02
 KY|amp log still,The Amp at Log Still,New Haven,KY,KovZ917AJuO,519198,,,2026-12-10
 KY|appalachian wireless arena formerly eastern kentucky expo center,Appalachian Wireless Arena (Formerly Eastern Kentucky Expo Ctr),Pikeville,KY,KovZpa3-Ce,947,,,2026-11-02
-KY|beaver dam amphitheater,Beaver Dam Amphitheater,Beaver Dam,KY,,80410,,,2026-11-24
+KY|beaver dam amphitheater,Beaver Dam Amphitheater,Beaver Dam,KY,Z7r9jZadp8,80410,,,2026-11-24
 KY|bomhard theater kentucky center for performing arts,Bomhard Theater at Kentucky Center for the Performing Arts,Louisville,KY,,3159,,,2026-11-02
 KY|bourbon hall,Bourbon Hall Live,Louisville,KY,rZ7HnEZ17ox_A,446231,,,2026-11-02
 KY|burl,The Burl,Lexington,KY,Z7r9jZad4U,377872,,,2026-11-02
@@ -2446,6 +2451,7 @@ MA|elecenteric haze,Electric Haze,Worcester,MA,Z7r9jZakEf,57145,,,2026-11-03
 MA|emerson colonial theater,Emerson Colonial Theatre,Boston,MA,Z6r9jZ76ae,1719,1700,seatgeek,2026-11-02
 MA|fenway park,Fenway Park,Boston,MA,Z6r9jZkkee,21,37755,seatgeek,2026-11-28
 MA|firehouse center for arts,Firehouse Center for the Arts,Newburyport,MA,,29425,,,2026-12-08
+MA|g pub plymouth,G Pub Plymouth,Plymouth,MA,rZ7HnEZ17qoPS,,,,2026-12-15
 MA|genesis community church,GENESIS Community Church,Woburn,MA,rZ7HnEZ17r4C7,,,,2026-11-02
 MA|gillette stadium,Gillette Stadium,Foxborough,MA,KovZpZA6kvlA,33,66829,seatgeek,2026-11-02
 MA|grand boston,The Grand (Boston),Boston,MA,KovZ917AJxJ,400681,,,2026-11-02
@@ -2795,6 +2801,7 @@ MN|grand casino arena,Grand Casino Arena,Saint Paul,MN,ZFr9jZe16e,123,18064,seat
 MN|grand casino mille lacs,Grand Casino Mille Lacs,Onamia,MN,ZFr9jZda1e,1227,,,2026-11-02
 MN|green room,Green Room,Minneapolis,MN,KovZ917AYQN,522183,,,2026-11-02
 MN|green room minneapolis,Green Room - Minneapolis,Minneapolis,MN,Z7r9jZaA4D,522183,,,2026-11-02
+MN|green room mpls,Green Room MPLS,Minneapolis,MN,rZ7HnEZ17_ofd,,,,2026-12-15
 MN|heights theater,The Heights Theater,Minneapolis,MN,,164458,,,2026-11-07
 MN|historic holmes theater,Historic Holmes Theatre,Detroit Lakes,MN,,12528,,,2026-11-19
 MN|hook and ladder theater,The Hook and Ladder Theater,Minneapolis,MN,,379073,,,2026-11-19
@@ -2902,6 +2909,7 @@ MO|funny bone kansas city,Funny Bone - Kansas City,Kansas City,MO,,13594,,,2026-
 MO|gem theater,Gem Theater,Kansas City,MO,rZ7HnEZ17fYPg,4871,,,2026-11-02
 MO|gillioz theater,Gillioz Theatre,Springfield,MO,ZFr9jZkFeA,2081,,,2026-11-13
 MO|gillioz theater springfield,Gillioz Theatre - Springfield,Springfield,MO,,2081,,,2026-11-02
+MO|golden record,The Golden Record,St. Louis,MO,,522100,,,2026-12-15
 MO|great southern bank arena,Great Southern Bank Arena,Springfield,MO,ZFr9jZ6dAa,2067,11000,seatgeek,2026-11-02
 MO|grinders kc,Grinders KC,Kansas City,MO,KovZpZAaJJnA,654,,,2026-11-09
 MO|hale arena,Hale Arena,Kansas City,MO,,5721,,,2026-11-02
@@ -2962,7 +2970,7 @@ MO|sk8bar,Sk8bar,Kansas City,MO,,1609164,,,2026-11-19
 MO|southbound bar and grill,Southbound Bar & Grill,Springfield,MO,,282547,,,2026-11-19
 MO|sovereign,The Sovereign,St. Louis,MO,Z7r9jZak91,1609473,,,2026-11-02
 MO|springfield comedy club,Springfield Comedy Club,Springfield,MO,,300638,,,2026-11-27
-MO|starlight theater,Starlight Theatre,Kansas City,MO,,273,7947,seatgeek,2026-11-11
+MO|starlight theater,Starlight Theatre,Kansas City,MO,KovZpZAF7EaA,273,7947,seatgeek,2026-11-11
 MO|stifel theater,Stifel Theatre,Saint Louis,MO,KovZpa3die,5706,,,2026-11-02
 MO|t mobile center,T-Mobile Center,Kansas City,MO,KovZpZAE7eeA,84,18972,seatgeek,2026-11-02
 MO|thunder ridge nature arena,Thunder Ridge Nature Arena,Ridgedale,MO,KovZ917AIHn,520719,,,2026-12-10
@@ -3568,6 +3576,7 @@ NV|stoney s rockin country,Stoney's Rockin Country,Las Vegas,NV,,40987,,,2026-11
 NV|strat theater stratosphere,The Strat Theater at Stratosphere,Las Vegas,NV,,519134,,,2026-11-02
 NV|substance,SUBSTANCE,Las Vegas,NV,,1608498,,,2026-11-02
 NV|sunset station henderson,Sunset Station Henderson,Henderson,NV,,3682,,,2026-11-26
+NV|sunset station outdoor amphitheater,Sunset Station Outdoor Amphitheater,Henderson,NV,KovZpZAa1dJA,,,,2026-12-15
 NV|swan dive las vegas,Swan Dive - Las Vegas,Las Vegas,NV,,1608198,,,2026-11-07
 NV|t mobile arena,T-Mobile Arena,Las Vegas,NV,Z7r9jZaeVo,161601,18000,seatgeek,2026-11-02
 NV|tahoe blue event center,Tahoe Blue Event Center,Stateline,NV,KovZ917Ai8b,521310,5000,seatgeek,2026-11-10
@@ -3714,7 +3723,7 @@ NY|good room,Good Room,Brooklyn,NY,,9425,,,2026-11-19
 NY|goodwill church,Goodwill Church,Montgomery,NY,rZ7HnEZ173K8P,,,,2026-11-02
 NY|gramercy theater,Gramercy Theatre,New York,NY,KovZpZAEAdaA,747,,,2026-11-02
 NY|greene space,The Greene Space,New York,NY,KovZ917AtJi,59137,,,2026-12-11
-NY|groove,Groove,New York,NY,rZ7HnEZ17qdCd,,,,2026-11-02
+NY|groove,Groove,New York,NY,rZ7HnEZ17qdCd,82056,,,2026-11-02
 NY|h0l0,H0L0,Queens,NY,,432294,,,2026-11-17
 NY|hall mp,The Hall at MP,Brooklyn,NY,,116659,,,2026-11-02
 NY|hart theater egg,Hart Theatre at The Egg,Albany,NY,ZFr9jZ6F6a,1146,982,seatgeek,2026-11-02
@@ -3859,6 +3868,7 @@ NY|smith opera house,Smith Opera House,Geneva,NY,ZFr9jZ6eFa,3611,,,2026-11-02
 NY|smithtown center for performing arts,Smithtown Center for the Performing Arts,Smithtown,NY,,13623,,,2026-11-02
 NY|sob s,SOB's,New York,NY,rZ7HnEZ17_Vkd,,,,2026-11-02
 NY|soho,Soho Live,New York,NY,rZ7HnEZ17q_uV,,,,2026-11-02
+NY|somewhere nowhere nyc parking,Somewhere Nowhere NYC Parking,New York,NY,,34209,,,2026-12-15
 NY|song and dance,The Song & Dance,Syracuse,NY,rZ7HnEZ17fJkA,521466,,,2026-11-02
 NY|sony hall,Sony Hall,New York,NY,KovZ917Ah5Q,446016,,,2026-11-02
 NY|space westbury theater,The Space at Westbury Theater,Westbury,NY,KovZpZAJvEIA,74411,,,2026-11-02
@@ -3866,6 +3876,7 @@ NY|sportsmens tavern,Sportsmens Tavern,Buffalo,NY,,10576,,,2026-11-02
 NY|spotlight paramount,Spotlight at The Paramount,Huntington,NY,KovZ917ANAV,,,,2026-11-02
 NY|st george theater,St. George Theatre,Staten Island,NY,KovZpa4PZe,781,2000,seatgeek,2026-11-02
 NY|staller center for arts stony brook,Staller Center for the Arts - Stony Brook,Stony Brook,NY,,3967,,,2026-11-02
+NY|stand,The Stand,New York,NY,,70820,,,2026-12-15
 NY|stanley,The Stanley,Utica,NY,KovZpaowee,1172,2963,seatgeek,2026-11-02
 NY|stephen talkhouse amagansett,The Stephen Talkhouse - Amagansett,Amagansett,NY,,2497,,,2026-11-19
 NY|stereo garden,Stereo Garden,Patchogue,NY,rZ7HnEZ17o4Q4,434625,,,2026-11-02
@@ -4008,6 +4019,7 @@ OH|hilarities 4th street theater,Hilarities 4th Street Theatre,Cleveland,OH,,527
 OH|historic crew stadium,Historic Crew Stadium,Columbus,OH,KovZpZAEe6AA,1040,,,2026-11-11
 OH|hobart arena,Hobart Arena,Troy,OH,ZFr9jZ6ae6,1830,,,2026-11-02
 OH|house of blues cleveland,House of Blues Cleveland,Cleveland,OH,KovZpZAEAA1A,360,,,2026-11-02
+OH|huntington bank field,Huntington Bank Field,Cleveland,OH,KovZpZAFdEJA,1123,,,2026-12-15
 OH|huntington center,Huntington Center,Toledo,OH,KovZpZAJA6FA,2541,,,2026-11-02
 OH|huntington convention center of cleveland,Huntington Convention Center of Cleveland,Cleveland,OH,,7055,,,2026-11-02
 OH|jack joseph and morton mandel concert hall severance music center,"Jack, Joseph and Morton Mandel Concert Hall at Severance Music Center",Cleveland,OH,,2292,,,2026-11-02
@@ -4068,6 +4080,7 @@ OH|palace theater marion,Palace Theatre - Marion,Marion,OH,,517364,,,2026-11-02
 OH|peoples bank theater,Peoples Bank Theatre,Marietta,OH,Z7r9jZad5n,126908,,,2026-11-02
 OH|performing arts center kent state tuscarawas,Performing Arts Center at Kent State Tuscarawas,New Philadelphia,OH,ZFr9jZaAk6,6202,,,2026-11-02
 OH|plain township amphitheater canton,Plain Township Amphitheater - Canton,Canton,OH,,1613205,,,2026-12-09
+OH|pnc pavilion,PNC PAVILION,Cincinnati,OH,KovZpaK7xe,280,,,2026-12-15
 OH|powers auditorium deyor pac,Powers Auditorium at DeYor PAC,Youngstown,OH,KovZpZAaatdA,1481,,,2026-11-02
 OH|princeton pike church,Princeton Pike Church,Liberty Township,OH,rZ7HnEZ173Kfg,20475,,,2026-11-02
 OH|pritchard laughlin civic center,Pritchard Laughlin Civic Center,Cambridge,OH,,5197,,,2026-11-19
@@ -4129,6 +4142,7 @@ OK|chapman music hall tpac,Chapman Music Hall - TPAC,Tulsa,OK,KovZ917ARgT,1404,,
 OK|cherokee casino,Cherokee Casino,Fort Gibson,OK,,5272,,,2026-11-02
 OK|chimera,Chimera,Tulsa,OK,,236275,,,2026-11-19
 OK|choctaw grand theater,Choctaw Grand Theater,Durant,OK,KovZpZAEvntA,2207,5500,seatgeek,2026-11-02
+OK|choctaw landing casino and resort,Choctaw Landing Casino and Resort,Hochatown,OK,KovZ917ASV-,,,,2026-12-15
 OK|choctaw pocola centerstage,Choctaw Pocola CenterStage,Pocola,OK,KovZpZAdtaIA,24433,,,2026-11-02
 OK|civic center music hall,Civic Center Music Hall,Oklahoma City,OK,ZFr9jZd7da,1514,,,2026-11-02
 OK|cleveland county fairgrounds,Cleveland County Fairgrounds,Norman,OK,,142992,,,2026-11-17
@@ -4189,6 +4203,7 @@ OR|arlene schnitzer concert hall,Arlene Schnitzer Concert Hall,Portland,OR,ZFr9j
 OR|artichoke community,Artichoke Community,Portland,OR,,308832,,,2026-12-09
 OR|ashland armory,Ashland Armory,Ashland,OR,ZFr9jZ1ad1,,,,2026-11-02
 OR|barrel room,The Barrel Room,Portland,OR,,55533,,,2026-12-08
+OR|bi mart amphitheater,Bi-Mart Amphitheater,Central Point ,OR,KovZ917AVul,449241,,,2026-12-15
 OR|camelot theater talent,Camelot Theatre Talent,Talent,OR,,514797,,,2026-11-19
 OR|chehalem cultural center,Chehalem Cultural Center,Newberg,OR,,145511,,,2026-11-18
 OR|chinook winds casino,Chinook Winds Casino,Lincoln City,OR,ZFr9jZAvFv,4063,,,2026-11-02
@@ -4408,6 +4423,7 @@ PA|penn s peak,Penn's Peak,Jim Thorpe,PA,KovZpZAF6FlA,602,,,2026-11-07
 PA|penns peak,Penns Peak,Jim Thorpe,PA,,602,,,2026-11-02
 PA|pennsylvania convention center,Pennsylvania Convention Center,Philadelphia,PA,KovZpZAanAIA,4465,,,2026-11-02
 PA|pennsylvania farm show complex,Pennsylvania Farm Show Complex,Harrisburg,PA,,42040,,,2026-11-19
+PA|pennsylvania farm show complex and expo center,Pennsylvania Farm Show Complex and Expo Center,Harrisburg,PA,Z7r9jZa7O4,215993,,,2026-12-15
 PA|perelman theater kimmel center,Perelman Theater - Kimmel Center,Philadelphia,PA,ZFr9jZd76k,31812,,,2026-11-13
 PA|petersen events center,Petersen Events Center,Pittsburgh,PA,KovZpa3-7e,1658,12508,seatgeek,2026-11-02
 PA|phantom power,Phantom Power,Millersville,PA,KovZ917AxW7,515714,,,2026-11-02
@@ -4416,6 +4432,7 @@ PA|philadelphia film center,Philadelphia Film Center,Philadelphia,PA,,514482,,,2
 PA|philamoca,PhilaMOCA,Philadelphia,PA,,8726,,,2026-11-02
 PA|pittsburgh improv,Pittsburgh Improv,Homestead,PA,Z7r9jZakoM,69949,,,2026-11-02
 PA|plays and players theater,Plays & Players Theatre,Philadelphia,PA,rZ7HnEZ17q7uS,,,,2026-11-02
+PA|pnc park,PNC Park,Pittsburgh,PA,KovZpZA1nE6A,10,38753,seatgeek,2026-12-15
 PA|ppg paints arena,PPG Paints Arena,Pittsburgh,PA,KovZpZA6taeA,2265,19758,seatgeek,2026-11-02
 PA|ppl center,PPL Center,Allentown,PA,KovZ917ARFJ,60019,,,2026-11-02
 PA|preserving underground,Preserving Underground,New Kensington,PA,Z7r9jZa7Jz,515797,,,2026-11-02
@@ -4674,6 +4691,7 @@ TN|germantown performing arts center,Germantown Performing Arts Center,Germantow
 TN|grace baptist church,Grace Baptist Church,Knoxville,TN,rZ7HnEZ17qdFd,136558,,,2026-11-19
 TN|graceland soundstage,Graceland Soundstage,Memphis,TN,KovZpZA1JJeA,435590,,,2026-11-02
 TN|grand ole opry house,Grand Ole Opry House,Nashville,TN,Z6r9jZ66ke,4706,,,2026-11-02
+TN|grandiflora,Grandiflora,Knoxville,TN,rZ7HnEZ17qePS,,,,2026-12-15
 TN|growlers,Growlers,Memphis,TN,,427828,,,2026-11-02
 TN|halloran centre for performing arts and education,Halloran Centre for Performing Arts & Education,Memphis,TN,,318308,,,2026-11-02
 TN|halloran centre orpheum theater memphis,Halloran Centre at the Orpheum Theatre Memphis,Memphis,TN,KovZpZAE616A,318308,,,2026-11-20
@@ -4919,6 +4937,7 @@ TX|fair park dallas,Fair Park - Dallas,Dallas,TX,,2469,,,2026-11-02
 TX|far out lounge,Far Out Lounge,Austin,TX,Z7r9jZa7xR,519905,,,2026-11-02
 TX|far west,Far West,Dallas,TX,,52007,,,2026-11-19
 TX|fiesta center,Fiesta Center,Lubbock,TX,,37090,,,2026-12-04
+TX|fifth and elm,Fifth & Elm,San Patricio,TX,,1630796,,,2026-12-15
 TX|fifth third arena,Fifth Third Arena,Frisco,TX,KovZpZA6AEAA,3199,4500,seatgeek,2026-11-11
 TX|fine arts theater,Fine Arts Theatre,Dallas - Fort Worth,TX,,1627815,,,2026-12-04
 TX|first baptist church,First Baptist Church,Texarkana,TX,,34264,,,2026-11-19
@@ -5184,6 +5203,7 @@ TX|united heritage hall,United Heritage Hall,Austin,TX,Z7r9jZakJb,1624135,,,2026
 TX|united supermarkets arena,United Supermarkets Arena,Lubbock,TX,ZFr9jZeFFd,3484,15098,seatgeek,2026-11-02
 TX|unity of dallas,Unity of Dallas,Dallas,TX,,190817,,,2026-11-19
 TX|ut tyler cowan center,UT Tyler Cowan Center,Tyler,TX,ZFr9jZkFA1,6160,,,2026-11-02
+TX|utrgv soccer and track and field complex,UTRGV Soccer and Track & Field Complex,Edinburg,TX,,1608280,,,2026-12-15
 TX|venezia event center parking,Venezia Event Center Parking,Irving,TX,,1630634,,,2026-12-12
 TX|vertigo club,Vertigo Club,Houston,TX,,21987,,,2026-11-19
 TX|vice park dallas,Vice Park Dallas,Dallas,TX,KovZ917AVVH,1624584,,,2026-11-02
@@ -5258,6 +5278,8 @@ UT|pearl on main ut,The Pearl on Main - UT,Midvale,UT,,1621483,,,2026-11-26
 UT|peery s egyptian theater,Peery's Egyptian Theatre,Ogden,UT,,3198,,,2026-12-09
 UT|rockwell complex ut,Rockwell at The Complex - UT,Salt Lake City,UT,Z7r9jZakEN,624,1200,seatgeek,2026-11-09
 UT|rose wagner performing arts center,Rose Wagner Performing Arts Center,Park City,UT,,2459,,,2026-11-27
+UT|sandy amphitheater,Sandy Amphitheater,Sandy,UT,KovZpZAIE71A,5734,,,2026-12-15
+UT|secret warehouse,Secret Warehouse,Salt Lake City,UT,Z7r9jZakIM,9087,,,2026-12-15
 UT|sevier valley center,Sevier Valley Center,Richfield,UT,,40911,,,2026-11-19
 UT|sky slc,Sky SLC,Salt Lake City,UT,Z7r9jZadJT,80809,,,2026-11-02
 UT|soundwell,Soundwell,Salt Lake City,UT,Z7r9jZadLm,447061,,,2026-11-02
@@ -5320,6 +5342,7 @@ VA|george mason center for arts,George Mason Center for the Arts,Fairfax,VA,ZFr9
 VA|great country farms,Great Country Farms,Bluemont,VA,,34126,,,2026-11-22
 VA|hampton coliseum,Hampton Coliseum,Hampton,VA,KovZpZA6kvIA,251,,,2026-12-09
 VA|hampton roads convention center,Hampton Roads Convention Center,Hampton,VA,,7574,,,2026-11-30
+VA|hanover vegetable farm,Hanover Vegetable Farm,Ashland,VA,,321798,,,2026-12-15
 VA|hard rock bristol,Hard Rock Live Bristol,Bristol,VA,KovZ917ARpX,1608510,,,2026-11-02
 VA|harrison opera house,Harrison Opera House,Norfolk,VA,KovZpaogZe,1694,,,2026-11-02
 VA|harvester performance center,Harvester Performance Center,Rocky Mount,VA,Z7r9jZaeUE,516003,,,2026-11-02
@@ -5666,8 +5689,10 @@ WY|cowboy saloon and dance hall,Cowboy Saloon and Dance Hall,Laramie,WY,,471312,
 WY|ford wyoming center,Ford Wyoming Center,Casper,WY,KovZ917AIPC,1054,1000,seatgeek,2026-11-02
 WY|gaslight social,The Gaslight Social,Casper,WY,,450362,,,2026-11-19
 WY|gryphon theater,Gryphon Theatre,Laramie,WY,,483030,,,2026-11-26
+WY|gryphon theater laramie,Gryphon Theatre - Laramie,Laramie,WY,Z7r9jZaeVi,483030,,,2026-12-15
 WY|jackson hole center for arts,Jackson Hole Center For The Arts,Jackson,WY,Z7r9jZaeU3,520649,,,2026-11-02
 WY|lincoln cheyenne,The Lincoln - Cheyenne,Cheyenne,WY,Z7r9jZa740,516011,,,2026-11-02
 WY|mangy moose teton village,Mangy Moose - Teton Village,Teton Village,WY,,31352,,,2026-11-26
 WY|million dollar cowboy bar,Million Dollar Cowboy Bar,Jackson,WY,Z7r9jZadmn,41318,,,2026-11-19
+WY|wyo theater,WYO Theater,Sheridan,WY,,78414,,,2026-12-15
 Wi|landmark credit union,Landmark Credit Union Live,Milwaukee,Wi,,1609607,4500,seatgeek,2026-11-02
