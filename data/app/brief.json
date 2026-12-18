@@ -1,407 +1,407 @@
 {
- "generated_at": "2026-12-17T16:01:01.175120+00:00",
- "date": "2026-12-17",
- "days_collected": 43,
+ "generated_at": "2026-12-18T15:58:51.625526+00:00",
+ "date": "2026-12-18",
+ "days_collected": 44,
  "breakeven_markup": 1.41,
  "tracking": {
-  "upcoming_shows": 45272,
-  "venues": 5769,
-  "artists": 17787,
-  "new_shows_today": 787,
-  "new_venues_today": 34,
+  "upcoming_shows": 45536,
+  "venues": 5800,
+  "artists": 17976,
+  "new_shows_today": 901,
+  "new_venues_today": 31,
   "shows_with_resale_data": 0,
   "completed_shows_scored": 0
  },
  "onsales_this_week": [
   {
-   "show": "K-Frogs 37tth Birthday Bash Ft. John Morgan",
-   "artist": "John Morgan",
-   "venue": "Morongo Casino Resort and Spa",
-   "city": "Cabazon",
-   "state": "CA",
-   "date": "2027-01-29",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/kfrogs-37tth-birthday-bash-ft-john-cabazon-california-01-29-2027/event/0900657EEB50B39F",
-   "onsale_at": "2026-12-17T16:05:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Lady Radiator",
-   "artist": "Lady Radiator",
-   "venue": "Marquis",
-   "city": "Denver",
-   "state": "CO",
-   "date": "2027-03-31",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/lady-radiator-denver-colorado-03-31-2027/event/1E00658E47DDD07A",
-   "onsale_at": "2026-12-17T17:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Warren Haynes Band",
-   "artist": "Warren Haynes",
-   "venue": "Bijou Theatre",
-   "city": "Knoxville",
+   "show": "One Night Of Queen Peformed By Gary Mullen & The Works",
+   "artist": "One Night of Queen",
+   "venue": "The Orpheum Theatre Memphis",
+   "city": "Memphis",
    "state": "TN",
-   "date": "2027-03-09",
+   "date": "2027-03-13",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/warren-haynes-band-knoxville-tennessee-03-09-2027/event/1B00658902C72FBE",
-   "onsale_at": "2026-12-17T17:00:00Z",
+   "url": "https://www.ticketmaster.com/one-night-of-queen-peformed-by-memphis-tennessee-03-13-2027/event/1B006571A7E4C3AE",
+   "onsale_at": "2026-12-18T16:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
   {
-   "show": "Luke Combs UK",
-   "artist": "Luke Combs UK",
-   "venue": "Off The Rails Boston",
-   "city": "Boston",
-   "state": "MA",
-   "date": "2027-04-17",
-   "face_min": 32.14,
-   "url": "https://www.ticketweb.com/event/luke-combs-uk-off-the-rails-boston-tickets/15105203",
-   "onsale_at": "2026-12-17T17:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "A Night Of Music & Memories",
-   "artist": "A Night Of Music & Memories",
-   "venue": "The Maryland Theatre",
-   "city": "Hagerstown",
-   "state": "MD",
-   "date": "2027-05-22",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/a-night-of-music-memories-hagerstown-maryland-05-22-2027/event/15006589E9A7AD97",
-   "onsale_at": "2026-12-17T17:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Luke Combs UK: A Tribute to Luke Combs",
-   "artist": "Luke Combs UK",
-   "venue": "Palace Theatre Stamford",
-   "city": "Stamford",
-   "state": "CT",
-   "date": "2027-04-13",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/luke-combs-uk-a-tribute-to-stamford-connecticut-04-13-2027/event/1D006539AC7653A4",
-   "onsale_at": "2026-12-17T17:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "The Magic of Motown",
-   "artist": "The Magic of Motown",
-   "venue": "Sandler Center For The Performing Arts",
-   "city": "Virginia Beach",
-   "state": "VA",
-   "date": "2027-02-19",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/the-magic-of-motown-virginia-beach-virginia-02-19-2027/event/0100658FCEACC18E",
-   "onsale_at": "2026-12-17T17:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "98.9 Nash Icon presents: Luke Combs UK",
-   "artist": "Luke Combs UK",
-   "venue": "Off The Rails Music Venue",
-   "city": "Worcester",
-   "state": "MA",
-   "date": "2027-04-18",
-   "face_min": 32.56,
-   "url": "https://www.ticketweb.com/event/989-nash-icon-presents-luke-off-the-rails-music-venue-tickets/15105183",
-   "onsale_at": "2026-12-17T17:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "WOKQ presents: Luke Combs UK",
-   "artist": "Luke Combs UK",
-   "venue": "Wally's",
-   "city": "Hampton",
-   "state": "NH",
-   "date": "2027-04-16",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/wokq-presents-luke-combs-uk-hampton-new-hampshire-04-16-2027/event/0100658987855234",
-   "onsale_at": "2026-12-17T17:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "natalie jinju",
-   "artist": "natalie jinju",
-   "venue": "Marquis",
-   "city": "Denver",
-   "state": "CO",
-   "date": "2027-03-16",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/natalie-jinju-denver-colorado-03-16-2027/event/1E00658AAAEC83C5",
-   "onsale_at": "2026-12-17T17:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "LOS AUT\u00c9NTICOS DECADENTES - USA TOUR 2027",
-   "artist": "Los Aut\u00e9nticos Decadentes",
-   "venue": "The Fillmore",
-   "city": "San Francisco",
-   "state": "CA",
-   "date": "2027-04-22",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/los-autenticos-decadentes-usa-tour-2027-san-francisco-california-04-22-2027/event/1C006589B118BEC4",
-   "onsale_at": "2026-12-17T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Dear Maryanne",
-   "artist": "Dear Maryanne",
-   "venue": "Rec Room",
-   "city": "Buffalo",
-   "state": "NY",
-   "date": "2027-04-04",
-   "face_min": null,
-   "url": "https://www.ticketweb.com/event/dear-maryanne-rec-room-tickets/15102323?REFERRAL_ID=tmfeed",
-   "onsale_at": "2026-12-17T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Glen Matlock & The Maestros",
-   "artist": "Glen Matlock",
-   "venue": "Pappy & Harriet's",
-   "city": "Pioneertown",
-   "state": "CA",
-   "date": "2027-04-15",
-   "face_min": null,
-   "url": "https://www.ticketweb.com/event/glen-matlock-the-maestros-pappy-harriets-tickets/15101683",
-   "onsale_at": "2026-12-17T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Moe's Alley Presents: Reverend Horton Heat w/ Bosko Baker",
-   "artist": "Reverend Horton Heat",
-   "venue": "Moe's Alley",
-   "city": "Santa Cruz",
-   "state": "CA",
-   "date": "2027-04-09",
-   "face_min": 35.46,
-   "url": "https://www.ticketweb.com/event/moes-alley-presents-reverend-horton-moes-alley-tickets/15112423",
-   "onsale_at": "2026-12-17T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Adjust The Sails, Dear Maryanne, and Thoughts on Bowling at Ace of Cups",
-   "artist": "Adjust The Sails, Dear Maryanne, and Thoughts on Bowling at Ace of Cups",
-   "venue": "Ace of Cups",
-   "city": "Columbus",
-   "state": "OH",
-   "date": "2027-04-02",
-   "face_min": 25.44,
-   "url": "https://www.ticketweb.com/event/adjust-the-sails-dear-maryanne-ace-of-cups-tickets/15100993",
-   "onsale_at": "2026-12-17T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Congress the Band",
-   "artist": "Congress the Band",
-   "venue": "Constellation Room",
-   "city": "Santa Ana",
-   "state": "CA",
-   "date": "2027-03-05",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/congress-the-band-santa-ana-california-03-05-2027/event/0900658A97D397EF",
-   "onsale_at": "2026-12-17T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Sylvie: New Season",
-   "artist": "Sylvie",
-   "venue": "Eddie's Attic",
-   "city": "Decatur",
-   "state": "GA",
-   "date": "2027-04-11",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/sylvie-new-season-decatur-georgia-04-11-2027/event/0E00658AD153DA53",
-   "onsale_at": "2026-12-17T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "LOS AUT\u00c9NTICOS DECADENTES - USA TOUR 2027",
-   "artist": "Los Aut\u00e9nticos Decadentes",
-   "venue": "House of Blues San Diego",
-   "city": "San Diego",
-   "state": "CA",
+   "show": "for KING + COUNTRY's 'the most beautiful colours' | 2027 Arena Tour",
+   "artist": "for KING & COUNTRY",
+   "venue": "Denny Sanford PREMIER Center",
+   "city": "Sioux Falls",
+   "state": "SD",
    "date": "2027-04-24",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/los-autenticos-decadentes-usa-tour-2027-san-diego-california-04-24-2027/event/0A00658A77E1395E",
-   "onsale_at": "2026-12-17T18:00:00Z",
+   "url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-sioux-falls-south-dakota-04-24-2027/event/06006587F414BA2B",
+   "onsale_at": "2026-12-18T16:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
   {
-   "show": "Dei V: Flavorz Pack Tour",
-   "artist": "Dei V",
-   "venue": "The Wiltern",
-   "city": "Los Angeles",
-   "state": "CA",
-   "date": "2027-03-07",
+   "show": "Mayday Parade",
+   "artist": "Mayday Parade",
+   "venue": "Austin City Limits Live at The Moody Theater",
+   "city": "Austin",
+   "state": "TX",
+   "date": "2027-04-17",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/dei-v-flavorz-pack-tour-los-angeles-california-03-07-2027/event/0900658ACF576AE9",
-   "onsale_at": "2026-12-17T18:00:00Z",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkFvY",
+   "onsale_at": "2026-12-18T16:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
   {
-   "show": "The Queen Concert Experience featuring Bohemian Queen",
-   "artist": "Bohemian Queen",
-   "venue": "Scherr Forum- B of A Performing Arts Center, Thousand Oaks",
-   "city": "Thousand Oaks",
-   "state": "CA",
-   "date": "2027-04-23",
+   "show": "Mayday Parade -  A Lesson In Romantics - 20 Year Anniversary Tour",
+   "artist": "Mayday Parade",
+   "venue": "The Fillmore New Orleans",
+   "city": "New Orleans",
+   "state": "LA",
+   "date": "2027-04-11",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/the-queen-concert-experience-featuring-bohemian-thousand-oaks-california-04-23-2027/event/0B00658ADC084C4C",
-   "onsale_at": "2026-12-17T18:00:00Z",
+   "url": "https://www.ticketmaster.com/mayday-parade-a-lesson-in-romantics-new-orleans-louisiana-04-11-2027/event/1B00658A8D119CAB",
+   "onsale_at": "2026-12-18T16:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
   {
-   "show": "LOS AUT\u00c9NTICOS DECADENTES - USA TOUR 2027",
-   "artist": "Los Aut\u00e9nticos Decadentes",
-   "venue": "The Wiltern",
-   "city": "Los Angeles",
-   "state": "CA",
-   "date": "2027-04-23",
+   "show": "Combat, Chris Farren, Hey ILY",
+   "artist": "Combat",
+   "venue": "Three Links Deep Ellum",
+   "city": "Dallas",
+   "state": "TX",
+   "date": "2027-03-23",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/los-autenticos-decadentes-usa-tour-2027-los-angeles-california-04-23-2027/event/0900658AE5A89C8F",
-   "onsale_at": "2026-12-17T18:00:00Z",
+   "url": "https://www.ticketweb.com/event/combat-chris-farren-hey-ily-three-links-deep-ellum-tickets/15109913",
+   "onsale_at": "2026-12-18T16:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
   {
-   "show": "The Cold Stares",
-   "artist": "The Cold Stares",
-   "venue": "Humphreys Backstage Live",
-   "city": "San Diego",
-   "state": "CA",
-   "date": "2027-02-01",
+   "show": "The Soul Rebels",
+   "artist": "The Soul Rebels",
+   "venue": "Garcia's Chicago",
+   "city": "Chicago",
+   "state": "IL",
+   "date": "2027-02-17",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/the-cold-stares-san-diego-california-02-01-2027/event/0A00658F9716451A",
-   "onsale_at": "2026-12-17T18:00:00Z",
+   "url": "https://www.ticketmaster.com/the-soul-rebels-chicago-illinois-02-17-2027/event/04006585D3BD58BE",
+   "onsale_at": "2026-12-18T16:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
   {
-   "show": "Reggaeton Rave",
-   "artist": "Reggaeton Rave",
-   "venue": "The Church Nightclub",
-   "city": "Denver",
-   "state": "CO",
-   "date": "2027-01-16",
+   "show": "Bayonne - The \u2018Filters\u2019 Tour",
+   "artist": "Bayonne",
+   "venue": "Chelsea\u2019s Live",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "date": "2027-03-09",
+   "face_min": 26.85,
+   "url": "https://www.ticketweb.com/event/bayonne-the-filters-chelseas-live-tickets/15112623",
+   "onsale_at": "2026-12-18T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "One Night of Queen",
+   "artist": "One Night of Queen",
+   "venue": "The Factory",
+   "city": "Saint Louis",
+   "state": "MO",
+   "date": "2027-03-20",
    "face_min": null,
-   "url": "https://www.ticketweb.com/event/reggaeton-rave-the-church-nightclub-tickets/15097313",
-   "onsale_at": "2026-12-17T19:00:00Z",
+   "url": "https://www.ticketmaster.com/one-night-of-queen-saint-louis-missouri-03-20-2027/event/21006589E19425BC",
+   "onsale_at": "2026-12-18T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "PRIMUS - Spring 2027",
+   "artist": "Primus",
+   "venue": "White Oak Music Hall Lawn",
+   "city": "Houston",
+   "state": "TX",
+   "date": "2027-05-09",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/primus-spring-2027-houston-texas-05-09-2027/event/3A00658EA70956D5",
+   "onsale_at": "2026-12-18T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Primus w/ Amigo the Devil",
+   "artist": "Primus",
+   "venue": "Criterion Theater - Oklahoma City",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "date": "2027-05-22",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkACv",
+   "onsale_at": "2026-12-18T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Drake White- The Firestarters Tour",
+   "artist": "Drake White",
+   "venue": "The Blue Note",
+   "city": "Columbia",
+   "state": "MO",
+   "date": "2027-05-15",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/drake-white-the-firestarters-tour-columbia-missouri-05-15-2027/event/0600658AA246E6A7",
+   "onsale_at": "2026-12-18T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Pony Bradshaw",
+   "artist": "Pony Bradshaw",
+   "venue": "The Southern Caf\u00e9 & Music Hall",
+   "city": "Charlottesville",
+   "state": "VA",
+   "date": "2027-02-09",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/pony-bradshaw-charlottesville-virginia-02-09-2027/event/0100658BF150E9DE",
+   "onsale_at": "2026-12-18T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Slava Vakarchuk",
+   "artist": "Slava Vakarchuk",
+   "venue": "George Van Dusen Theatre at North Shore Center",
+   "city": "Skokie",
+   "state": "IL",
+   "date": "2027-02-22",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/slava-vakarchuk-skokie-illinois-02-22-2027/event/07006591FA1F8531",
+   "onsale_at": "2026-12-18T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Dasher The Band",
+   "artist": "Dasher The Band",
+   "venue": "Exit/In",
+   "city": "Nashville",
+   "state": "TN",
+   "date": "2027-02-18",
+   "face_min": 27.42,
+   "url": "https://www.ticketweb.com/event/dasher-the-band-exitin-tickets/15112313",
+   "onsale_at": "2026-12-18T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Queen Flash - The Ultimate Queen Tribute",
+   "artist": "Queen Flash - The Ultimate Queen Tribute",
+   "venue": "Emerald Theatre",
+   "city": "Mount Clemens",
+   "state": "MI",
+   "date": "2027-04-02",
+   "face_min": 32.69,
+   "url": "https://www.ticketweb.com/event/queen-flash-the-emerald-theatre-tickets/15111163",
+   "onsale_at": "2026-12-18T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "James Taylor",
+   "artist": "James Taylor",
+   "venue": "Toyota Center - TX",
+   "city": "Houston",
+   "state": "TX",
+   "date": "2027-04-20",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAke8x",
+   "onsale_at": "2026-12-18T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 3.0
+  },
+  {
+   "show": "Josh Ward",
+   "artist": "Josh Ward",
+   "venue": "Tannahill's Music Hall & Lounge",
+   "city": "Fort Worth",
+   "state": "TX",
+   "date": "2027-05-01",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/josh-ward-fort-worth-texas-05-01-2027/event/0C006588DD6997B7",
+   "onsale_at": "2026-12-18T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Reel Big Fish - Turn The Radio Off 30th Anniversary Celebration",
+   "artist": "Reel Big Fish",
+   "venue": "House of Blues Chicago",
+   "city": "Chicago",
+   "state": "IL",
+   "date": "2027-04-06",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/reel-big-fish-turn-the-radio-chicago-illinois-04-06-2027/event/0400658AB59950E7",
+   "onsale_at": "2026-12-18T16:00:00Z",
    "spotify_followers": null,
    "city_dates": 2.0
   },
   {
-   "show": "FREE SHOW: ZOMBEAST",
-   "artist": "FREE SHOW: ZOMBEAST",
-   "venue": "Transplants Brewing Company",
-   "city": "Palmdale",
-   "state": "CA",
-   "date": "2027-02-03",
+   "show": "Mayday Parade",
+   "artist": "Mayday Parade",
+   "venue": "Ryman Auditorium",
+   "city": "Nashville",
+   "state": "TN",
+   "date": "2027-04-03",
    "face_min": null,
-   "url": "https://www.ticketweb.com/event/free-show-zombeast-transplants-brewing-company-tickets/15113393",
-   "onsale_at": "2026-12-17T19:00:00Z",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkvqf",
+   "onsale_at": "2026-12-18T16:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
   {
-   "show": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
-   "artist": "Deja Vu - Dance and Show Band",
-   "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
-   "city": "Las Vegas",
-   "state": "NV",
-   "date": "2027-04-07",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-04-07-2027/event/170065901F0B5623",
-   "onsale_at": "2026-12-17T20:00:00Z",
+   "show": "ThunderBeard - Tribute to ZZ Top",
+   "artist": "ThunderBeard - Tribute to ZZ Top",
+   "venue": "Emerald Theatre",
+   "city": "Mount Clemens",
+   "state": "MI",
+   "date": "2027-03-13",
+   "face_min": 29.6,
+   "url": "https://www.ticketweb.com/event/thunderbeard-tribute-to-emerald-theatre-tickets/15112753",
+   "onsale_at": "2026-12-18T16:00:00Z",
    "spotify_followers": null,
-   "city_dates": 14.0
+   "city_dates": 1.0
   },
   {
-   "show": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
-   "artist": "Deja Vu - Dance and Show Band",
-   "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
-   "city": "Las Vegas",
-   "state": "NV",
-   "date": "2027-03-10",
+   "show": "KC & the Sunshine Band: Get Down Tonight 2027",
+   "artist": "KC & the Sunshine Band",
+   "venue": "The Astro Theater",
+   "city": "La Vista",
+   "state": "NE",
+   "date": "2027-04-17",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-03-10-2027/event/170065901F07561D",
-   "onsale_at": "2026-12-17T20:00:00Z",
+   "url": "https://www.ticketmaster.com/kc-the-sunshine-band-get-down-la-vista-nebraska-04-17-2027/event/20006587A74B32B8",
+   "onsale_at": "2026-12-18T16:00:00Z",
    "spotify_followers": null,
-   "city_dates": 14.0
+   "city_dates": 1.0
   },
   {
-   "show": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
-   "artist": "Deja Vu - Dance and Show Band",
-   "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
-   "city": "Las Vegas",
-   "state": "NV",
-   "date": "2027-03-03",
+   "show": "Primus: Spring 2027",
+   "artist": "Primus",
+   "venue": "Prairie Home Alliance Theater",
+   "city": "Peoria",
+   "state": "IL",
+   "date": "2027-05-15",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-03-03-2027/event/170065901F06561B",
-   "onsale_at": "2026-12-17T20:00:00Z",
+   "url": "https://www.ticketmaster.com/primus-spring-2027-peoria-illinois-05-15-2027/event/0700658B9F2E759C",
+   "onsale_at": "2026-12-18T16:00:00Z",
    "spotify_followers": null,
-   "city_dates": 14.0
+   "city_dates": 1.0
   },
   {
-   "show": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
-   "artist": "Deja Vu - Dance and Show Band",
-   "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
-   "city": "Las Vegas",
-   "state": "NV",
-   "date": "2027-05-19",
+   "show": "DJ Pauly D, Trina & Mike Jones - Pensacola Mardi Gras Mambo",
+   "artist": "DJ Pauly D",
+   "venue": "Pensacola Bay Center",
+   "city": "Pensacola",
+   "state": "FL",
+   "date": "2027-02-04",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-05-19-2027/event/170065901F12562E",
-   "onsale_at": "2026-12-17T20:00:00Z",
+   "url": "https://www.ticketmaster.com/dj-pauly-d-trina-mike-jones-pensacola-florida-02-04-2027/event/1B00658BD949FAD2",
+   "onsale_at": "2026-12-18T16:00:00Z",
    "spotify_followers": null,
-   "city_dates": 14.0
+   "city_dates": 1.0
   },
   {
-   "show": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
-   "artist": "Deja Vu - Dance and Show Band",
-   "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
-   "city": "Las Vegas",
-   "state": "NV",
-   "date": "2027-02-17",
+   "show": "A.J. Ghent & His Singing Guitar",
+   "artist": "A.J. Ghent",
+   "venue": "Garcia's Chicago",
+   "city": "Chicago",
+   "state": "IL",
+   "date": "2027-03-20",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-02-17-2027/event/170065901F025612",
-   "onsale_at": "2026-12-17T20:00:00Z",
+   "url": "https://www.ticketmaster.com/aj-ghent-his-singing-guitar-chicago-illinois-03-20-2027/event/0400658E4901991E",
+   "onsale_at": "2026-12-18T16:00:00Z",
    "spotify_followers": null,
-   "city_dates": 14.0
+   "city_dates": 2.0
   },
   {
-   "show": "D\u00c9J\u00c0 VU: Dance and Show Band (21 and Over)",
-   "artist": "Deja Vu - Dance and Show Band",
-   "venue": "The Grandview Lounge at South Point Hotel Casino and Spa",
-   "city": "Las Vegas",
-   "state": "NV",
-   "date": "2027-03-31",
+   "show": "Rehash*",
+   "artist": "Rehash*",
+   "venue": "House of Blues Houston",
+   "city": "Houston",
+   "state": "TX",
+   "date": "2027-04-29",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/deja-vu-dance-and-show-band-las-vegas-nevada-03-31-2027/event/170065901F0A5620",
-   "onsale_at": "2026-12-17T20:00:00Z",
+   "url": "https://www.ticketmaster.com/rehash-houston-texas-04-29-2027/event/3A00658BDB39E30A",
+   "onsale_at": "2026-12-18T16:00:00Z",
    "spotify_followers": null,
-   "city_dates": 14.0
+   "city_dates": 1.0
+  },
+  {
+   "show": "PRIMUS - Spring 2027",
+   "artist": "Primus",
+   "venue": "Vibrant Music Hall",
+   "city": "Waukee",
+   "state": "IA",
+   "date": "2027-05-18",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/primus-spring-2027-waukee-iowa-05-18-2027/event/210065857CDE0C0B",
+   "onsale_at": "2026-12-18T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "PRIMUS - Spring 2027",
+   "artist": "Primus",
+   "venue": "Avondale Brewing Co.",
+   "city": "Birmingham",
+   "state": "AL",
+   "date": "2027-05-11",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/primus-spring-2027-birmingham-alabama-05-11-2027/event/2000658EB05149DC",
+   "onsale_at": "2026-12-18T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Pop Evil",
+   "artist": "Pop Evil",
+   "venue": "Minglewood Hall",
+   "city": "Memphis",
+   "state": "TN",
+   "date": "2027-04-13",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/pop-evil-memphis-tennessee-04-13-2027/event/1B00658CED5C4270",
+   "onsale_at": "2026-12-18T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "India",
+   "artist": "La India",
+   "venue": "Rosemont Theatre",
+   "city": "Rosemont",
+   "state": "IL",
+   "date": "2027-05-14",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/india-rosemont-illinois-05-14-2027/event/0400658A98DA35B0",
+   "onsale_at": "2026-12-18T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Mr. Brock of Modest Mouse",
+   "artist": "Modest Mouse",
+   "venue": "Hoyt Sherman Place",
+   "city": "Des Moines",
+   "state": "IA",
+   "date": "2027-03-22",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/mr-brock-of-modest-mouse-des-moines-iowa-03-22-2027/event/06006589908F7CEC",
+   "onsale_at": "2026-12-18T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
   }
  ],
  "movers": [],
@@ -413,41 +413,41 @@
   "sources": {
    "ticketmaster": {
     "ok": true,
-    "calls": 181,
+    "calls": 182,
     "errors": 0,
     "last_error": null,
-    "events": 26887,
+    "events": 27039,
     "failed_states": [],
     "skipped_events": 0
    },
    "seatgeek": {
     "ok": true,
-    "calls": 383,
+    "calls": 386,
     "errors": 0,
     "last_error": null,
-    "events": 35318,
+    "events": 35536,
     "failed_states": []
    }
   },
   "notes": [],
-  "face_value_missing_pct": 77.5,
+  "face_value_missing_pct": 77.4,
   "match_rate_pct": 61.7,
-  "seatgeek_only_shows": 18742,
+  "seatgeek_only_shows": 18859,
   "onsale_time_known_pct": 99.9,
-  "run_minutes": 6.2,
+  "run_minutes": 6.1,
   "seatgeek_status_values": {
-   "normal": 35318
+   "normal": 35536
   },
   "ok": true,
   "watchlist": {
    "second_show": 15,
-   "climber": 17,
+   "climber": 16,
    "onsale_soon": 15,
-   "random": 13
+   "random": 14
   }
  },
  "stubhub": {
-  "days_checked": 28,
+  "days_checked": 29,
   "shows_with_prices": 71,
   "rising": [
    {
@@ -461,8 +461,8 @@
     "first_price": 81.0,
     "latest_price": 184.0,
     "growth": 2.27,
-    "days": 28,
-    "cheapest_listings_gone_overnight": 0.38
+    "days": 29,
+    "cheapest_listings_gone_overnight": 0.25
    },
    {
     "show_id": "sg:18784656",
@@ -475,8 +475,8 @@
     "first_price": 134.0,
     "latest_price": 266.0,
     "growth": 1.99,
-    "days": 28,
-    "cheapest_listings_gone_overnight": 0.0
+    "days": 29,
+    "cheapest_listings_gone_overnight": 0.57
    },
    {
     "show_id": "tm:k7vGF_98BUUGu",
@@ -489,8 +489,8 @@
     "first_price": 208.0,
     "latest_price": 405.0,
     "growth": 1.95,
-    "days": 19,
-    "cheapest_listings_gone_overnight": 0.29
+    "days": 20,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:vv177Z_4GkwLmmiX",
@@ -529,10 +529,24 @@
     "date": "2027-05-08",
     "first_day": "2026-11-27",
     "first_price": 55.0,
-    "latest_price": 85.0,
-    "growth": 1.55,
-    "days": 21,
-    "cheapest_listings_gone_overnight": 0.12
+    "latest_price": 84.0,
+    "growth": 1.53,
+    "days": 22,
+    "cheapest_listings_gone_overnight": 0.25
+   },
+   {
+    "show_id": "sg:18762145",
+    "artist": "The Radio Dept.",
+    "venue": "Webster Hall",
+    "city": "New York",
+    "state": "NY",
+    "date": "2027-05-10",
+    "first_day": "2026-11-20",
+    "first_price": 142.0,
+    "latest_price": 203.0,
+    "growth": 1.43,
+    "days": 29,
+    "cheapest_listings_gone_overnight": 0.5
    },
    {
     "show_id": "tm:Z7r9jZ1AA7UOY",
@@ -547,20 +561,6 @@
     "growth": 1.42,
     "days": 24,
     "cheapest_listings_gone_overnight": 0.17
-   },
-   {
-    "show_id": "sg:18762145",
-    "artist": "The Radio Dept.",
-    "venue": "Webster Hall",
-    "city": "New York",
-    "state": "NY",
-    "date": "2027-05-10",
-    "first_day": "2026-11-20",
-    "first_price": 142.0,
-    "latest_price": 195.0,
-    "growth": 1.37,
-    "days": 28,
-    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "sg:18494071",
@@ -587,8 +587,8 @@
     "first_price": 70.0,
     "latest_price": 84.0,
     "growth": 1.2,
-    "days": 20,
-    "cheapest_listings_gone_overnight": 0.0
+    "days": 21,
+    "cheapest_listings_gone_overnight": 0.14
    },
    {
     "show_id": "sg:18674845",
@@ -601,7 +601,7 @@
     "first_price": 208.0,
     "latest_price": 236.0,
     "growth": 1.13,
-    "days": 28,
+    "days": 29,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -613,9 +613,9 @@
     "date": "2027-04-24",
     "first_day": "2026-11-20",
     "first_price": 331.0,
-    "latest_price": 354.0,
-    "growth": 1.07,
-    "days": 28,
+    "latest_price": 364.0,
+    "growth": 1.1,
+    "days": 29,
     "cheapest_listings_gone_overnight": 0.12
    },
    {
@@ -629,7 +629,7 @@
     "first_price": 78.0,
     "latest_price": 83.0,
     "growth": 1.06,
-    "days": 28,
+    "days": 29,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -643,7 +643,7 @@
     "first_price": 119.0,
     "latest_price": 126.0,
     "growth": 1.06,
-    "days": 11,
+    "days": 12,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -671,10 +671,10 @@
     "date": "2027-03-06",
     "first_day": "2026-12-08",
     "first_price": 535.0,
-    "latest_price": 203.0,
-    "growth": 0.38,
-    "days": 10,
-    "cheapest_listings_gone_overnight": 0.0
+    "latest_price": 193.0,
+    "growth": 0.36,
+    "days": 11,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "tm:G5vzZ_954pzlY",
@@ -687,7 +687,7 @@
     "first_price": 176.0,
     "latest_price": 71.0,
     "growth": 0.4,
-    "days": 27,
+    "days": 28,
     "cheapest_listings_gone_overnight": 0.12
    },
    {
@@ -715,8 +715,22 @@
     "first_price": 436.0,
     "latest_price": 215.0,
     "growth": 0.49,
-    "days": 13,
-    "cheapest_listings_gone_overnight": 0.38
+    "days": 14,
+    "cheapest_listings_gone_overnight": 0.12
+   },
+   {
+    "show_id": "tm:vvG1YZ_9xUM0Gd",
+    "artist": "for KING & COUNTRY",
+    "venue": "Paycom Center",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "date": "2027-05-15",
+    "first_day": "2026-12-15",
+    "first_price": 83.0,
+    "latest_price": 41.0,
+    "growth": 0.49,
+    "days": 4,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "tm:vvG1zZ_fQg7mxj",
@@ -743,22 +757,8 @@
     "first_price": 514.0,
     "latest_price": 292.0,
     "growth": 0.57,
-    "days": 9,
-    "cheapest_listings_gone_overnight": 0.38
-   },
-   {
-    "show_id": "tm:vvG1YZ_9xUM0Gd",
-    "artist": "for KING & COUNTRY",
-    "venue": "Paycom Center",
-    "city": "Oklahoma City",
-    "state": "OK",
-    "date": "2027-05-15",
-    "first_day": "2026-12-15",
-    "first_price": 83.0,
-    "latest_price": 48.0,
-    "growth": 0.58,
-    "days": 3,
-    "cheapest_listings_gone_overnight": 1.0
+    "days": 10,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "tm:k7vGF_pl5MLgi",
@@ -783,10 +783,10 @@
     "date": "2027-02-10",
     "first_day": "2026-11-20",
     "first_price": 91.0,
-    "latest_price": 62.0,
-    "growth": 0.68,
-    "days": 28,
-    "cheapest_listings_gone_overnight": 0.38
+    "latest_price": 65.0,
+    "growth": 0.71,
+    "days": 29,
+    "cheapest_listings_gone_overnight": 0.5
    },
    {
     "show_id": "tm:vvG1VZ_bro4SVd",
@@ -797,14 +797,23 @@
     "date": "2027-03-23",
     "first_day": "2026-12-13",
     "first_price": 140.0,
-    "latest_price": 104.0,
+    "latest_price": 103.0,
     "growth": 0.74,
-    "days": 5,
-    "cheapest_listings_gone_overnight": 1.0
+    "days": 6,
+    "cheapest_listings_gone_overnight": 0.0
    }
   ]
  },
  "second_show_added": [
+  {
+   "artist": "Christian Apuzzo Band",
+   "venue": "Lucinda's",
+   "city": "New York",
+   "state": "NY",
+   "original_date": "2026-12-14",
+   "added_date": "2026-12-22",
+   "added_seen": "2026-12-18"
+  },
   {
    "artist": "Lindsey Stirling",
    "venue": "The Venetian Theatre at The Venetian Resort",
@@ -812,7 +821,7 @@
    "state": "NV",
    "original_date": "2026-12-16",
    "added_date": "2026-12-18",
-   "added_seen": "2026-12-17"
+   "added_seen": "2026-12-18"
   },
   {
    "artist": "Lindsey Stirling",
@@ -821,7 +830,7 @@
    "state": "NV",
    "original_date": "2026-12-16",
    "added_date": "2026-12-19",
-   "added_seen": "2026-12-17"
+   "added_seen": "2026-12-18"
   },
   {
    "artist": "Face Vocal Band",
@@ -830,7 +839,169 @@
    "state": "CO",
    "original_date": "2026-12-20",
    "added_date": "2026-12-19",
-   "added_seen": "2026-12-17"
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "Johnny Gill",
+   "venue": "T-Mobile Arena",
+   "city": "Las Vegas",
+   "state": "NV",
+   "original_date": "2027-01-30",
+   "added_date": "2027-02-05",
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "Johnnyswim",
+   "venue": "Carolina Theatre - Durham",
+   "city": "Durham",
+   "state": "NC",
+   "original_date": "2027-02-11",
+   "added_date": "2027-02-04",
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "Insomniac x Tomorrowland: UNITY",
+   "venue": "Sphere",
+   "city": "Las Vegas",
+   "state": "NV",
+   "original_date": "2027-02-13",
+   "added_date": "2027-02-12",
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "Henry Rollins",
+   "venue": "Stateside at the Paramount",
+   "city": "Austin",
+   "state": "TX",
+   "original_date": "2027-03-08",
+   "added_date": "2027-03-09",
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "K\u00e4\u00e4rij\u00e4",
+   "venue": "Meow Wolf Denver",
+   "city": "Denver",
+   "state": "CO",
+   "original_date": "2027-03-15",
+   "added_date": "2027-03-14",
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "DJ Shadow",
+   "venue": "Higher Ground",
+   "city": "South Burlington",
+   "state": "VT",
+   "original_date": "2027-03-19",
+   "added_date": "2027-03-18",
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "Garth Brooks",
+   "venue": "Lenovo Center",
+   "city": "Raleigh",
+   "state": "NC",
+   "original_date": "2027-03-19",
+   "added_date": "2027-03-21",
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "Power Trip",
+   "venue": "Warsaw",
+   "city": "Brooklyn",
+   "state": "NY",
+   "original_date": "2027-03-29",
+   "added_date": "2027-03-30",
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "The Legendary Life of Tom Petty",
+   "venue": "Florida Theatre Jacksonville",
+   "city": "Jacksonville",
+   "state": "FL",
+   "original_date": "2027-04-03",
+   "added_date": "2027-04-04",
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "Reel Big Fish",
+   "venue": "House of Blues Chicago",
+   "city": "Chicago",
+   "state": "IL",
+   "original_date": "2027-04-06",
+   "added_date": "2027-04-07",
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "Mayday Parade",
+   "venue": "House of Blues Orlando",
+   "city": "Orlando",
+   "state": "FL",
+   "original_date": "2027-04-08",
+   "added_date": "2027-04-07",
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "Solomun",
+   "venue": "Under the 'K' Bridge Park",
+   "city": "Brooklyn",
+   "state": "NY",
+   "original_date": "2027-05-29",
+   "added_date": "2027-05-28",
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "Warm Love Cool Dreams",
+   "venue": "The Salt Shed Outdoors (Fairgrounds)",
+   "city": "Chicago",
+   "state": "IL",
+   "original_date": "2027-05-29",
+   "added_date": "2027-05-30",
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "Cathead Jam",
+   "venue": "Cathead Distillery",
+   "city": "Jackson",
+   "state": "MS",
+   "original_date": "2027-06-04",
+   "added_date": "2027-06-05",
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "Live Nation Premium Seating",
+   "venue": "Xfinity Center",
+   "city": "Mansfield",
+   "state": "MA",
+   "original_date": "2027-06-12",
+   "added_date": "2027-06-18",
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "The Country Fest",
+   "venue": "Clay's Resort Jellystone Park",
+   "city": "North Lawrence",
+   "state": "OH",
+   "original_date": "2027-06-16",
+   "added_date": "2027-06-18",
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "Barefoot Country Music Fest",
+   "venue": "Wildwood Beach",
+   "city": "Wildwood",
+   "state": "NJ",
+   "original_date": "2027-06-17",
+   "added_date": "2027-06-18",
+   "added_seen": "2026-12-18"
+  },
+  {
+   "artist": "Slayyyter",
+   "venue": "Agganis Arena",
+   "city": "Boston",
+   "state": "MA",
+   "original_date": "2027-06-17",
+   "added_date": "2027-06-18",
+   "added_seen": "2026-12-18"
   },
   {
    "artist": "The Muppet Christmas Carol In Concert",
@@ -887,42 +1058,6 @@
    "added_seen": "2026-12-17"
   },
   {
-   "artist": "Johnny Gill",
-   "venue": "T-Mobile Arena",
-   "city": "Las Vegas",
-   "state": "NV",
-   "original_date": "2027-01-30",
-   "added_date": "2027-02-05",
-   "added_seen": "2026-12-17"
-  },
-  {
-   "artist": "Johnnyswim",
-   "venue": "Carolina Theatre - Durham",
-   "city": "Durham",
-   "state": "NC",
-   "original_date": "2027-02-11",
-   "added_date": "2027-02-04",
-   "added_seen": "2026-12-17"
-  },
-  {
-   "artist": "Insomniac x Tomorrowland: UNITY",
-   "venue": "Sphere",
-   "city": "Las Vegas",
-   "state": "NV",
-   "original_date": "2027-02-13",
-   "added_date": "2027-02-12",
-   "added_seen": "2026-12-17"
-  },
-  {
-   "artist": "K\u00e4\u00e4rij\u00e4",
-   "venue": "Meow Wolf Denver",
-   "city": "Denver",
-   "state": "CO",
-   "original_date": "2027-03-15",
-   "added_date": "2027-03-14",
-   "added_seen": "2026-12-17"
-  },
-  {
    "artist": "Paul Cauthen",
    "venue": "Showboat Saloon",
    "city": "Wisconsin Dells",
@@ -939,141 +1074,6 @@
    "original_date": "2027-04-24",
    "added_date": "2027-04-25",
    "added_seen": "2026-12-17"
-  },
-  {
-   "artist": "The Country Fest",
-   "venue": "Clay's Resort Jellystone Park",
-   "city": "North Lawrence",
-   "state": "OH",
-   "original_date": "2027-06-16",
-   "added_date": "2027-06-17",
-   "added_seen": "2026-12-17"
-  },
-  {
-   "artist": "Yo La Tengo",
-   "venue": "The Fillmore",
-   "city": "San Francisco",
-   "state": "CA",
-   "original_date": "2027-06-16",
-   "added_date": "2027-06-17",
-   "added_seen": "2026-12-17"
-  },
-  {
-   "artist": "Telluride Bluegrass Festival",
-   "venue": "Telluride Town Park",
-   "city": "Telluride",
-   "state": "CO",
-   "original_date": "2027-06-17",
-   "added_date": "2027-06-18",
-   "added_seen": "2026-12-17"
-  },
-  {
-   "artist": "Gary Clark Jr.",
-   "venue": "Antone's Nightclub",
-   "city": "Austin",
-   "state": "TX",
-   "original_date": "2026-12-13",
-   "added_date": "2026-12-23",
-   "added_seen": "2026-12-16"
-  },
-  {
-   "artist": "Joywave",
-   "venue": "Anthology",
-   "city": "Rochester",
-   "state": "NY",
-   "original_date": "2026-12-18",
-   "added_date": "2026-12-19",
-   "added_seen": "2026-12-16"
-  },
-  {
-   "artist": "Mac McAnally",
-   "venue": "Key West Theater",
-   "city": "Key West",
-   "state": "FL",
-   "original_date": "2026-12-18",
-   "added_date": "2026-12-19",
-   "added_seen": "2026-12-16"
-  },
-  {
-   "artist": "Insomniac Countdown",
-   "venue": "NOS Events Center",
-   "city": "San Bernardino",
-   "state": "CA",
-   "original_date": "2027-01-01",
-   "added_date": "2026-12-31",
-   "added_seen": "2026-12-16"
-  },
-  {
-   "artist": "Robert Neary's So Good! The Neil Diamond Experience",
-   "venue": "The Argyle Theatre at Babylon Village",
-   "city": "Babylon",
-   "state": "NY",
-   "original_date": "2027-01-10",
-   "added_date": "2027-01-09",
-   "added_seen": "2026-12-16"
-  },
-  {
-   "artist": "Mini KISS",
-   "venue": "Des Plaines Theatre",
-   "city": "Des Plaines",
-   "state": "IL",
-   "original_date": "2027-01-19",
-   "added_date": "2027-01-29",
-   "added_seen": "2026-12-16"
-  },
-  {
-   "artist": "Fellow Travelers",
-   "venue": "Dell Hall at Long Center For The Performing Arts",
-   "city": "Austin",
-   "state": "TX",
-   "original_date": "2027-02-07",
-   "added_date": "2027-02-06",
-   "added_seen": "2026-12-16"
-  },
-  {
-   "artist": "The Irish Tenors",
-   "venue": "The MIM - Musical Instrument Museum",
-   "city": "Phoenix",
-   "state": "AZ",
-   "original_date": "2027-03-19",
-   "added_date": "2027-03-21",
-   "added_seen": "2026-12-16"
-  },
-  {
-   "artist": "Underscores",
-   "venue": "ReelWorks Denver",
-   "city": "Denver",
-   "state": "CO",
-   "original_date": "2027-03-19",
-   "added_date": "2027-03-20",
-   "added_seen": "2026-12-16"
-  },
-  {
-   "artist": "Mayday Parade",
-   "venue": "House of Blues Orlando",
-   "city": "Orlando",
-   "state": "FL",
-   "original_date": "2027-04-08",
-   "added_date": "2027-04-09",
-   "added_seen": "2026-12-16"
-  },
-  {
-   "artist": "Nurko",
-   "venue": "SILO",
-   "city": "Dallas",
-   "state": "TX",
-   "original_date": "2027-04-22",
-   "added_date": "2027-04-16",
-   "added_seen": "2026-12-16"
-  },
-  {
-   "artist": "Milwaukee Metal Fest",
-   "venue": "The Rave - Eagles Club",
-   "city": "Milwaukee",
-   "state": "WI",
-   "original_date": "2027-05-14",
-   "added_date": "2027-05-16",
-   "added_seen": "2026-12-16"
   }
  ]
 }
