@@ -1,197 +1,41 @@
 {
- "generated_at": "2026-12-19T15:11:22.465000+00:00",
- "date": "2026-12-19",
- "days_collected": 45,
+ "generated_at": "2026-12-20T15:25:50.706111+00:00",
+ "date": "2026-12-20",
+ "days_collected": 46,
  "breakeven_markup": 1.41,
  "tracking": {
-  "upcoming_shows": 45540,
-  "venues": 5848,
-  "artists": 18175,
-  "new_shows_today": 1049,
-  "new_venues_today": 48,
+  "upcoming_shows": 44989,
+  "venues": 5862,
+  "artists": 18260,
+  "new_shows_today": 560,
+  "new_venues_today": 14,
   "shows_with_resale_data": 0,
   "completed_shows_scored": 0
  },
  "onsales_this_week": [
   {
-   "show": "Sinatra & Garland: The Concert That Could Have Been",
-   "artist": "Sinatra & Garland : The Concert That Could Have Been",
-   "venue": "Aventura Arts & Cultural Center",
-   "city": "Aventura",
-   "state": "FL",
-   "date": "2027-04-17",
+   "show": "Headlights on the Highway:  A Tribute to the Music of Elton John",
+   "artist": "Headlights on the Highway:  A Tribute to the Music of Elton John",
+   "venue": "Little Carver Theatre",
+   "city": "San Antonio",
+   "state": "TX",
+   "date": "2027-01-19",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/sinatra-garland-the-concert-that-could-aventura-florida-04-17-2027/event/0D006590CABA7D3C",
-   "onsale_at": "2026-12-19T17:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 2.0
-  },
-  {
-   "show": "Sinatra & Garland: The Concert That Could Have Been",
-   "artist": "Sinatra & Garland : The Concert That Could Have Been",
-   "venue": "Aventura Arts & Cultural Center",
-   "city": "Aventura",
-   "state": "FL",
-   "date": "2027-04-17",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/sinatra-garland-the-concert-that-could-aventura-florida-04-17-2027/event/0D006590CABE7D3F",
-   "onsale_at": "2026-12-19T17:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 2.0
-  },
-  {
-   "show": "David J",
-   "artist": "David J",
-   "venue": "Swedish American Hall",
-   "city": "San Francisco",
-   "state": "CA",
-   "date": "2027-04-01",
-   "face_min": 50.96,
-   "url": "https://www.ticketweb.com/event/david-j-swedish-american-hall-tickets/15105633",
-   "onsale_at": "2026-12-19T18:00:00Z",
+   "url": "https://www.ticketmaster.com/headlights-on-the-highway-a-tribute-san-antonio-texas-01-19-2027/event/3A006593A7D14D74",
+   "onsale_at": "2026-12-21T14:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
   {
-   "show": "DAVID J (Bauhaus/Love & Rockets) & PAUL WALLFISCH (Swans/Little Annie) with Dusty Gannon (Vision Video/The Agonal Gasps)",
-   "artist": "David J",
-   "venue": "Dante's",
-   "city": "Portland",
-   "state": "OR",
-   "date": "2027-04-03",
-   "face_min": 42.72,
-   "url": "https://www.ticketweb.com/event/david-j-bauhauslove-rockets-dantes-tickets/15103543",
-   "onsale_at": "2026-12-19T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "David J (from Bauhaus + Love & Rockets), Dusty Gannon (from Vision Video)",
-   "artist": "David J (from Bauhaus + Love & Rockets), Dusty Gannon (from Vision Video)",
-   "venue": "The Ritz",
-   "city": "San Jose",
-   "state": "CA",
-   "date": "2027-03-30",
-   "face_min": 36.8,
-   "url": "https://www.ticketweb.com/event/david-j-from-bauhaus-the-ritz-tickets/15101443",
-   "onsale_at": "2026-12-19T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "David J w/ special guest Dusty Gannon (Vision Video/The Agonal Gasps) ",
-   "artist": "David J",
-   "venue": "The Moroccan Lounge",
-   "city": "Los Angeles",
-   "state": "CA",
-   "date": "2027-04-24",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/david-j-w-special-guest-dusty-los-angeles-california-04-24-2027/event/0900658EA1376CB8",
-   "onsale_at": "2026-12-19T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "David J (Bauhaus / Love and Rockets) , Dusty Gannon (Vision Video / Goth Dad) ",
-   "artist": "David J ( Bauhus / Love and Rockets) , Dusty Gannon (Vision Video / Goth Dad) ",
-   "venue": "Nikki Lopez Philly",
-   "city": "Philadelphia",
+   "show": "Yellow Brick Road: A Tribute to Elton John",
+   "artist": "Yellow Brick Road: A Tribute to Elton John",
+   "venue": "Milford Theater",
+   "city": "Milford",
    "state": "PA",
-   "date": "2027-04-09",
-   "face_min": 40.42,
-   "url": "https://www.ticketweb.com/event/david-j-bauhaus-love-nikki-lopez-philly-tickets/15118853",
-   "onsale_at": "2026-12-19T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "David J (Bauhaus / Love & Rockets) , Dusty Gannon (Vision Video / Goth Dad)",
-   "artist": "David J (Bauhaus / Love & Rockets) , Dusty Gannon (Vision Video / Goth Dad)",
-   "venue": "QXT's",
-   "city": "Newark",
-   "state": "NJ",
-   "date": "2027-04-17",
-   "face_min": 40.1,
-   "url": "https://www.ticketweb.com/event/david-j-bauhaus-love-qxts-tickets/15118823",
-   "onsale_at": "2026-12-19T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "DAVID J",
-   "artist": "DAVID J",
-   "venue": "Shank Hall",
-   "city": "Milwaukee",
-   "state": "WI",
-   "date": "2027-04-05",
-   "face_min": 46.08,
-   "url": "https://www.ticketweb.com/event/david-j-shank-hall-tickets/15117463",
-   "onsale_at": "2026-12-19T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "David J, Dusty Gannon, Chris Connelly",
-   "artist": "David J",
-   "venue": "Reggies Rock Club",
-   "city": "Chicago",
-   "state": "IL",
-   "date": "2027-04-08",
+   "date": "2027-04-03",
    "face_min": null,
-   "url": "https://www.ticketweb.com/event/david-j-dusty-gannon-chris-reggies-rock-club-tickets/15105683?REFERRAL_ID=tmfeed",
-   "onsale_at": "2026-12-19T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "David J (Bauhaus / Love & Rockets) , Dusty Gannon (Vision Video / Goth Dad)",
-   "artist": "David J (Bauhaus / Love & Rockets) , Dusty Gannon (Vision Video / Goth Dad)",
-   "venue": "Sonia",
-   "city": "Cambridge",
-   "state": "MA",
-   "date": "2027-04-16",
-   "face_min": 40.1,
-   "url": "https://www.ticketweb.com/event/david-j-bauhaus-love-sonia-tickets/15118813",
-   "onsale_at": "2026-12-19T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "David J (Bauhaus / Love & Rockets) , Dusty Gannon (Vision Video / Goth Dad)",
-   "artist": "David J (Bauhaus / Love & Rockets) , Dusty Gannon (Vision Video / Goth Dad)",
-   "venue": "Main Drag Music",
-   "city": "Brooklyn",
-   "state": "NY",
-   "date": "2027-04-10",
-   "face_min": 40.1,
-   "url": "https://www.ticketweb.com/event/david-j-bauhaus-love-main-drag-music-tickets/15118133",
-   "onsale_at": "2026-12-19T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Damage Inc - Metallica Tribute at Garden Amp ",
-   "artist": "Damage Inc",
-   "venue": "Garden Amp",
-   "city": "Garden Grove",
-   "state": "CA",
-   "date": "2027-04-17",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/damage-inc-metallica-tribute-at-garden-garden-grove-california-04-17-2027/event/0900659202FADC14",
-   "onsale_at": "2026-12-20T06:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Kadim Al Sahir",
-   "artist": "Kadim Al Sahir",
-   "venue": "CURE Insurance Arena",
-   "city": "Trenton",
-   "state": "NJ",
-   "date": "2027-05-08",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/kadim-al-sahir-trenton-new-jersey-05-08-2027/event/00006588BADC9C84",
-   "onsale_at": "2026-12-20T15:00:00Z",
+   "url": "https://www.ticketmaster.com/yellow-brick-road-a-tribute-to-milford-pennsylvania-04-03-2027/event/02006593FC556FC2",
+   "onsale_at": "2026-12-21T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
@@ -204,6 +48,19 @@
    "date": "2027-03-13",
    "face_min": null,
    "url": "https://www.ticketmaster.com/spafford-brooklyn-new-york-03-13-2027/event/0000658EDB3FA0FA",
+   "onsale_at": "2026-12-21T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Spafford",
+   "artist": "Spafford",
+   "venue": "Aura",
+   "city": "Portland",
+   "state": "ME",
+   "date": "2027-03-05",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/spafford-portland-maine-03-05-2027/event/0100658ECB62CA04",
    "onsale_at": "2026-12-21T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
@@ -222,14 +79,14 @@
    "city_dates": 1.0
   },
   {
-   "show": "Spafford",
-   "artist": "Spafford",
-   "venue": "Aura",
-   "city": "Portland",
-   "state": "ME",
-   "date": "2027-03-05",
+   "show": "Lights Out: A Tribute to Franki Valli & More",
+   "artist": "Lights Out: A Tribute to Franki Valli & More",
+   "venue": "Milford Theater",
+   "city": "Milford",
+   "state": "PA",
+   "date": "2027-04-10",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/spafford-portland-maine-03-05-2027/event/0100658ECB62CA04",
+   "url": "https://www.ticketmaster.com/lights-out-a-tribute-to-franki-milford-pennsylvania-04-10-2027/event/02006593FC90704C",
    "onsale_at": "2026-12-21T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
@@ -326,19 +183,6 @@
    "city_dates": 1.0
   },
   {
-   "show": "Masters of the Mic",
-   "artist": "Masters of the Mic",
-   "venue": "Atrium Health Amphitheater ",
-   "city": "Macon",
-   "state": "GA",
-   "date": "2027-05-01",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/masters-of-the-mic-macon-georgia-05-01-2027/event/0E006591C6506CCE",
-   "onsale_at": "2026-12-22T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
    "show": "Zusha",
    "artist": "Zusha",
    "venue": "Irving Plaza Powered By Verizon 5G",
@@ -347,6 +191,19 @@
    "date": "2027-02-21",
    "face_min": null,
    "url": "https://www.ticketmaster.com/zusha-new-york-new-york-02-21-2027/event/00006591B2168E7A",
+   "onsale_at": "2026-12-22T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Masters of the Mic",
+   "artist": "Masters of the Mic",
+   "venue": "Atrium Health Amphitheater ",
+   "city": "Macon",
+   "state": "GA",
+   "date": "2027-05-01",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/masters-of-the-mic-macon-georgia-05-01-2027/event/0E006591C6506CCE",
    "onsale_at": "2026-12-22T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
@@ -365,14 +222,14 @@
    "city_dates": 1.0
   },
   {
-   "show": "Qui - Pretty Strokes Tour",
-   "artist": "Qui",
-   "venue": "Mercury Lounge",
-   "city": "New York",
-   "state": "NY",
-   "date": "2027-02-27",
+   "show": "Bricks In the Wall",
+   "artist": "Bricks In the Wall",
+   "venue": "The Ellis Theater",
+   "city": "Philadelphia",
+   "state": "MS",
+   "date": "2027-04-03",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/qui-pretty-strokes-tour-new-york-new-york-02-27-2027/event/0000658FBBAF9ABD",
+   "url": "https://www.ticketmaster.com/bricks-in-the-wall-philadelphia-mississippi-04-03-2027/event/1B00658ADC017C2C",
    "onsale_at": "2026-12-22T16:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
@@ -402,6 +259,123 @@
    "onsale_at": "2026-12-22T16:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
+  },
+  {
+   "show": "Qui - Pretty Strokes Tour",
+   "artist": "Qui",
+   "venue": "Mercury Lounge",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-02-27",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/qui-pretty-strokes-tour-new-york-new-york-02-27-2027/event/0000658FBBAF9ABD",
+   "onsale_at": "2026-12-22T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Folk Night Out: An Indie Folk DJ Night (18+ w/ ID)",
+   "artist": "Folk Night Out",
+   "venue": "Voodoo Room at the House of Blues San Diego",
+   "city": "San Diego",
+   "state": "CA",
+   "date": "2027-01-16",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/folk-night-out-an-indie-folk-san-diego-california-01-16-2027/event/0A006590D10099E6",
+   "onsale_at": "2026-12-22T17:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Don Henry's Birthday Soiree with Annie Mosher, Angela Kaset & Kim Richey",
+   "artist": "Don Henry",
+   "venue": "The Bluebird Cafe",
+   "city": "Nashville",
+   "state": "TN",
+   "date": "2026-12-30",
+   "face_min": 33.27,
+   "url": "https://www.ticketweb.com/event/don-henrys-birthday-soiree-with-the-bluebird-cafe-tickets/14444704",
+   "onsale_at": "2026-12-23T14:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "In The Round with Riley Weston, Steve Dean & Pete Sallis",
+   "artist": "In The Round with Riley Weston & friends",
+   "venue": "The Bluebird Cafe",
+   "city": "Nashville",
+   "state": "TN",
+   "date": "2026-12-30",
+   "face_min": 21.49,
+   "url": "https://www.ticketweb.com/event/in-the-round-with-riley-the-bluebird-cafe-tickets/14444684",
+   "onsale_at": "2026-12-23T14:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "The Ultimate Dance and Freestyle Experience",
+   "artist": "The Ultimate Dance and Freestyle Experience",
+   "venue": "Charles F. Dodge City Center Pembroke Pines",
+   "city": "Pembroke Pines",
+   "state": "FL",
+   "date": "2027-05-15",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/the-ultimate-dance-and-freestyle-experience-pembroke-pines-florida-05-15-2027/event/0D006592A51B69D1",
+   "onsale_at": "2026-12-23T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "White Tie Rock Ensemble: Yacht Rock Tribute",
+   "artist": "White Tie Rock Ensemble",
+   "venue": "Pensacola Bay Center",
+   "city": "Pensacola",
+   "state": "FL",
+   "date": "2027-03-20",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/white-tie-rock-ensemble-yacht-rock-pensacola-florida-03-20-2027/event/1B00658FB4489EBB",
+   "onsale_at": "2026-12-23T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 3.0
+  },
+  {
+   "show": "I WANNA BE YOUR FOO - Valentines Comedy/Concert w/ZAPP, CONCRETE +More",
+   "artist": "Zapp",
+   "venue": "Desert Diamond Arena",
+   "city": "Glendale",
+   "state": "AZ",
+   "date": "2027-02-13",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/i-wanna-be-your-foo-valentines-glendale-arizona-02-13-2027/event/1900659290ED2E16",
+   "onsale_at": "2026-12-23T17:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Lillias White",
+   "artist": "Lillias White",
+   "venue": "Feinstein's at The Nikko",
+   "city": "San Francisco",
+   "state": "CA",
+   "date": "2027-04-23",
+   "face_min": 63.06,
+   "url": "https://www.ticketweb.com/event/lillias-white-feinsteins-at-the-nikko-tickets/15093823",
+   "onsale_at": "2026-12-24T09:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 2.0
+  },
+  {
+   "show": "Lillias White",
+   "artist": "Lillias White",
+   "venue": "Feinstein's at The Nikko",
+   "city": "San Francisco",
+   "state": "CA",
+   "date": "2027-04-24",
+   "face_min": 63.06,
+   "url": "https://www.ticketweb.com/event/lillias-white-feinsteins-at-the-nikko-tickets/15093833",
+   "onsale_at": "2026-12-24T09:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 2.0
   }
  ],
  "movers": [],
@@ -413,30 +387,30 @@
   "sources": {
    "ticketmaster": {
     "ok": true,
-    "calls": 188,
+    "calls": 187,
     "errors": 0,
     "last_error": null,
-    "events": 27301,
+    "events": 26829,
     "failed_states": [],
     "skipped_events": 0
    },
    "seatgeek": {
     "ok": true,
-    "calls": 385,
+    "calls": 449,
     "errors": 0,
     "last_error": null,
-    "events": 35475,
+    "events": 35322,
     "failed_states": []
    }
   },
   "notes": [],
-  "face_value_missing_pct": 77.6,
-  "match_rate_pct": 61.8,
-  "seatgeek_only_shows": 18613,
+  "face_value_missing_pct": 77.5,
+  "match_rate_pct": 62.7,
+  "seatgeek_only_shows": 18512,
   "onsale_time_known_pct": 99.9,
-  "run_minutes": 6.1,
+  "run_minutes": 5.5,
   "seatgeek_status_values": {
-   "normal": 35475
+   "normal": 35322
   },
   "ok": true,
   "watchlist": {
@@ -447,7 +421,7 @@
   }
  },
  "stubhub": {
-  "days_checked": 30,
+  "days_checked": 31,
   "shows_with_prices": 71,
   "rising": [
    {
@@ -459,10 +433,10 @@
     "date": "2027-02-06",
     "first_day": "2026-11-20",
     "first_price": 81.0,
-    "latest_price": 184.0,
-    "growth": 2.27,
-    "days": 30,
-    "cheapest_listings_gone_overnight": 0.12
+    "latest_price": 183.0,
+    "growth": 2.26,
+    "days": 31,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:k7vGF_98BUUGu",
@@ -473,9 +447,9 @@
     "date": "2027-04-24",
     "first_day": "2026-11-29",
     "first_price": 208.0,
-    "latest_price": 457.0,
-    "growth": 2.2,
-    "days": 21,
+    "latest_price": 450.0,
+    "growth": 2.16,
+    "days": 22,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -489,8 +463,8 @@
     "first_price": 134.0,
     "latest_price": 266.0,
     "growth": 1.99,
-    "days": 30,
-    "cheapest_listings_gone_overnight": 0.75
+    "days": 31,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:vv177Z_4GkwLmmiX",
@@ -529,9 +503,9 @@
     "date": "2027-05-08",
     "first_day": "2026-11-27",
     "first_price": 55.0,
-    "latest_price": 85.0,
-    "growth": 1.55,
-    "days": 23,
+    "latest_price": 84.0,
+    "growth": 1.53,
+    "days": 24,
     "cheapest_listings_gone_overnight": 0.25
    },
    {
@@ -545,7 +519,7 @@
     "first_price": 142.0,
     "latest_price": 203.0,
     "growth": 1.43,
-    "days": 30,
+    "days": 31,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -585,10 +559,10 @@
     "date": "2027-03-30",
     "first_day": "2026-11-20",
     "first_price": 70.0,
-    "latest_price": 84.0,
-    "growth": 1.2,
-    "days": 22,
-    "cheapest_listings_gone_overnight": 1.0
+    "latest_price": 82.0,
+    "growth": 1.17,
+    "days": 23,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "sg:18674845",
@@ -599,24 +573,24 @@
     "date": "2027-04-25",
     "first_day": "2026-11-20",
     "first_price": 208.0,
-    "latest_price": 236.0,
-    "growth": 1.13,
-    "days": 30,
+    "latest_price": 237.0,
+    "growth": 1.14,
+    "days": 31,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
-    "show_id": "sg:18674837",
-    "artist": "Calvin Harris",
-    "venue": "Ariat Arena",
-    "city": "Fort Worth",
-    "state": "TX",
-    "date": "2027-04-24",
+    "show_id": "tm:vvG1zZ_pwZ97kW",
+    "artist": "Moneybagg Yo",
+    "venue": "Columbus Civic Center",
+    "city": "Columbus",
+    "state": "GA",
+    "date": "2027-01-17",
     "first_day": "2026-11-20",
-    "first_price": 331.0,
-    "latest_price": 370.0,
-    "growth": 1.12,
+    "first_price": 64.0,
+    "latest_price": 70.0,
+    "growth": 1.09,
     "days": 30,
-    "cheapest_listings_gone_overnight": 0.25
+    "cheapest_listings_gone_overnight": 0.62
    },
    {
     "show_id": "sg:18732766",
@@ -629,8 +603,22 @@
     "first_price": 78.0,
     "latest_price": 83.0,
     "growth": 1.06,
-    "days": 30,
-    "cheapest_listings_gone_overnight": 0.38
+    "days": 31,
+    "cheapest_listings_gone_overnight": 0.12
+   },
+   {
+    "show_id": "sg:18263072",
+    "artist": "New Orleans Jazz and Heritage Festival",
+    "venue": "New Orleans Fair Grounds",
+    "city": "New Orleans",
+    "state": "LA",
+    "date": "2027-04-22",
+    "first_day": "2026-11-26",
+    "first_price": 69.0,
+    "latest_price": 73.0,
+    "growth": 1.06,
+    "days": 25,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:vvG1zZ_3NnLpPu",
@@ -643,22 +631,8 @@
     "first_price": 119.0,
     "latest_price": 126.0,
     "growth": 1.06,
-    "days": 13,
-    "cheapest_listings_gone_overnight": 0.12
-   },
-   {
-    "show_id": "sg:18389542",
-    "artist": "Dark Star Orchestra",
-    "venue": "War Memorial Auditorium-FL",
-    "city": "Fort Lauderdale",
-    "state": "FL",
-    "date": "2026-12-03",
-    "first_day": "2026-11-20",
-    "first_price": 74.0,
-    "latest_price": 78.0,
-    "growth": 1.05,
     "days": 14,
-    "cheapest_listings_gone_overnight": 0.75
+    "cheapest_listings_gone_overnight": 0.0
    }
   ],
   "falling": [
@@ -673,7 +647,7 @@
     "first_price": 535.0,
     "latest_price": 192.0,
     "growth": 0.36,
-    "days": 12,
+    "days": 13,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -687,8 +661,8 @@
     "first_price": 176.0,
     "latest_price": 71.0,
     "growth": 0.4,
-    "days": 29,
-    "cheapest_listings_gone_overnight": 0.25
+    "days": 30,
+    "cheapest_listings_gone_overnight": 0.5
    },
    {
     "show_id": "tm:Z7r9jZ1AA7Fk3",
@@ -715,8 +689,8 @@
     "first_price": 83.0,
     "latest_price": 40.0,
     "growth": 0.48,
-    "days": 5,
-    "cheapest_listings_gone_overnight": 0.88
+    "days": 6,
+    "cheapest_listings_gone_overnight": 0.5
    },
    {
     "show_id": "tm:vvG1YZ_bkWmfH8",
@@ -729,7 +703,7 @@
     "first_price": 436.0,
     "latest_price": 215.0,
     "growth": 0.49,
-    "days": 15,
+    "days": 16,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -757,8 +731,8 @@
     "first_price": 514.0,
     "latest_price": 324.0,
     "growth": 0.63,
-    "days": 11,
-    "cheapest_listings_gone_overnight": 0.25
+    "days": 12,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:k7vGF_pl5MLgi",
@@ -783,10 +757,10 @@
     "date": "2027-02-10",
     "first_day": "2026-11-20",
     "first_price": 91.0,
-    "latest_price": 60.0,
-    "growth": 0.66,
-    "days": 30,
-    "cheapest_listings_gone_overnight": 0.5
+    "latest_price": 64.0,
+    "growth": 0.7,
+    "days": 31,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "tm:vvG1VZ_bro4SVd",
@@ -797,14 +771,86 @@
     "date": "2027-03-23",
     "first_day": "2026-12-13",
     "first_price": 140.0,
-    "latest_price": 103.0,
-    "growth": 0.74,
-    "days": 7,
-    "cheapest_listings_gone_overnight": 0.0
+    "latest_price": 107.0,
+    "growth": 0.76,
+    "days": 8,
+    "cheapest_listings_gone_overnight": 0.12
    }
   ]
  },
  "second_show_added": [
+  {
+   "artist": "Johnny Gill",
+   "venue": "T-Mobile Arena",
+   "city": "Las Vegas",
+   "state": "NV",
+   "original_date": "2027-01-30",
+   "added_date": "2027-02-05",
+   "added_seen": "2026-12-20"
+  },
+  {
+   "artist": "Johnnyswim",
+   "venue": "Carolina Theatre - Durham",
+   "city": "Durham",
+   "state": "NC",
+   "original_date": "2027-02-11",
+   "added_date": "2027-02-04",
+   "added_seen": "2026-12-20"
+  },
+  {
+   "artist": "Insomniac x Tomorrowland: UNITY",
+   "venue": "Sphere",
+   "city": "Las Vegas",
+   "state": "NV",
+   "original_date": "2027-02-13",
+   "added_date": "2027-02-12",
+   "added_seen": "2026-12-20"
+  },
+  {
+   "artist": "K\u00e4\u00e4rij\u00e4",
+   "venue": "Meow Wolf Denver",
+   "city": "Denver",
+   "state": "CO",
+   "original_date": "2027-03-15",
+   "added_date": "2027-03-14",
+   "added_seen": "2026-12-20"
+  },
+  {
+   "artist": "Dwight Yoakam",
+   "venue": "Oxford Performing Arts Center",
+   "city": "Oxford",
+   "state": "AL",
+   "original_date": "2027-06-04",
+   "added_date": "2027-06-03",
+   "added_seen": "2026-12-20"
+  },
+  {
+   "artist": "Lady B",
+   "venue": "Renaissance Theatre - Mansfield",
+   "city": "Mansfield",
+   "state": "OH",
+   "original_date": "2027-06-18",
+   "added_date": "2027-06-20",
+   "added_seen": "2026-12-20"
+  },
+  {
+   "artist": "Vans Warped Tour",
+   "venue": "RFK Festival Grounds",
+   "city": "Washington",
+   "state": "DC",
+   "original_date": "2027-06-19",
+   "added_date": "2027-06-20",
+   "added_seen": "2026-12-20"
+  },
+  {
+   "artist": "KPop Demon Hunters",
+   "venue": "United Center",
+   "city": "Chicago",
+   "state": "IL",
+   "original_date": "2027-06-19",
+   "added_date": "2027-06-20",
+   "added_seen": "2026-12-20"
+  },
   {
    "artist": "Lindsey Stirling",
    "venue": "The Venetian Theatre at The Venetian Resort",
@@ -848,42 +894,6 @@
    "state": "IL",
    "original_date": "2027-01-17",
    "added_date": "2027-01-23",
-   "added_seen": "2026-12-19"
-  },
-  {
-   "artist": "Johnny Gill",
-   "venue": "T-Mobile Arena",
-   "city": "Las Vegas",
-   "state": "NV",
-   "original_date": "2027-01-30",
-   "added_date": "2027-02-05",
-   "added_seen": "2026-12-19"
-  },
-  {
-   "artist": "Johnnyswim",
-   "venue": "Carolina Theatre - Durham",
-   "city": "Durham",
-   "state": "NC",
-   "original_date": "2027-02-11",
-   "added_date": "2027-02-04",
-   "added_seen": "2026-12-19"
-  },
-  {
-   "artist": "Insomniac x Tomorrowland: UNITY",
-   "venue": "Sphere",
-   "city": "Las Vegas",
-   "state": "NV",
-   "original_date": "2027-02-13",
-   "added_date": "2027-02-12",
-   "added_seen": "2026-12-19"
-  },
-  {
-   "artist": "K\u00e4\u00e4rij\u00e4",
-   "venue": "Meow Wolf Denver",
-   "city": "Denver",
-   "state": "CO",
-   "original_date": "2027-03-15",
-   "added_date": "2027-03-14",
    "added_seen": "2026-12-19"
   },
   {
@@ -1037,42 +1047,6 @@
    "state": "VT",
    "original_date": "2027-03-19",
    "added_date": "2027-03-18",
-   "added_seen": "2026-12-18"
-  },
-  {
-   "artist": "Garth Brooks",
-   "venue": "Lenovo Center",
-   "city": "Raleigh",
-   "state": "NC",
-   "original_date": "2027-03-19",
-   "added_date": "2027-03-21",
-   "added_seen": "2026-12-18"
-  },
-  {
-   "artist": "Power Trip",
-   "venue": "Warsaw",
-   "city": "Brooklyn",
-   "state": "NY",
-   "original_date": "2027-03-29",
-   "added_date": "2027-03-30",
-   "added_seen": "2026-12-18"
-  },
-  {
-   "artist": "The Legendary Life of Tom Petty",
-   "venue": "Florida Theatre Jacksonville",
-   "city": "Jacksonville",
-   "state": "FL",
-   "original_date": "2027-04-03",
-   "added_date": "2027-04-04",
-   "added_seen": "2026-12-18"
-  },
-  {
-   "artist": "Reel Big Fish",
-   "venue": "House of Blues Chicago",
-   "city": "Chicago",
-   "state": "IL",
-   "original_date": "2027-04-06",
-   "added_date": "2027-04-07",
    "added_seen": "2026-12-18"
   }
  ]
