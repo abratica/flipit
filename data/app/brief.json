@@ -1,196 +1,40 @@
 {
- "generated_at": "2026-12-21T19:21:09.412601+00:00",
- "date": "2026-12-21",
- "days_collected": 47,
+ "generated_at": "2026-12-22T17:06:40.162380+00:00",
+ "date": "2026-12-22",
+ "days_collected": 48,
  "breakeven_markup": 1.41,
  "tracking": {
-  "upcoming_shows": 45069,
-  "venues": 5872,
-  "artists": 18396,
-  "new_shows_today": 690,
-  "new_venues_today": 10,
+  "upcoming_shows": 45475,
+  "venues": 5894,
+  "artists": 18521,
+  "new_shows_today": 724,
+  "new_venues_today": 22,
   "shows_with_resale_data": 0,
   "completed_shows_scored": 0
  },
  "onsales_this_week": [
   {
-   "show": "Open Mic hosted by Barbara Cloyd",
-   "artist": "Open Mic hosted by Barbara Cloyd",
-   "venue": "The Bluebird Cafe",
-   "city": "Nashville",
-   "state": "TN",
-   "date": "2026-12-21",
+   "show": "Kyle Smith",
+   "artist": "Kyle Smith",
+   "venue": "The Funhouse at Mr. Smalls",
+   "city": "Millvale",
+   "state": "PA",
+   "date": "2027-04-25",
    "face_min": null,
-   "url": "https://www.ticketweb.com/event/open-mic-hosted-by-barbara-the-bluebird-cafe-tickets/14444534",
-   "onsale_at": "2026-12-21T23:30:00Z",
-   "spotify_followers": null,
-   "city_dates": 11.0
-  },
-  {
-   "show": "In The Round with Ava Paige, Ryan Larkins, Matt Warren & Cole Taylor",
-   "artist": "In The Round with Ava Paige & friends",
-   "venue": "The Bluebird Cafe",
-   "city": "Nashville",
-   "state": "TN",
-   "date": "2026-12-29",
-   "face_min": 21.49,
-   "url": "https://www.ticketweb.com/event/in-the-round-with-ava-the-bluebird-cafe-tickets/14444654",
-   "onsale_at": "2026-12-22T14:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "In The Round with Emily Earle, Kylie Morgan & Caroline Watkins",
-   "artist": "In The Round with Emily Earle & friends",
-   "venue": "The Bluebird Cafe",
-   "city": "Nashville",
-   "state": "TN",
-   "date": "2026-12-29",
-   "face_min": 27.63,
-   "url": "https://www.ticketweb.com/event/in-the-round-with-emily-the-bluebird-cafe-tickets/14444674",
-   "onsale_at": "2026-12-22T14:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Zusha",
-   "artist": "Zusha",
-   "venue": "Irving Plaza Powered By Verizon 5G",
-   "city": "New York",
-   "state": "NY",
-   "date": "2027-02-21",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/zusha-new-york-new-york-02-21-2027/event/00006591B2168E7A",
-   "onsale_at": "2026-12-22T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Howie Day",
-   "artist": "Howie Day",
-   "venue": "Musica",
-   "city": "Akron",
-   "state": "OH",
-   "date": "2027-03-18",
-   "face_min": null,
-   "url": "https://www.ticketweb.com/event/howie-day-musica-tickets/15128443?REFERRAL_ID=tmfeed",
-   "onsale_at": "2026-12-22T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Masters of the Mic",
-   "artist": "Masters of the Mic",
-   "venue": "Atrium Health Amphitheater ",
-   "city": "Macon",
-   "state": "GA",
-   "date": "2027-05-01",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/masters-of-the-mic-macon-georgia-05-01-2027/event/0E006591C6506CCE",
-   "onsale_at": "2026-12-22T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Kool & the Gang",
-   "artist": "Kool & the Gang",
-   "venue": "Hard Rock Live",
-   "city": "Hollywood",
-   "state": "FL",
-   "date": "2027-03-18",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/kool-the-gang-hollywood-florida-03-18-2027/event/0D00658A92816597",
-   "onsale_at": "2026-12-22T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Qui - Pretty Strokes Tour",
-   "artist": "Qui",
-   "venue": "Mercury Lounge",
-   "city": "New York",
-   "state": "NY",
-   "date": "2027-02-27",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/qui-pretty-strokes-tour-new-york-new-york-02-27-2027/event/0000658FBBAF9ABD",
-   "onsale_at": "2026-12-22T16:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Qui",
-   "artist": "Qui",
-   "venue": "Vinyl",
-   "city": "Atlanta",
-   "state": "GA",
-   "date": "2027-03-05",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/qui-atlanta-georgia-03-05-2027/event/0E00658F96E835FC",
-   "onsale_at": "2026-12-22T16:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Bricks In the Wall",
-   "artist": "Bricks In the Wall",
-   "venue": "The Ellis Theater",
-   "city": "Philadelphia",
-   "state": "MS",
-   "date": "2027-04-03",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/bricks-in-the-wall-philadelphia-mississippi-04-03-2027/event/1B00658ADC017C2C",
-   "onsale_at": "2026-12-22T16:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Ray Wylie Hubbard",
-   "artist": "Ray Wylie Hubbard",
-   "venue": "The Ellis Theater",
-   "city": "Philadelphia",
-   "state": "MS",
-   "date": "2027-02-20",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/ray-wylie-hubbard-philadelphia-mississippi-02-20-2027/event/1B006588B4FAD0E2",
-   "onsale_at": "2026-12-22T16:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Folk Night Out: An Indie Folk DJ Night (18+ w/ ID)",
-   "artist": "Folk Night Out",
-   "venue": "Voodoo Room at the House of Blues San Diego",
-   "city": "San Diego",
-   "state": "CA",
-   "date": "2027-01-16",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/folk-night-out-an-indie-folk-san-diego-california-01-16-2027/event/0A006590D10099E6",
-   "onsale_at": "2026-12-22T17:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Ms Cedrice",
-   "artist": "Ms Cedrice",
-   "venue": "Humphreys Backstage Live",
-   "city": "San Diego",
-   "state": "CA",
-   "date": "2027-03-14",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/ms-cedrice-san-diego-california-03-14-2027/event/0A0065948093339B",
+   "url": "https://www.ticketmaster.com/kyle-smith-millvale-pennsylvania-04-25-2027/event/1600658FB8E57082",
    "onsale_at": "2026-12-22T18:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
   {
-   "show": "Eugenie Jones",
-   "artist": "Eugenie Jones",
-   "venue": "Humphreys Backstage Live",
-   "city": "San Diego",
-   "state": "CA",
-   "date": "2027-03-28",
+   "show": "Damedot",
+   "artist": "Damedot",
+   "venue": "Marquis",
+   "city": "Denver",
+   "state": "CO",
+   "date": "2027-01-23",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/eugenie-jones-san-diego-california-03-28-2027/event/0A006594827635E0",
+   "url": "https://www.ticketmaster.com/damedot-denver-colorado-01-23-2027/event/1E0065954491E9C2",
    "onsale_at": "2026-12-22T18:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
@@ -209,15 +53,54 @@
    "city_dates": 1.0
   },
   {
-   "show": "In The Round with Riley Weston, Steve Dean & Pete Sallis",
-   "artist": "In The Round with Riley Weston & friends",
-   "venue": "The Bluebird Cafe",
-   "city": "Nashville",
-   "state": "TN",
-   "date": "2026-12-30",
-   "face_min": 21.49,
-   "url": "https://www.ticketweb.com/event/in-the-round-with-riley-the-bluebird-cafe-tickets/14444684",
-   "onsale_at": "2026-12-23T14:00:00Z",
+   "show": "Eugenie Jones",
+   "artist": "Eugenie Jones",
+   "venue": "Humphreys Backstage Live",
+   "city": "San Diego",
+   "state": "CA",
+   "date": "2027-03-28",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/eugenie-jones-san-diego-california-03-28-2027/event/0A006594827635E0",
+   "onsale_at": "2026-12-22T18:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Ms Cedrice",
+   "artist": "Ms Cedrice",
+   "venue": "Humphreys Backstage Live",
+   "city": "San Diego",
+   "state": "CA",
+   "date": "2027-03-14",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/ms-cedrice-san-diego-california-03-14-2027/event/0A0065948093339B",
+   "onsale_at": "2026-12-22T18:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Versa",
+   "artist": "Versa",
+   "venue": "Club Vinyl",
+   "city": "Denver",
+   "state": "CO",
+   "date": "2027-01-16",
+   "face_min": 24.95,
+   "url": "https://www.ticketweb.com/event/versa-club-vinyl-tickets/15137753",
+   "onsale_at": "2026-12-22T19:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "The Cookers",
+   "artist": "The Cookers",
+   "venue": "Aretha's Jazz Cafe",
+   "city": "Detroit",
+   "state": "MI",
+   "date": "2027-01-27",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/the-cookers-detroit-michigan-01-27-2027/event/08006589E0D1A7EF",
+   "onsale_at": "2026-12-23T01:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
@@ -235,15 +118,15 @@
    "city_dates": 1.0
   },
   {
-   "show": "Brian McKnight",
-   "artist": "Brian McKnight",
-   "venue": "Bergen Performing Arts Center",
-   "city": "Englewood",
-   "state": "NJ",
-   "date": "2027-02-19",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/brian-mcknight-englewood-new-jersey-02-19-2027/event/00006592E1A9F8FE",
-   "onsale_at": "2026-12-23T15:00:00Z",
+   "show": "In The Round with Riley Weston, Steve Dean & Pete Sallis",
+   "artist": "In The Round with Riley Weston & friends",
+   "venue": "The Bluebird Cafe",
+   "city": "Nashville",
+   "state": "TN",
+   "date": "2026-12-30",
+   "face_min": 21.49,
+   "url": "https://www.ticketweb.com/event/in-the-round-with-riley-the-bluebird-cafe-tickets/14444684",
+   "onsale_at": "2026-12-23T14:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
@@ -256,32 +139,6 @@
    "date": "2027-02-26",
    "face_min": null,
    "url": "https://www.ticketmaster.com/112-englewood-new-jersey-02-26-2027/event/00006592E84B1374",
-   "onsale_at": "2026-12-23T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "R&B Unplugged",
-   "artist": "Trey Songz",
-   "venue": "State Farm Arena",
-   "city": "Atlanta",
-   "state": "GA",
-   "date": "2027-02-13",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/rb-unplugged-atlanta-georgia-02-13-2027/event/0E006591C55A6BCE",
-   "onsale_at": "2026-12-23T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "The Ultimate Dance and Freestyle Experience",
-   "artist": "The Ultimate Dance and Freestyle Experience",
-   "venue": "Charles F. Dodge City Center Pembroke Pines",
-   "city": "Pembroke Pines",
-   "state": "FL",
-   "date": "2027-05-15",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/the-ultimate-dance-and-freestyle-experience-pembroke-pines-florida-05-15-2027/event/0D006592A51B69D1",
    "onsale_at": "2026-12-23T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
@@ -300,14 +157,27 @@
    "city_dates": 1.0
   },
   {
+   "show": "The Ultimate Dance and Freestyle Experience",
+   "artist": "The Ultimate Dance and Freestyle Experience",
+   "venue": "Charles F. Dodge City Center Pembroke Pines",
+   "city": "Pembroke Pines",
+   "state": "FL",
+   "date": "2027-05-15",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/the-ultimate-dance-and-freestyle-experience-pembroke-pines-florida-05-15-2027/event/0D006592A51B69D1",
+   "onsale_at": "2026-12-23T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
    "show": "R&B Unplugged",
    "artist": "Trey Songz",
-   "venue": "Colonial Life Arena",
-   "city": "Columbia",
-   "state": "SC",
-   "date": "2027-02-12",
+   "venue": "State Farm Arena",
+   "city": "Atlanta",
+   "state": "GA",
+   "date": "2027-02-13",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/rb-unplugged-columbia-south-carolina-02-12-2027/event/2D006590FD0CF905",
+   "url": "https://www.ticketmaster.com/rb-unplugged-atlanta-georgia-02-13-2027/event/0E006591C55A6BCE",
    "onsale_at": "2026-12-23T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
@@ -322,6 +192,97 @@
    "face_min": 34.27,
    "url": "https://www.ticketweb.com/event/badfish-a-tribute-tally-ho-theater-tickets/15133753",
    "onsale_at": "2026-12-23T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Brian McKnight",
+   "artist": "Brian McKnight",
+   "venue": "Bergen Performing Arts Center",
+   "city": "Englewood",
+   "state": "NJ",
+   "date": "2027-02-19",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/brian-mcknight-englewood-new-jersey-02-19-2027/event/00006592E1A9F8FE",
+   "onsale_at": "2026-12-23T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "R&B Unplugged",
+   "artist": "Trey Songz",
+   "venue": "Colonial Life Arena",
+   "city": "Columbia",
+   "state": "SC",
+   "date": "2027-02-12",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/rb-unplugged-columbia-south-carolina-02-12-2027/event/2D006590FD0CF905",
+   "onsale_at": "2026-12-23T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Tim McGraw",
+   "artist": "Tim McGraw",
+   "venue": "Premier Theater at Foxwoods Resort Casino",
+   "city": "Mashantucket",
+   "state": "CT",
+   "date": "2027-02-27",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/tim-mcgraw-mashantucket-connecticut-02-27-2027/event/1D006591EC034F52",
+   "onsale_at": "2026-12-23T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Anime Night feat. Shadow Realm",
+   "artist": "Anime Night feat. Shadow Realm",
+   "venue": "The Pyramid Scheme",
+   "city": "Grand Rapids",
+   "state": "MI",
+   "date": "2027-02-20",
+   "face_min": null,
+   "url": "https://www.ticketweb.com/event/anime-night-feat-shadow-realm-the-pyramid-scheme-tickets/15126883",
+   "onsale_at": "2026-12-23T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Winter Blues Fest",
+   "artist": "Bobby Rush",
+   "venue": "Hard Rock Live Northern Indiana",
+   "city": "Gary",
+   "state": "IN",
+   "date": "2027-02-12",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/winter-blues-fest-gary-indiana-02-12-2027/event/0500659325562D7D",
+   "onsale_at": "2026-12-23T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Lil Nathan and the Zydeco Big Timers ft N'Tune and DJ Mr. Clean",
+   "artist": "Lil' Nathan and the Zydeco Big Timers",
+   "venue": "L'Auberge Casino & Hotel Baton Rouge ",
+   "city": "Baton Rouge",
+   "state": "LA",
+   "date": "2027-03-27",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/lil-nathan-and-the-zydeco-big-baton-rouge-louisiana-03-27-2027/event/1B0065959B767EA3",
+   "onsale_at": "2026-12-23T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Richard Marx",
+   "artist": "Richard Marx",
+   "venue": "Hard Rock Live Biloxi",
+   "city": "Biloxi",
+   "state": "MS",
+   "date": "2027-04-10",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/richard-marx-biloxi-mississippi-04-10-2027/event/1B006592DC7D0D83",
+   "onsale_at": "2026-12-23T16:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
@@ -352,28 +313,54 @@
    "city_dates": 1.0
   },
   {
-   "show": "Richard Marx",
-   "artist": "Richard Marx",
-   "venue": "Hard Rock Live Biloxi",
-   "city": "Biloxi",
-   "state": "MS",
-   "date": "2027-04-10",
+   "show": "Grand Kyiv Ballet - Swan Lake: Symphony of Lights",
+   "artist": "Grand Kyiv Ballet - Swan Lake: Symphony of Lights",
+   "venue": "Bloomington Center for the Performing Arts",
+   "city": "Bloomington",
+   "state": "IL",
+   "date": "2027-03-04",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/richard-marx-biloxi-mississippi-04-10-2027/event/1B006592DC7D0D83",
+   "url": "https://www.ticketmaster.com/grand-kyiv-ballet-swan-lake-symphony-bloomington-illinois-03-04-2027/event/070065968970262A",
    "onsale_at": "2026-12-23T16:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
   {
-   "show": "Lil Nathan and the Zydeco Big Timers ft N'Tune and DJ Mr. Clean",
-   "artist": "Lil' Nathan and the Zydeco Big Timers",
-   "venue": "L'Auberge Casino & Hotel Baton Rouge ",
-   "city": "Baton Rouge",
-   "state": "LA",
-   "date": "2027-03-27",
+   "show": "Gimme Gimme Disco",
+   "artist": "Gimme Gimme Disco",
+   "venue": "Aura",
+   "city": "Portland",
+   "state": "ME",
+   "date": "2027-02-12",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/lil-nathan-and-the-zydeco-big-baton-rouge-louisiana-03-27-2027/event/1B0065959B767EA3",
-   "onsale_at": "2026-12-23T16:00:00Z",
+   "url": "https://www.ticketmaster.com/gimme-gimme-disco-portland-maine-02-12-2027/event/0100658FCFCEC3D4",
+   "onsale_at": "2026-12-23T17:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "I WANNA BE YOUR FOO - Valentines Comedy/Concert w/ZAPP, CONCRETE +More",
+   "artist": "Zapp",
+   "venue": "Desert Diamond Arena",
+   "city": "Glendale",
+   "state": "AZ",
+   "date": "2027-02-13",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/i-wanna-be-your-foo-valentines-glendale-arizona-02-13-2027/event/1900659290ED2E16",
+   "onsale_at": "2026-12-23T17:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "Arrested Development",
+   "artist": "Arrested Development",
+   "venue": "Albany Municipal Auditorium",
+   "city": "Albany",
+   "state": "GA",
+   "date": "2027-03-12",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/arrested-development-albany-georgia-03-12-2027/event/2200659596A519CD",
+   "onsale_at": "2026-12-23T17:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
@@ -391,17 +378,30 @@
    "city_dates": 1.0
   },
   {
-   "show": "Arrested Development",
-   "artist": "Arrested Development",
-   "venue": "Albany Municipal Auditorium",
-   "city": "Albany",
-   "state": "GA",
-   "date": "2027-03-12",
+   "show": "Damedot",
+   "artist": "Dame Dot",
+   "venue": "The Rosetta Room",
+   "city": "Mesa",
+   "state": "AZ",
+   "date": "2027-01-31",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/arrested-development-albany-georgia-03-12-2027/event/2200659596A519CD",
-   "onsale_at": "2026-12-23T17:00:00Z",
+   "url": "https://www.ticketmaster.com/damedot-mesa-arizona-01-31-2027/event/19006595E6C16ABA",
+   "onsale_at": "2026-12-23T19:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
+  },
+  {
+   "show": "Lillias White",
+   "artist": "Lillias White",
+   "venue": "Feinstein's at The Nikko",
+   "city": "San Francisco",
+   "state": "CA",
+   "date": "2027-04-23",
+   "face_min": 63.06,
+   "url": "https://www.ticketweb.com/event/lillias-white-feinsteins-at-the-nikko-tickets/15093823",
+   "onsale_at": "2026-12-24T09:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 2.0
   }
  ],
  "movers": [],
@@ -413,30 +413,30 @@
   "sources": {
    "ticketmaster": {
     "ok": true,
-    "calls": 182,
+    "calls": 184,
     "errors": 0,
     "last_error": null,
-    "events": 26758,
+    "events": 26764,
     "failed_states": [],
     "skipped_events": 0
    },
    "seatgeek": {
     "ok": true,
-    "calls": 429,
+    "calls": 390,
     "errors": 0,
     "last_error": null,
-    "events": 35496,
+    "events": 35961,
     "failed_states": []
    }
   },
   "notes": [],
   "face_value_missing_pct": 77.5,
-  "match_rate_pct": 62.9,
-  "seatgeek_only_shows": 18661,
+  "match_rate_pct": 63.1,
+  "seatgeek_only_shows": 19062,
   "onsale_time_known_pct": 99.9,
-  "run_minutes": 5.9,
+  "run_minutes": 6.3,
   "seatgeek_status_values": {
-   "normal": 35496
+   "normal": 35961
   },
   "ok": true,
   "watchlist": {
@@ -447,7 +447,7 @@
   }
  },
  "stubhub": {
-  "days_checked": 32,
+  "days_checked": 33,
   "shows_with_prices": 72,
   "rising": [
    {
@@ -461,7 +461,7 @@
     "first_price": 81.0,
     "latest_price": 184.0,
     "growth": 2.27,
-    "days": 32,
+    "days": 33,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -475,7 +475,7 @@
     "first_price": 208.0,
     "latest_price": 453.0,
     "growth": 2.18,
-    "days": 23,
+    "days": 24,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -489,8 +489,8 @@
     "first_price": 134.0,
     "latest_price": 266.0,
     "growth": 1.99,
-    "days": 32,
-    "cheapest_listings_gone_overnight": 0.0
+    "days": 33,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "tm:vv177Z_4GkwLmmiX",
@@ -529,9 +529,9 @@
     "date": "2027-05-08",
     "first_day": "2026-11-27",
     "first_price": 55.0,
-    "latest_price": 84.0,
-    "growth": 1.53,
-    "days": 25,
+    "latest_price": 82.0,
+    "growth": 1.49,
+    "days": 26,
     "cheapest_listings_gone_overnight": 0.12
    },
    {
@@ -545,7 +545,7 @@
     "first_price": 142.0,
     "latest_price": 203.0,
     "growth": 1.43,
-    "days": 32,
+    "days": 33,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -585,10 +585,10 @@
     "date": "2027-03-30",
     "first_day": "2026-11-20",
     "first_price": 70.0,
-    "latest_price": 83.0,
-    "growth": 1.19,
-    "days": 24,
-    "cheapest_listings_gone_overnight": 0.17
+    "latest_price": 84.0,
+    "growth": 1.2,
+    "days": 25,
+    "cheapest_listings_gone_overnight": 1.0
    },
    {
     "show_id": "sg:18674845",
@@ -601,22 +601,8 @@
     "first_price": 208.0,
     "latest_price": 239.0,
     "growth": 1.15,
-    "days": 32,
-    "cheapest_listings_gone_overnight": 0.0
-   },
-   {
-    "show_id": "tm:vvG1zZ_3NnLpPu",
-    "artist": "Harry Styles",
-    "venue": "Mercedes-Benz Stadium",
-    "city": "Atlanta",
-    "state": "GA",
-    "date": "2027-05-21",
-    "first_day": "2026-12-07",
-    "first_price": 119.0,
-    "latest_price": 127.0,
-    "growth": 1.07,
-    "days": 15,
-    "cheapest_listings_gone_overnight": 0.12
+    "days": 33,
+    "cheapest_listings_gone_overnight": 0.25
    },
    {
     "show_id": "sg:18732766",
@@ -629,8 +615,8 @@
     "first_price": 78.0,
     "latest_price": 83.0,
     "growth": 1.06,
-    "days": 32,
-    "cheapest_listings_gone_overnight": 0.0
+    "days": 33,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "sg:18263072",
@@ -643,7 +629,7 @@
     "first_price": 69.0,
     "latest_price": 73.0,
     "growth": 1.06,
-    "days": 26,
+    "days": 27,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -659,6 +645,20 @@
     "growth": 1.05,
     "days": 14,
     "cheapest_listings_gone_overnight": 0.75
+   },
+   {
+    "show_id": "tm:vvG1zZ_pUnmlds",
+    "artist": "Sasha Keable",
+    "venue": "Buckhead Theatre by SCANA Energy",
+    "city": "Atlanta",
+    "state": "GA",
+    "date": "2027-04-14",
+    "first_day": "2026-11-20",
+    "first_price": 151.0,
+    "latest_price": 158.0,
+    "growth": 1.05,
+    "days": 33,
+    "cheapest_listings_gone_overnight": 0.0
    }
   ],
   "falling": [
@@ -671,10 +671,10 @@
     "date": "2027-03-06",
     "first_day": "2026-12-08",
     "first_price": 535.0,
-    "latest_price": 194.0,
+    "latest_price": 193.0,
     "growth": 0.36,
-    "days": 14,
-    "cheapest_listings_gone_overnight": 0.0
+    "days": 15,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "tm:G5vzZ_954pzlY",
@@ -687,8 +687,8 @@
     "first_price": 176.0,
     "latest_price": 71.0,
     "growth": 0.4,
-    "days": 31,
-    "cheapest_listings_gone_overnight": 0.62
+    "days": 32,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "tm:Z7r9jZ1AA7Fk3",
@@ -715,8 +715,22 @@
     "first_price": 83.0,
     "latest_price": 40.0,
     "growth": 0.48,
-    "days": 7,
-    "cheapest_listings_gone_overnight": 0.12
+    "days": 8,
+    "cheapest_listings_gone_overnight": 0.25
+   },
+   {
+    "show_id": "tm:vvG1YZ_bkWmfH8",
+    "artist": "Ella Langley",
+    "venue": "American Airlines Center",
+    "city": "Dallas",
+    "state": "TX",
+    "date": "2027-03-05",
+    "first_day": "2026-12-05",
+    "first_price": 436.0,
+    "latest_price": 215.0,
+    "growth": 0.49,
+    "days": 18,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:vvG1zZ_fQg7mxj",
@@ -733,20 +747,6 @@
     "cheapest_listings_gone_overnight": 1.0
    },
    {
-    "show_id": "tm:vvG1YZ_bkWmfH8",
-    "artist": "Ella Langley",
-    "venue": "American Airlines Center",
-    "city": "Dallas",
-    "state": "TX",
-    "date": "2027-03-05",
-    "first_day": "2026-12-05",
-    "first_price": 436.0,
-    "latest_price": 217.0,
-    "growth": 0.5,
-    "days": 17,
-    "cheapest_listings_gone_overnight": 0.12
-   },
-   {
     "show_id": "tm:1AvjZ_fGkwrbFJx",
     "artist": "Eagles",
     "venue": "Sphere",
@@ -757,7 +757,7 @@
     "first_price": 514.0,
     "latest_price": 324.0,
     "growth": 0.63,
-    "days": 13,
+    "days": 14,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -775,20 +775,6 @@
     "cheapest_listings_gone_overnight": 1.0
    },
    {
-    "show_id": "tm:vvG1VZ_bro4SVd",
-    "artist": "Joji",
-    "venue": "Hard Rock Live",
-    "city": "Hollywood",
-    "state": "FL",
-    "date": "2027-03-23",
-    "first_day": "2026-12-13",
-    "first_price": 140.0,
-    "latest_price": 107.0,
-    "growth": 0.76,
-    "days": 9,
-    "cheapest_listings_gone_overnight": 0.12
-   },
-   {
     "show_id": "tm:1AOZk4JGkeXPfxk",
     "artist": "Tame Impala",
     "venue": "BOK Center",
@@ -797,14 +783,136 @@
     "date": "2027-02-10",
     "first_day": "2026-11-20",
     "first_price": 91.0,
-    "latest_price": 72.0,
-    "growth": 0.79,
-    "days": 32,
-    "cheapest_listings_gone_overnight": 0.12
+    "latest_price": 61.0,
+    "growth": 0.67,
+    "days": 33,
+    "cheapest_listings_gone_overnight": 0.25
+   },
+   {
+    "show_id": "tm:vvG1VZ_bro4SVd",
+    "artist": "Joji",
+    "venue": "Hard Rock Live",
+    "city": "Hollywood",
+    "state": "FL",
+    "date": "2027-03-23",
+    "first_day": "2026-12-13",
+    "first_price": 140.0,
+    "latest_price": 106.0,
+    "growth": 0.76,
+    "days": 10,
+    "cheapest_listings_gone_overnight": 0.38
    }
   ]
  },
  "second_show_added": [
+  {
+   "artist": "The Drowns",
+   "venue": "The Big Dipper",
+   "city": "Spokane",
+   "state": "WA",
+   "original_date": "2027-01-08",
+   "added_date": "2027-01-09",
+   "added_seen": "2026-12-22"
+  },
+  {
+   "artist": "Tommy Castro",
+   "venue": "The MIM - Musical Instrument Museum",
+   "city": "Phoenix",
+   "state": "AZ",
+   "original_date": "2027-01-19",
+   "added_date": "2027-01-18",
+   "added_seen": "2026-12-22"
+  },
+  {
+   "artist": "Johnny Gill",
+   "venue": "T-Mobile Arena",
+   "city": "Las Vegas",
+   "state": "NV",
+   "original_date": "2027-01-30",
+   "added_date": "2027-02-05",
+   "added_seen": "2026-12-22"
+  },
+  {
+   "artist": "Johnnyswim",
+   "venue": "Carolina Theatre - Durham",
+   "city": "Durham",
+   "state": "NC",
+   "original_date": "2027-02-11",
+   "added_date": "2027-02-04",
+   "added_seen": "2026-12-22"
+  },
+  {
+   "artist": "Insomniac x Tomorrowland: UNITY",
+   "venue": "Sphere",
+   "city": "Las Vegas",
+   "state": "NV",
+   "original_date": "2027-02-13",
+   "added_date": "2027-02-12",
+   "added_seen": "2026-12-22"
+  },
+  {
+   "artist": "K\u00e4\u00e4rij\u00e4",
+   "venue": "Meow Wolf Denver",
+   "city": "Denver",
+   "state": "CO",
+   "original_date": "2027-03-15",
+   "added_date": "2027-03-14",
+   "added_seen": "2026-12-22"
+  },
+  {
+   "artist": "Dogs In A Pile",
+   "venue": "Charleston Pour House",
+   "city": "Charleston",
+   "state": "SC",
+   "original_date": "2027-04-20",
+   "added_date": "2027-04-13",
+   "added_seen": "2026-12-22"
+  },
+  {
+   "artist": "RESTRICTED",
+   "venue": "Exposition Park",
+   "city": "Los Angeles",
+   "state": "CA",
+   "original_date": "2027-04-23",
+   "added_date": "2027-04-25",
+   "added_seen": "2026-12-22"
+  },
+  {
+   "artist": "Henge",
+   "venue": "Substation Seattle",
+   "city": "Seattle",
+   "state": "WA",
+   "original_date": "2027-05-01",
+   "added_date": "2027-05-02",
+   "added_seen": "2026-12-22"
+  },
+  {
+   "artist": "Kaitlin Butts",
+   "venue": "Tractor Tavern",
+   "city": "Seattle",
+   "state": "WA",
+   "original_date": "2027-05-01",
+   "added_date": "2027-05-02",
+   "added_seen": "2026-12-22"
+  },
+  {
+   "artist": "Slayyyter",
+   "venue": "Madison Square Garden",
+   "city": "New York",
+   "state": "NY",
+   "original_date": "2027-06-21",
+   "added_date": "2027-06-22",
+   "added_seen": "2026-12-22"
+  },
+  {
+   "artist": "Yo La Tengo",
+   "venue": "Belly Up Tavern",
+   "city": "Solana Beach",
+   "state": "CA",
+   "original_date": "2027-06-21",
+   "added_date": "2027-06-22",
+   "added_seen": "2026-12-22"
+  },
   {
    "artist": "The Muppet Christmas Carol In Concert",
    "venue": "State Theatre Modesto",
@@ -830,24 +938,6 @@
    "state": "CA",
    "original_date": "2027-01-24",
    "added_date": "2027-01-22",
-   "added_seen": "2026-12-21"
-  },
-  {
-   "artist": "Johnny Gill",
-   "venue": "T-Mobile Arena",
-   "city": "Las Vegas",
-   "state": "NV",
-   "original_date": "2027-01-30",
-   "added_date": "2027-02-05",
-   "added_seen": "2026-12-21"
-  },
-  {
-   "artist": "Johnnyswim",
-   "venue": "Carolina Theatre - Durham",
-   "city": "Durham",
-   "state": "NC",
-   "original_date": "2027-02-11",
-   "added_date": "2027-02-04",
    "added_seen": "2026-12-21"
   },
   {
@@ -878,30 +968,12 @@
    "added_seen": "2026-12-21"
   },
   {
-   "artist": "Insomniac x Tomorrowland: UNITY",
-   "venue": "Sphere",
-   "city": "Las Vegas",
-   "state": "NV",
-   "original_date": "2027-02-13",
-   "added_date": "2027-02-12",
-   "added_seen": "2026-12-21"
-  },
-  {
    "artist": "Beyond Creation",
    "venue": "El Corazon",
    "city": "Seattle",
    "state": "WA",
    "original_date": "2027-02-16",
    "added_date": "2027-02-15",
-   "added_seen": "2026-12-21"
-  },
-  {
-   "artist": "K\u00e4\u00e4rij\u00e4",
-   "venue": "Meow Wolf Denver",
-   "city": "Denver",
-   "state": "CO",
-   "original_date": "2027-03-15",
-   "added_date": "2027-03-14",
    "added_seen": "2026-12-21"
   },
   {
@@ -1001,78 +1073,6 @@
    "state": "IL",
    "original_date": "2027-01-17",
    "added_date": "2027-01-23",
-   "added_seen": "2026-12-19"
-  },
-  {
-   "artist": "Martin Sexton",
-   "venue": "Mount Baker Theatre",
-   "city": "Bellingham",
-   "state": "WA",
-   "original_date": "2027-04-23",
-   "added_date": "2027-04-22",
-   "added_seen": "2026-12-19"
-  },
-  {
-   "artist": "Interpol",
-   "venue": "The 5th Avenue Theatre",
-   "city": "Seattle",
-   "state": "WA",
-   "original_date": "2027-05-08",
-   "added_date": "2027-05-07",
-   "added_seen": "2026-12-19"
-  },
-  {
-   "artist": "Fine",
-   "venue": "The Masonic Lodge at Hollywood Forever",
-   "city": "Los Angeles",
-   "state": "CA",
-   "original_date": "2027-05-21",
-   "added_date": "2027-05-20",
-   "added_seen": "2026-12-19"
-  },
-  {
-   "artist": "Reel Big Fish",
-   "venue": "Starland Ballroom",
-   "city": "Sayreville",
-   "state": "NJ",
-   "original_date": "2027-06-12",
-   "added_date": "2027-06-06",
-   "added_seen": "2026-12-19"
-  },
-  {
-   "artist": "Lady B",
-   "venue": "Renaissance Theatre - Mansfield",
-   "city": "Mansfield",
-   "state": "OH",
-   "original_date": "2027-06-18",
-   "added_date": "2027-06-19",
-   "added_seen": "2026-12-19"
-  },
-  {
-   "artist": "Northlands Music & Arts Festival",
-   "venue": "Cheshire Fairgrounds",
-   "city": "Swanzey",
-   "state": "NH",
-   "original_date": "2027-06-18",
-   "added_date": "2027-06-19",
-   "added_seen": "2026-12-19"
-  },
-  {
-   "artist": "Zootown",
-   "venue": "Missoula Fairgrounds",
-   "city": "Missoula",
-   "state": "MT",
-   "original_date": "2027-06-18",
-   "added_date": "2027-06-19",
-   "added_seen": "2026-12-19"
-  },
-  {
-   "artist": "Jaws In Concert",
-   "venue": "Orchestra Hall-MN",
-   "city": "Minneapolis",
-   "state": "MN",
-   "original_date": "2027-06-18",
-   "added_date": "2027-06-19",
    "added_seen": "2026-12-19"
   }
  ]
