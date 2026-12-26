@@ -1,31 +1,18 @@
 {
- "generated_at": "2026-12-25T16:48:27.181498+00:00",
- "date": "2026-12-25",
- "days_collected": 51,
+ "generated_at": "2026-12-26T15:53:48.394242+00:00",
+ "date": "2026-12-26",
+ "days_collected": 52,
  "breakeven_markup": 1.41,
  "tracking": {
-  "upcoming_shows": 46070,
-  "venues": 5949,
-  "artists": 18783,
-  "new_shows_today": 388,
-  "new_venues_today": 18,
+  "upcoming_shows": 46203,
+  "venues": 5961,
+  "artists": 18818,
+  "new_shows_today": 366,
+  "new_venues_today": 12,
   "shows_with_resale_data": 0,
   "completed_shows_scored": 0
  },
  "onsales_this_week": [
-  {
-   "show": "HEARTBREAKERS BALL starring THE BROKEN HEARTS Tribute to Tom Petty and The Heartbreakers with special guests Charlie Souza and Saints of Saturn",
-   "artist": "HEARTBREAKERS BALL starring THE BROKEN HEARTS Tribute to Tom Petty and The Heartbreakers with special guests Charlie Souza and Saints of Saturn",
-   "venue": "Ferg's Pavilion",
-   "city": "St. Petersburg",
-   "state": "FL",
-   "date": "2027-02-13",
-   "face_min": 21.05,
-   "url": "https://www.ticketweb.com/event/heartbreakers-ball-starring-the-broken-fergs-pavilion-tickets/15138993",
-   "onsale_at": "2026-12-26T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
   {
    "show": "XJXN 2026 City with Soul Fest: Soul Sisters Production",
    "artist": "Ms. Jody",
@@ -40,17 +27,17 @@
    "city_dates": 1.0
   },
   {
-   "show": "In The Round with Jamie Floyd, Jeff Trott & Jeff Cohen; A Benefit for Alive Hospice",
-   "artist": "In The Round with Jamie Floyd & friends; A Benefit for Alive Hospice",
+   "show": "Blue Monday with Kevin McKendree, George Sluppick, Steve Mackey & Yates McKendree",
+   "artist": "Blue Monday with Kevin McKendree, George Sluppick, Steve Mackey & Yates McKendree",
    "venue": "The Bluebird Cafe",
    "city": "Nashville",
    "state": "TN",
-   "date": "2027-01-02",
-   "face_min": 33.27,
-   "url": "https://www.ticketweb.com/event/in-the-round-with-jamie-the-bluebird-cafe-tickets/15125263",
+   "date": "2027-01-04",
+   "face_min": 27.63,
+   "url": "https://www.ticketweb.com/event/blue-monday-with-kevin-mckendree-the-bluebird-cafe-tickets/15125323",
    "onsale_at": "2026-12-28T14:00:00Z",
    "spotify_followers": null,
-   "city_dates": 1.0
+   "city_dates": 8.0
   },
   {
    "show": "Writers Night hosted by Steve Goodie",
@@ -66,17 +53,17 @@
    "city_dates": 12.0
   },
   {
-   "show": "Blue Monday with Kevin McKendree, George Sluppick, Steve Mackey & Yates McKendree",
-   "artist": "Blue Monday with Kevin McKendree, George Sluppick, Steve Mackey & Yates McKendree",
+   "show": "In The Round with Jamie Floyd, Jeff Trott & Jeff Cohen; A Benefit for Alive Hospice",
+   "artist": "In The Round with Jamie Floyd & friends; A Benefit for Alive Hospice",
    "venue": "The Bluebird Cafe",
    "city": "Nashville",
    "state": "TN",
-   "date": "2027-01-04",
-   "face_min": 27.63,
-   "url": "https://www.ticketweb.com/event/blue-monday-with-kevin-mckendree-the-bluebird-cafe-tickets/15125323",
+   "date": "2027-01-02",
+   "face_min": 33.27,
+   "url": "https://www.ticketweb.com/event/in-the-round-with-jamie-the-bluebird-cafe-tickets/15125263",
    "onsale_at": "2026-12-28T14:00:00Z",
    "spotify_followers": null,
-   "city_dates": 8.0
+   "city_dates": 1.0
   },
   {
    "show": "In The Round with Gary Harrison, Rick Huckaby, Michael White & Jenn Schott; A Benefit for Alive Hospice",
@@ -131,19 +118,6 @@
    "city_dates": 1.0
   },
   {
-   "show": "In The Round with Jon Robbin, Gregg Caraway, Jayne Sachs & Paul Jefferson",
-   "artist": "In The Round with Jon Robbin, Gregg Caraway, Jayne Sachs & Paul Jefferson",
-   "venue": "The Bluebird Cafe",
-   "city": "Nashville",
-   "state": "TN",
-   "date": "2027-01-05",
-   "face_min": 21.49,
-   "url": "https://www.ticketweb.com/event/in-the-round-with-jon-the-bluebird-cafe-tickets/15125333",
-   "onsale_at": "2026-12-29T14:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
    "show": "In The Round with Kent Blazy, Pat Alger, Tony Arata & Victoria Shaw; A Benefit for Alive Hospice",
    "artist": "In The Round with Kent Blazy, Pat Alger, Tony Arata & Victoria Shaw; A Benefit for Alive Hospice",
    "venue": "The Bluebird Cafe",
@@ -152,6 +126,19 @@
    "date": "2027-01-05",
    "face_min": 45.57,
    "url": "https://www.ticketweb.com/event/in-the-round-with-kent-the-bluebird-cafe-tickets/15126983",
+   "onsale_at": "2026-12-29T14:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "In The Round with Jon Robbin, Gregg Caraway, Jayne Sachs & Paul Jefferson",
+   "artist": "In The Round with Jon Robbin, Gregg Caraway, Jayne Sachs & Paul Jefferson",
+   "venue": "The Bluebird Cafe",
+   "city": "Nashville",
+   "state": "TN",
+   "date": "2027-01-05",
+   "face_min": 21.49,
+   "url": "https://www.ticketweb.com/event/in-the-round-with-jon-the-bluebird-cafe-tickets/15125333",
    "onsale_at": "2026-12-29T14:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
@@ -183,19 +170,6 @@
    "city_dates": 1.0
   },
   {
-   "show": "In The Round with Tony Memmel & friends",
-   "artist": "In The Round with Tony Memmel & friends",
-   "venue": "The Bluebird Cafe",
-   "city": "Nashville",
-   "state": "TN",
-   "date": "2027-01-06",
-   "face_min": 21.49,
-   "url": "https://www.ticketweb.com/event/in-the-round-with-tony-the-bluebird-cafe-tickets/15125383",
-   "onsale_at": "2026-12-30T14:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
    "show": "In The Round with Philbilly O'Donnell, Billy Montana & friends; A Benefit for Alive Hospice",
    "artist": "Phil O'Donnell",
    "venue": "The Bluebird Cafe",
@@ -204,6 +178,19 @@
    "date": "2027-01-06",
    "face_min": 33.27,
    "url": "https://www.ticketweb.com/event/in-the-round-with-philbilly-the-bluebird-cafe-tickets/15126973",
+   "onsale_at": "2026-12-30T14:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "In The Round with Tony Memmel & friends",
+   "artist": "In The Round with Tony Memmel & friends",
+   "venue": "The Bluebird Cafe",
+   "city": "Nashville",
+   "state": "TN",
+   "date": "2027-01-06",
+   "face_min": 21.49,
+   "url": "https://www.ticketweb.com/event/in-the-round-with-tony-the-bluebird-cafe-tickets/15125383",
    "onsale_at": "2026-12-30T14:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
@@ -261,45 +248,6 @@
    "city_dates": 1.0
   },
   {
-   "show": "Marie-Claire",
-   "artist": "Marie-Claire",
-   "venue": "Mezzrow",
-   "city": "New York",
-   "state": "NY",
-   "date": "2027-02-07",
-   "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/marie-claire-mezzrow-tickets/15091523",
-   "onsale_at": "2027-01-01T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 2.0
-  },
-  {
-   "show": "Lafayette Harris Trio",
-   "artist": "Lafayette Harris Trio",
-   "venue": "Mezzrow",
-   "city": "New York",
-   "state": "NY",
-   "date": "2027-02-12",
-   "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/lafayette-harris-trio-mezzrow-tickets/15092403",
-   "onsale_at": "2027-01-01T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 4.0
-  },
-  {
-   "show": "Evan Arntzen Trio",
-   "artist": "Evan Arntzen Trio",
-   "venue": "Mezzrow",
-   "city": "New York",
-   "state": "NY",
-   "date": "2027-02-03",
-   "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/evan-arntzen-trio-mezzrow-tickets/15087423",
-   "onsale_at": "2027-01-01T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 2.0
-  },
-  {
    "show": "Bill O'Connell Trio",
    "artist": "Bill O'Connell Trio",
    "venue": "Mezzrow",
@@ -313,53 +261,53 @@
    "city_dates": 4.0
   },
   {
-   "show": "Sara Serpa",
-   "artist": "Sara Serpa",
+   "show": "Ray Gallon Trio",
+   "artist": "Ray Gallon Trio",
    "venue": "Mezzrow",
    "city": "New York",
    "state": "NY",
-   "date": "2027-02-11",
+   "date": "2027-02-09",
    "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/sara-serpa-mezzrow-tickets/15092243",
+   "url": "https://www.ticketweb.com/event/ray-gallon-trio-mezzrow-tickets/15091583",
+   "onsale_at": "2027-01-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 6.0
+  },
+  {
+   "show": "Pete Zimmer",
+   "artist": "Pete Zimmer",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-02-10",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/pete-zimmer-mezzrow-tickets/15091673",
    "onsale_at": "2027-01-01T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 2.0
   },
   {
-   "show": "Deanna Kirk Trio",
-   "artist": "Deanna Kirk Trio",
+   "show": "Bill O'Connell Trio",
+   "artist": "Bill O'Connell Trio",
    "venue": "Mezzrow",
    "city": "New York",
    "state": "NY",
-   "date": "2027-02-02",
+   "date": "2027-02-13",
    "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/deanna-kirk-trio-mezzrow-tickets/15087403",
-   "onsale_at": "2027-01-01T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 2.0
-  },
-  {
-   "show": "Cameron Campbell Trio",
-   "artist": "Cameron Campbell Trio",
-   "venue": "Mezzrow",
-   "city": "New York",
-   "state": "NY",
-   "date": "2027-02-05",
-   "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/cameron-campbell-trio-mezzrow-tickets/15091223",
+   "url": "https://www.ticketweb.com/event/bill-oconnell-trio-mezzrow-tickets/15092393",
    "onsale_at": "2027-01-01T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 4.0
   },
   {
-   "show": "Alma Micic",
-   "artist": "Alma Micic",
+   "show": "Noah Stoneman Trio",
+   "artist": "Noah Stoneman Trio",
    "venue": "Mezzrow",
    "city": "New York",
    "state": "NY",
-   "date": "2027-02-07",
+   "date": "2027-02-11",
    "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/alma-micic-mezzrow-tickets/15091483",
+   "url": "https://www.ticketweb.com/event/noah-stoneman-trio-mezzrow-tickets/15092253",
    "onsale_at": "2027-01-01T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 2.0
@@ -391,14 +339,66 @@
    "city_dates": 4.0
   },
   {
-   "show": "Noah Stoneman Trio",
-   "artist": "Noah Stoneman Trio",
+   "show": "Jeff Siegel Trio",
+   "artist": "Jeff Siegel Trio",
    "venue": "Mezzrow",
    "city": "New York",
    "state": "NY",
-   "date": "2027-02-11",
+   "date": "2027-02-17",
    "face_min": 43.7,
-   "url": "https://www.ticketweb.com/event/noah-stoneman-trio-mezzrow-tickets/15092323",
+   "url": "https://www.ticketweb.com/event/jeff-siegel-trio-mezzrow-tickets/15092743",
+   "onsale_at": "2027-01-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 2.0
+  },
+  {
+   "show": "Marie-Claire",
+   "artist": "Marie-Claire",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-02-07",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/marie-claire-mezzrow-tickets/15091513",
+   "onsale_at": "2027-01-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 2.0
+  },
+  {
+   "show": "Cameron Campbell Trio",
+   "artist": "Cameron Campbell Trio",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-02-05",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/cameron-campbell-trio-mezzrow-tickets/15091193",
+   "onsale_at": "2027-01-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 4.0
+  },
+  {
+   "show": "Alma Micic",
+   "artist": "Alma Micic",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-02-07",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/alma-micic-mezzrow-tickets/15091473",
+   "onsale_at": "2027-01-01T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 2.0
+  },
+  {
+   "show": "Alma Micic",
+   "artist": "Alma Micic",
+   "venue": "Mezzrow",
+   "city": "New York",
+   "state": "NY",
+   "date": "2027-02-07",
+   "face_min": 43.7,
+   "url": "https://www.ticketweb.com/event/alma-micic-mezzrow-tickets/15091483",
    "onsale_at": "2027-01-01T15:00:00Z",
    "spotify_followers": null,
    "city_dates": 2.0
@@ -413,30 +413,30 @@
   "sources": {
    "ticketmaster": {
     "ok": true,
-    "calls": 184,
+    "calls": 186,
     "errors": 0,
     "last_error": null,
-    "events": 27014,
+    "events": 27051,
     "failed_states": [],
     "skipped_events": 0
    },
    "seatgeek": {
     "ok": true,
-    "calls": 453,
+    "calls": 395,
     "errors": 0,
     "last_error": null,
-    "events": 36519,
+    "events": 36655,
     "failed_states": []
    }
   },
   "notes": [],
   "face_value_missing_pct": 77.6,
   "match_rate_pct": 63.5,
-  "seatgeek_only_shows": 19377,
+  "seatgeek_only_shows": 19476,
   "onsale_time_known_pct": 99.9,
-  "run_minutes": 5.7,
+  "run_minutes": 6.5,
   "seatgeek_status_values": {
-   "normal": 36519
+   "normal": 36655
   },
   "ok": true,
   "watchlist": {
@@ -447,7 +447,7 @@
   }
  },
  "stubhub": {
-  "days_checked": 36,
+  "days_checked": 37,
   "shows_with_prices": 73,
   "rising": [
    {
@@ -461,8 +461,8 @@
     "first_price": 81.0,
     "latest_price": 185.0,
     "growth": 2.28,
-    "days": 36,
-    "cheapest_listings_gone_overnight": 0.12
+    "days": 37,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:k7vGF_98BUUGu",
@@ -475,8 +475,8 @@
     "first_price": 208.0,
     "latest_price": 449.0,
     "growth": 2.16,
-    "days": 27,
-    "cheapest_listings_gone_overnight": 0.38
+    "days": 28,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "sg:18784656",
@@ -489,8 +489,8 @@
     "first_price": 134.0,
     "latest_price": 266.0,
     "growth": 1.99,
-    "days": 36,
-    "cheapest_listings_gone_overnight": 0.75
+    "days": 37,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:vv177Z_4GkwLmmiX",
@@ -531,8 +531,8 @@
     "first_price": 55.0,
     "latest_price": 87.0,
     "growth": 1.58,
-    "days": 29,
-    "cheapest_listings_gone_overnight": 0.12
+    "days": 30,
+    "cheapest_listings_gone_overnight": 0.38
    },
    {
     "show_id": "sg:18762145",
@@ -545,8 +545,8 @@
     "first_price": 142.0,
     "latest_price": 203.0,
     "growth": 1.43,
-    "days": 36,
-    "cheapest_listings_gone_overnight": 0.5
+    "days": 37,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:Z7r9jZ1AA7UOY",
@@ -573,8 +573,8 @@
     "first_price": 70.0,
     "latest_price": 95.0,
     "growth": 1.36,
-    "days": 28,
-    "cheapest_listings_gone_overnight": 0.0
+    "days": 29,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "sg:18494071",
@@ -599,23 +599,9 @@
     "date": "2027-06-05",
     "first_day": "2026-12-12",
     "first_price": 102.0,
-    "latest_price": 117.0,
-    "growth": 1.15,
-    "days": 14,
-    "cheapest_listings_gone_overnight": 0.5
-   },
-   {
-    "show_id": "sg:18711214",
-    "artist": "Zach Bryan",
-    "venue": "Soldier Field",
-    "city": "Chicago",
-    "state": "IL",
-    "date": "2027-05-07",
-    "first_day": "2026-11-20",
-    "first_price": 94.0,
-    "latest_price": 107.0,
-    "growth": 1.14,
-    "days": 36,
+    "latest_price": 129.0,
+    "growth": 1.26,
+    "days": 15,
     "cheapest_listings_gone_overnight": 0.62
    },
    {
@@ -629,7 +615,7 @@
     "first_price": 208.0,
     "latest_price": 233.0,
     "growth": 1.12,
-    "days": 36,
+    "days": 37,
     "cheapest_listings_gone_overnight": 0.12
    },
    {
@@ -643,8 +629,8 @@
     "first_price": 111.0,
     "latest_price": 123.0,
     "growth": 1.11,
-    "days": 36,
-    "cheapest_listings_gone_overnight": 0.62
+    "days": 37,
+    "cheapest_listings_gone_overnight": 0.5
    },
    {
     "show_id": "sg:18610351",
@@ -657,8 +643,22 @@
     "first_price": 36.0,
     "latest_price": 40.0,
     "growth": 1.11,
-    "days": 36,
-    "cheapest_listings_gone_overnight": 0.12
+    "days": 37,
+    "cheapest_listings_gone_overnight": 0.0
+   },
+   {
+    "show_id": "sg:18711214",
+    "artist": "Zach Bryan",
+    "venue": "Soldier Field",
+    "city": "Chicago",
+    "state": "IL",
+    "date": "2027-05-07",
+    "first_day": "2026-11-20",
+    "first_price": 94.0,
+    "latest_price": 103.0,
+    "growth": 1.1,
+    "days": 37,
+    "cheapest_listings_gone_overnight": 0.38
    }
   ],
   "falling": [
@@ -673,7 +673,7 @@
     "first_price": 535.0,
     "latest_price": 193.0,
     "growth": 0.36,
-    "days": 18,
+    "days": 19,
     "cheapest_listings_gone_overnight": 0.12
    },
    {
@@ -687,8 +687,8 @@
     "first_price": 176.0,
     "latest_price": 71.0,
     "growth": 0.4,
-    "days": 35,
-    "cheapest_listings_gone_overnight": 0.0
+    "days": 36,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "tm:Z7r9jZ1AA7Fk3",
@@ -715,8 +715,8 @@
     "first_price": 83.0,
     "latest_price": 41.0,
     "growth": 0.49,
-    "days": 11,
-    "cheapest_listings_gone_overnight": 0.25
+    "days": 12,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "tm:vvG1zZ_fQg7mxj",
@@ -743,7 +743,7 @@
     "first_price": 436.0,
     "latest_price": 219.0,
     "growth": 0.5,
-    "days": 21,
+    "days": 22,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -757,8 +757,8 @@
     "first_price": 91.0,
     "latest_price": 54.0,
     "growth": 0.59,
-    "days": 36,
-    "cheapest_listings_gone_overnight": 0.25
+    "days": 37,
+    "cheapest_listings_gone_overnight": 0.38
    },
    {
     "show_id": "tm:1AvjZ_fGkwrbFJx",
@@ -771,7 +771,7 @@
     "first_price": 514.0,
     "latest_price": 324.0,
     "growth": 0.63,
-    "days": 17,
+    "days": 18,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -797,14 +797,122 @@
     "date": "2027-04-27",
     "first_day": "2026-11-29",
     "first_price": 229.0,
-    "latest_price": 158.0,
-    "growth": 0.69,
-    "days": 27,
+    "latest_price": 153.0,
+    "growth": 0.67,
+    "days": 28,
     "cheapest_listings_gone_overnight": 0.25
    }
   ]
  },
  "second_show_added": [
+  {
+   "artist": "Johnny Gill",
+   "venue": "T-Mobile Arena",
+   "city": "Las Vegas",
+   "state": "NV",
+   "original_date": "2027-01-30",
+   "added_date": "2027-02-05",
+   "added_seen": "2026-12-26"
+  },
+  {
+   "artist": "Johnnyswim",
+   "venue": "Carolina Theatre - Durham",
+   "city": "Durham",
+   "state": "NC",
+   "original_date": "2027-02-11",
+   "added_date": "2027-02-04",
+   "added_seen": "2026-12-26"
+  },
+  {
+   "artist": "Insomniac x Tomorrowland: UNITY",
+   "venue": "Sphere",
+   "city": "Las Vegas",
+   "state": "NV",
+   "original_date": "2027-02-13",
+   "added_date": "2027-02-12",
+   "added_seen": "2026-12-26"
+  },
+  {
+   "artist": "K\u00e4\u00e4rij\u00e4",
+   "venue": "Meow Wolf Denver",
+   "city": "Denver",
+   "state": "CO",
+   "original_date": "2027-03-15",
+   "added_date": "2027-03-14",
+   "added_seen": "2026-12-26"
+  },
+  {
+   "artist": "Yo La Tengo",
+   "venue": "Teragram Ballroom",
+   "city": "Los Angeles",
+   "state": "CA",
+   "original_date": "2027-06-24",
+   "added_date": "2027-06-26",
+   "added_seen": "2026-12-26"
+  },
+  {
+   "artist": "Alison Wonderland",
+   "venue": "Arizona Broadway Theatre",
+   "city": "Peoria",
+   "state": "AZ",
+   "original_date": "2027-06-25",
+   "added_date": "2027-06-26",
+   "added_seen": "2026-12-26"
+  },
+  {
+   "artist": "Alison Wonderland",
+   "venue": "Arizona Broadway Theatre",
+   "city": "Peoria",
+   "state": "AZ",
+   "original_date": "2027-06-25",
+   "added_date": "2027-06-26",
+   "added_seen": "2026-12-26"
+  },
+  {
+   "artist": "Earth, Wind & Fire",
+   "venue": "Beacon Theatre",
+   "city": "New York",
+   "state": "NY",
+   "original_date": "2027-06-25",
+   "added_date": "2027-06-26",
+   "added_seen": "2026-12-26"
+  },
+  {
+   "artist": "Star Wars: Episode V \u2013 The Empire Strikes Back",
+   "venue": "Symphony Center-IL",
+   "city": "Chicago",
+   "state": "IL",
+   "original_date": "2027-06-25",
+   "added_date": "2027-06-26",
+   "added_seen": "2026-12-26"
+  },
+  {
+   "artist": "Legend of Zelda Symphony",
+   "venue": "Morton Meyerson Symphony Center",
+   "city": "Dallas",
+   "state": "TX",
+   "original_date": "2027-06-25",
+   "added_date": "2027-06-26",
+   "added_seen": "2026-12-26"
+  },
+  {
+   "artist": "Morgan Wallen",
+   "venue": "Gillette Stadium",
+   "city": "Foxborough",
+   "state": "MA",
+   "original_date": "2027-06-25",
+   "added_date": "2027-06-26",
+   "added_seen": "2026-12-26"
+  },
+  {
+   "artist": "Riley Green",
+   "venue": "Pine Knob Music Theatre",
+   "city": "Clarkston",
+   "state": "MI",
+   "original_date": "2027-06-25",
+   "added_date": "2027-06-26",
+   "added_seen": "2026-12-26"
+  },
   {
    "artist": "That 1 Guy",
    "venue": "Rubber Gloves",
@@ -824,66 +932,12 @@
    "added_seen": "2026-12-25"
   },
   {
-   "artist": "Johnny Gill",
-   "venue": "T-Mobile Arena",
-   "city": "Las Vegas",
-   "state": "NV",
-   "original_date": "2027-01-30",
-   "added_date": "2027-02-05",
-   "added_seen": "2026-12-25"
-  },
-  {
    "artist": "Tropa Magica",
    "venue": "Fernwood Campground and Resort",
    "city": "Big Sur",
    "state": "CA",
    "original_date": "2027-01-30",
    "added_date": "2027-01-29",
-   "added_seen": "2026-12-25"
-  },
-  {
-   "artist": "Johnnyswim",
-   "venue": "Carolina Theatre - Durham",
-   "city": "Durham",
-   "state": "NC",
-   "original_date": "2027-02-11",
-   "added_date": "2027-02-04",
-   "added_seen": "2026-12-25"
-  },
-  {
-   "artist": "Insomniac x Tomorrowland: UNITY",
-   "venue": "Sphere",
-   "city": "Las Vegas",
-   "state": "NV",
-   "original_date": "2027-02-13",
-   "added_date": "2027-02-12",
-   "added_seen": "2026-12-25"
-  },
-  {
-   "artist": "Young Dubliners",
-   "venue": "Egyptian Theatre Co.",
-   "city": "Park City",
-   "state": "UT",
-   "original_date": "2027-03-07",
-   "added_date": "2027-03-04",
-   "added_seen": "2026-12-25"
-  },
-  {
-   "artist": "Young Dubliners",
-   "venue": "Egyptian Theatre Co.",
-   "city": "Park City",
-   "state": "UT",
-   "original_date": "2027-03-07",
-   "added_date": "2027-03-06",
-   "added_seen": "2026-12-25"
-  },
-  {
-   "artist": "K\u00e4\u00e4rij\u00e4",
-   "venue": "Meow Wolf Denver",
-   "city": "Denver",
-   "state": "CO",
-   "original_date": "2027-03-15",
-   "added_date": "2027-03-14",
    "added_seen": "2026-12-25"
   },
   {
@@ -929,15 +983,6 @@
    "state": "CA",
    "original_date": "2027-06-24",
    "added_date": "2027-06-25",
-   "added_seen": "2026-12-25"
-  },
-  {
-   "artist": "Beyond Wonderland",
-   "venue": "Gorge Amphitheatre",
-   "city": "George",
-   "state": "WA",
-   "original_date": "2027-06-25",
-   "added_date": "2027-06-26",
    "added_seen": "2026-12-25"
   },
   {
@@ -1029,51 +1074,6 @@
    "original_date": "2027-04-10",
    "added_date": "2027-04-11",
    "added_seen": "2026-12-23"
-  },
-  {
-   "artist": "Chicago (Band)",
-   "venue": "The Mountain Winery - Saratoga",
-   "city": "Saratoga",
-   "state": "CA",
-   "original_date": "2027-06-22",
-   "added_date": "2027-06-23",
-   "added_seen": "2026-12-23"
-  },
-  {
-   "artist": "Brit Floyd",
-   "venue": "The Magnolia",
-   "city": "El Cajon",
-   "state": "CA",
-   "original_date": "2027-06-22",
-   "added_date": "2027-06-23",
-   "added_seen": "2026-12-23"
-  },
-  {
-   "artist": "The Drowns",
-   "venue": "The Big Dipper",
-   "city": "Spokane",
-   "state": "WA",
-   "original_date": "2027-01-08",
-   "added_date": "2027-01-09",
-   "added_seen": "2026-12-22"
-  },
-  {
-   "artist": "Tommy Castro",
-   "venue": "The MIM - Musical Instrument Museum",
-   "city": "Phoenix",
-   "state": "AZ",
-   "original_date": "2027-01-19",
-   "added_date": "2027-01-18",
-   "added_seen": "2026-12-22"
-  },
-  {
-   "artist": "Dogs In A Pile",
-   "venue": "Charleston Pour House",
-   "city": "Charleston",
-   "state": "SC",
-   "original_date": "2027-04-20",
-   "added_date": "2027-04-13",
-   "added_seen": "2026-12-22"
   }
  ]
 }
