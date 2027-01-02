@@ -1,70 +1,18 @@
 {
- "generated_at": "2027-01-01T17:42:59.130181+00:00",
- "date": "2027-01-01",
- "days_collected": 58,
+ "generated_at": "2027-01-02T16:33:51.465030+00:00",
+ "date": "2027-01-02",
+ "days_collected": 59,
  "breakeven_markup": 1.41,
  "tracking": {
-  "upcoming_shows": 45988,
-  "venues": 6081,
-  "artists": 19340,
-  "new_shows_today": 428,
-  "new_venues_today": 19,
+  "upcoming_shows": 45938,
+  "venues": 6104,
+  "artists": 19408,
+  "new_shows_today": 358,
+  "new_venues_today": 23,
   "shows_with_resale_data": 0,
   "completed_shows_scored": 0
  },
  "onsales_this_week": [
-  {
-   "show": "Tower of Power",
-   "artist": "Tower of Power",
-   "venue": "Spotlight 29 Casino",
-   "city": "Coachella",
-   "state": "CA",
-   "date": "2027-03-27",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/tower-of-power-coachella-california-03-27-2027/event/09006589C9BCEFA8",
-   "onsale_at": "2027-01-01T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Banda Ark\u00e1ngel R-15 & Banda Vallarta Show",
-   "artist": "Banda Ark\u00e1ngel R-15",
-   "venue": "Primm Valley Event Center",
-   "city": "Primm",
-   "state": "NV",
-   "date": "2027-02-27",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/banda-arkangel-r15-banda-vallarta-show-primm-nevada-02-27-2027/event/1700659D06AD96B3",
-   "onsale_at": "2027-01-01T18:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Lunar New Year Celebration 2027",
-   "artist": "Lunar New Year Celebration 2027",
-   "venue": "Emerald Queen Casino",
-   "city": "Tacoma",
-   "state": "WA",
-   "date": "2027-02-05",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/lunar-new-year-celebration-2027-tacoma-washington-02-05-2027/event/0F006596DF4F8C95",
-   "onsale_at": "2027-01-01T19:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "Jazmin Ghent",
-   "artist": "Jazmin Ghent",
-   "venue": "Ludlow Garage Cincinnati",
-   "city": "Cincinnati",
-   "state": "OH",
-   "date": "2027-02-05",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/jazmin-ghent-cincinnati-ohio-02-05-2027/event/1600659C927C2E7A",
-   "onsale_at": "2027-01-02T15:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
   {
    "show": "Writers Night hosted by Steve Goodie",
    "artist": "Writers Night hosted by Steve Goodie",
@@ -77,32 +25,6 @@
    "onsale_at": "2027-01-04T14:00:00Z",
    "spotify_followers": null,
    "city_dates": 12.0
-  },
-  {
-   "show": "In The Round with Marc Beeson, Emily Falvey & Tony Arata; A Benefit for Alive Hospice",
-   "artist": "In The Round with Marc Beeson, Emily Falvey & friends; A Benefit for Alive Hospice",
-   "venue": "The Bluebird Cafe",
-   "city": "Nashville",
-   "state": "TN",
-   "date": "2027-01-09",
-   "face_min": 33.27,
-   "url": "https://www.ticketweb.com/event/in-the-round-with-marc-the-bluebird-cafe-tickets/15127003",
-   "onsale_at": "2027-01-04T14:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "In The Round with Rob Crosby, Matthew Crosby, Jake Etheridge, Jim Collins & David Malloy; A Benefit for Alive Hospice",
-   "artist": "In The Round with Rob Crosby, Matthew Crosby, Jake Etheridge, Jim Collins & David Malloy; A Benefit for Alive Hospice",
-   "venue": "The Bluebird Cafe",
-   "city": "Nashville",
-   "state": "TN",
-   "date": "2027-01-09",
-   "face_min": 33.27,
-   "url": "https://www.ticketweb.com/event/in-the-round-with-rob-the-bluebird-cafe-tickets/15127013",
-   "onsale_at": "2027-01-04T14:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
   },
   {
    "show": "Blue Monday with Kevin McKendree, George Sluppick, Steve Mackey & Yates McKendree",
@@ -118,17 +40,30 @@
    "city_dates": 8.0
   },
   {
-   "show": "In The Round with Victoria Banks, Phil Barton & Emily Shackelton; A Benefit for Alive Hospice",
-   "artist": "Victoria Banks",
+   "show": "In The Round with Marc Beeson, Emily Falvey & Tony Arata; A Benefit for Alive Hospice",
+   "artist": "In The Round with Marc Beeson, Emily Falvey & friends; A Benefit for Alive Hospice",
+   "venue": "The Bluebird Cafe",
+   "city": "Nashville",
+   "state": "TN",
+   "date": "2027-01-09",
+   "face_min": 33.27,
+   "url": "https://www.ticketweb.com/event/in-the-round-with-marc-the-bluebird-cafe-tickets/15127003",
+   "onsale_at": "2027-01-04T14:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "In The Round with Greg Friia, Danielle Peck, Danny Wells & Mark Narmore",
+   "artist": "In The Round with Greg Friia & friends",
    "venue": "The Bluebird Cafe",
    "city": "Nashville",
    "state": "TN",
    "date": "2027-01-08",
-   "face_min": 33.27,
-   "url": "https://www.ticketweb.com/event/in-the-round-with-victoria-the-bluebird-cafe-tickets/15126993",
+   "face_min": 21.49,
+   "url": "https://www.ticketweb.com/event/in-the-round-with-greg-the-bluebird-cafe-tickets/15125423",
    "onsale_at": "2027-01-04T14:00:00Z",
    "spotify_followers": null,
-   "city_dates": 2.0
+   "city_dates": 1.0
   },
   {
    "show": "Sunday Spotlight with The Woods; Presented by Southbound Tequila",
@@ -144,15 +79,54 @@
    "city_dates": 1.0
   },
   {
-   "show": "In The Round with Greg Friia, Danielle Peck, Danny Wells & Mark Narmore",
-   "artist": "In The Round with Greg Friia & friends",
+   "show": "In The Round with Victoria Banks, Phil Barton & Emily Shackelton; A Benefit for Alive Hospice",
+   "artist": "Victoria Banks",
    "venue": "The Bluebird Cafe",
    "city": "Nashville",
    "state": "TN",
    "date": "2027-01-08",
-   "face_min": 21.49,
-   "url": "https://www.ticketweb.com/event/in-the-round-with-greg-the-bluebird-cafe-tickets/15125423",
+   "face_min": 33.27,
+   "url": "https://www.ticketweb.com/event/in-the-round-with-victoria-the-bluebird-cafe-tickets/15126993",
    "onsale_at": "2027-01-04T14:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 2.0
+  },
+  {
+   "show": "In The Round with Rob Crosby, Matthew Crosby, Jake Etheridge, Jim Collins & David Malloy; A Benefit for Alive Hospice",
+   "artist": "In The Round with Rob Crosby, Matthew Crosby, Jake Etheridge, Jim Collins & David Malloy; A Benefit for Alive Hospice",
+   "venue": "The Bluebird Cafe",
+   "city": "Nashville",
+   "state": "TN",
+   "date": "2027-01-09",
+   "face_min": 33.27,
+   "url": "https://www.ticketweb.com/event/in-the-round-with-rob-the-bluebird-cafe-tickets/15127013",
+   "onsale_at": "2027-01-04T14:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "USF Jazz Orchestra With John Fedchock And Jennifer Wharton",
+   "artist": "John Fedchock",
+   "venue": "Peter and Cynthia Zinober Concert Hall",
+   "city": "Tampa",
+   "state": "FL",
+   "date": "2027-02-10",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/usf-jazz-orchestra-with-john-fedchock-tampa-florida-02-10-2027/event/0D00658FACD3564E",
+   "onsale_at": "2027-01-04T16:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "USF Jazz Orchestra with Matt McCutchen and Asher Carlson",
+   "artist": "Jazz Orchestra",
+   "venue": "Peter and Cynthia Zinober Concert Hall",
+   "city": "Tampa",
+   "state": "FL",
+   "date": "2027-04-07",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/usf-jazz-orchestra-with-matt-mccutchen-tampa-florida-04-07-2027/event/0D006591AF6774F3",
+   "onsale_at": "2027-01-04T16:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
   },
@@ -183,17 +157,17 @@
    "city_dates": 2.0
   },
   {
-   "show": "Commercial Music Ensemble",
-   "artist": "Commercial Music Ensemble",
-   "venue": "USF Theatre 2",
+   "show": "USF Jazztet & Latin Jazztet",
+   "artist": "USF Jazztet & Latin Jazztet",
+   "venue": "Peter and Cynthia Zinober Concert Hall",
    "city": "Tampa",
    "state": "FL",
-   "date": "2027-04-03",
+   "date": "2027-04-27",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/commercial-music-ensemble-tampa-florida-04-03-2027/event/0D006591AE117296",
+   "url": "https://www.ticketmaster.com/usf-jazztet-latin-jazztet-tampa-florida-04-27-2027/event/0D006591BB5D863F",
    "onsale_at": "2027-01-04T16:00:00Z",
    "spotify_followers": null,
-   "city_dates": 1.0
+   "city_dates": 2.0
   },
   {
    "show": "USF Latin Jazztet & USF Jazz Messengers",
@@ -204,32 +178,6 @@
    "date": "2027-02-17",
    "face_min": null,
    "url": "https://www.ticketmaster.com/usf-latin-jazztet-usf-jazz-messengers-tampa-florida-02-17-2027/event/0D00658FB4025F4F",
-   "onsale_at": "2027-01-04T16:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "USF Jazz Orchestra With John Fedchock And Jennifer Wharton",
-   "artist": "John Fedchock",
-   "venue": "Peter and Cynthia Zinober Concert Hall",
-   "city": "Tampa",
-   "state": "FL",
-   "date": "2027-02-10",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/usf-jazz-orchestra-with-john-fedchock-tampa-florida-02-10-2027/event/0D00658FACD3564E",
-   "onsale_at": "2027-01-04T16:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 1.0
-  },
-  {
-   "show": "USF Jazz Orchestra with Matt McCutchen and Asher Carlson",
-   "artist": "Jazz Orchestra",
-   "venue": "Peter and Cynthia Zinober Concert Hall",
-   "city": "Tampa",
-   "state": "FL",
-   "date": "2027-04-07",
-   "face_min": null,
-   "url": "https://www.ticketmaster.com/usf-jazz-orchestra-with-matt-mccutchen-tampa-florida-04-07-2027/event/0D006591AF6774F3",
    "onsale_at": "2027-01-04T16:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
@@ -274,17 +222,17 @@
    "city_dates": 2.0
   },
   {
-   "show": "USF Jazztet & Latin Jazztet",
-   "artist": "USF Jazztet & Latin Jazztet",
-   "venue": "Peter and Cynthia Zinober Concert Hall",
+   "show": "Commercial Music Ensemble",
+   "artist": "Commercial Music Ensemble",
+   "venue": "USF Theatre 2",
    "city": "Tampa",
    "state": "FL",
-   "date": "2027-04-27",
+   "date": "2027-04-03",
    "face_min": null,
-   "url": "https://www.ticketmaster.com/usf-jazztet-latin-jazztet-tampa-florida-04-27-2027/event/0D006591BB5D863F",
+   "url": "https://www.ticketmaster.com/commercial-music-ensemble-tampa-florida-04-03-2027/event/0D006591AE117296",
    "onsale_at": "2027-01-04T16:00:00Z",
    "spotify_followers": null,
-   "city_dates": 2.0
+   "city_dates": 1.0
   },
   {
    "show": "Open Mic Performer Sign-Ups",
@@ -300,6 +248,19 @@
    "city_dates": 11.0
   },
   {
+   "show": "Travis Cloer - A Frankie Valli Songbook",
+   "artist": "Travis Cloer",
+   "venue": "Access at Aliante Casino & Hotel",
+   "city": "North Las Vegas",
+   "state": "NV",
+   "date": "2027-02-12",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/travis-cloer-a-frankie-valli-songbook-north-las-vegas-nevada-02-12-2027/event/1700658FC7CBDB88",
+   "onsale_at": "2027-01-04T18:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
    "show": "Open Mic hosted by Barbara Cloyd",
    "artist": "Open Mic hosted by Barbara Cloyd",
    "venue": "The Bluebird Cafe",
@@ -313,19 +274,6 @@
    "city_dates": 11.0
   },
   {
-   "show": "BMI Acoustic Lounge feat. Wyatt Flores & friends",
-   "artist": "Wyatt Flores",
-   "venue": "The Bluebird Cafe",
-   "city": "Nashville",
-   "state": "TN",
-   "date": "2027-01-12",
-   "face_min": 21.49,
-   "url": "https://www.ticketweb.com/event/bmi-acoustic-lounge-feat-wyatt-the-bluebird-cafe-tickets/15129783",
-   "onsale_at": "2027-01-05T14:00:00Z",
-   "spotify_followers": null,
-   "city_dates": 2.0
-  },
-  {
    "show": "In The Round with Doug Johnson, John Cooper Albright, Anthony Olympia & Dan Wilson; A Benefit for Alive Hospice",
    "artist": "In The Round with Doug Johnson & friends; A Benefit for Alive Hospice",
    "venue": "The Bluebird Cafe",
@@ -337,6 +285,19 @@
    "onsale_at": "2027-01-05T14:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
+  },
+  {
+   "show": "BMI Acoustic Lounge feat. Wyatt Flores & friends",
+   "artist": "Wyatt Flores",
+   "venue": "The Bluebird Cafe",
+   "city": "Nashville",
+   "state": "TN",
+   "date": "2027-01-12",
+   "face_min": 21.49,
+   "url": "https://www.ticketweb.com/event/bmi-acoustic-lounge-feat-wyatt-the-bluebird-cafe-tickets/15129783",
+   "onsale_at": "2027-01-05T14:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 2.0
   },
   {
    "show": "Warrior Family Foundation Benefit Concert ft Kip Moore",
@@ -402,6 +363,45 @@
    "onsale_at": "2027-01-05T23:00:00Z",
    "spotify_followers": null,
    "city_dates": 1.0
+  },
+  {
+   "show": "ASCAP Presents: In The Round with TBA",
+   "artist": "ASCAP Presents: In The Round with TBA",
+   "venue": "The Bluebird Cafe",
+   "city": "Nashville",
+   "state": "TN",
+   "date": "2027-01-13",
+   "face_min": 21.49,
+   "url": "https://www.ticketweb.com/event/ascap-presents-in-the-round-the-bluebird-cafe-tickets/15129793",
+   "onsale_at": "2027-01-06T14:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 2.0
+  },
+  {
+   "show": "A Gill Family Celebration with Vince Gill, Amy Grant, Corrina & Jenny Gill A Benefit for Alive Hospice",
+   "artist": "Vince Gill",
+   "venue": "The Bluebird Cafe",
+   "city": "Nashville",
+   "state": "TN",
+   "date": "2027-01-13",
+   "face_min": 147.05,
+   "url": "https://www.ticketweb.com/event/a-gill-family-celebration-with-the-bluebird-cafe-tickets/15156513",
+   "onsale_at": "2027-01-06T14:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
+  },
+  {
+   "show": "The Mountain Jam Band",
+   "artist": "The Mountain Jam Band",
+   "venue": "The Stone Pony",
+   "city": "Asbury Park",
+   "state": "NJ",
+   "date": "2027-02-27",
+   "face_min": null,
+   "url": "https://www.ticketmaster.com/the-mountain-jam-band-asbury-park-new-jersey-02-27-2027/event/0000659F0467C9A3",
+   "onsale_at": "2027-01-06T15:00:00Z",
+   "spotify_followers": null,
+   "city_dates": 1.0
   }
  ],
  "movers": [],
@@ -416,27 +416,27 @@
     "calls": 183,
     "errors": 0,
     "last_error": null,
-    "events": 26714,
+    "events": 26636,
     "failed_states": [],
     "skipped_events": 0
    },
    "seatgeek": {
     "ok": true,
-    "calls": 454,
+    "calls": 393,
     "errors": 0,
     "last_error": null,
-    "events": 36589,
+    "events": 36590,
     "failed_states": []
    }
   },
   "notes": [],
   "face_value_missing_pct": 77.3,
-  "match_rate_pct": 63.6,
-  "seatgeek_only_shows": 19587,
+  "match_rate_pct": 63.7,
+  "seatgeek_only_shows": 19616,
   "onsale_time_known_pct": 99.9,
-  "run_minutes": 5.7,
+  "run_minutes": 6.2,
   "seatgeek_status_values": {
-   "normal": 36589
+   "normal": 36590
   },
   "ok": true,
   "watchlist": {
@@ -447,8 +447,8 @@
   }
  },
  "stubhub": {
-  "days_checked": 43,
-  "shows_with_prices": 73,
+  "days_checked": 44,
+  "shows_with_prices": 74,
   "rising": [
    {
     "show_id": "tm:G5viZ_plKWTt5",
@@ -461,8 +461,8 @@
     "first_price": 81.0,
     "latest_price": 192.0,
     "growth": 2.37,
-    "days": 43,
-    "cheapest_listings_gone_overnight": 0.5
+    "days": 44,
+    "cheapest_listings_gone_overnight": 0.25
    },
    {
     "show_id": "tm:k7vGF_98BUUGu",
@@ -473,10 +473,10 @@
     "date": "2027-04-24",
     "first_day": "2026-11-29",
     "first_price": 208.0,
-    "latest_price": 426.0,
-    "growth": 2.05,
-    "days": 34,
-    "cheapest_listings_gone_overnight": 0.0
+    "latest_price": 437.0,
+    "growth": 2.1,
+    "days": 35,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "sg:18784656",
@@ -489,7 +489,7 @@
     "first_price": 134.0,
     "latest_price": 266.0,
     "growth": 1.99,
-    "days": 43,
+    "days": 44,
     "cheapest_listings_gone_overnight": 0.12
    },
    {
@@ -521,6 +521,20 @@
     "cheapest_listings_gone_overnight": 0.38
    },
    {
+    "show_id": "tm:vv1ke8vPqdGA12FiW",
+    "artist": "Wilco",
+    "venue": "Greek Theatre",
+    "city": "Los Angeles",
+    "state": "CA",
+    "date": "2027-05-08",
+    "first_day": "2026-11-27",
+    "first_price": 55.0,
+    "latest_price": 82.0,
+    "growth": 1.49,
+    "days": 37,
+    "cheapest_listings_gone_overnight": 0.25
+   },
+   {
     "show_id": "tm:Z7r9jZ1AA7UOY",
     "artist": "Young the Giant",
     "venue": "McMenamins Crystal Ballroom",
@@ -545,7 +559,7 @@
     "first_price": 70.0,
     "latest_price": 97.0,
     "growth": 1.39,
-    "days": 35,
+    "days": 36,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -559,22 +573,8 @@
     "first_price": 142.0,
     "latest_price": 198.0,
     "growth": 1.39,
-    "days": 43,
+    "days": 44,
     "cheapest_listings_gone_overnight": 0.0
-   },
-   {
-    "show_id": "tm:vv1ke8vPqdGA12FiW",
-    "artist": "Wilco",
-    "venue": "Greek Theatre",
-    "city": "Los Angeles",
-    "state": "CA",
-    "date": "2027-05-08",
-    "first_day": "2026-11-27",
-    "first_price": 55.0,
-    "latest_price": 70.0,
-    "growth": 1.27,
-    "days": 36,
-    "cheapest_listings_gone_overnight": 0.38
    },
    {
     "show_id": "sg:18494071",
@@ -599,10 +599,10 @@
     "date": "2027-06-05",
     "first_day": "2026-12-12",
     "first_price": 102.0,
-    "latest_price": 126.0,
-    "growth": 1.24,
-    "days": 21,
-    "cheapest_listings_gone_overnight": 0.25
+    "latest_price": 125.0,
+    "growth": 1.23,
+    "days": 22,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:k7vGF_fSxRnwp",
@@ -615,8 +615,8 @@
     "first_price": 95.0,
     "latest_price": 115.0,
     "growth": 1.21,
-    "days": 43,
-    "cheapest_listings_gone_overnight": 0.25
+    "days": 44,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "sg:18711214",
@@ -629,8 +629,8 @@
     "first_price": 94.0,
     "latest_price": 113.0,
     "growth": 1.2,
-    "days": 43,
-    "cheapest_listings_gone_overnight": 0.62
+    "days": 44,
+    "cheapest_listings_gone_overnight": 0.0
    },
    {
     "show_id": "tm:Z7r9jZ1AAZpqt",
@@ -657,8 +657,8 @@
     "first_price": 36.0,
     "latest_price": 41.0,
     "growth": 1.14,
-    "days": 43,
-    "cheapest_listings_gone_overnight": 0.12
+    "days": 44,
+    "cheapest_listings_gone_overnight": 0.0
    }
   ],
   "falling": [
@@ -671,9 +671,9 @@
     "date": "2027-01-16",
     "first_day": "2026-12-24",
     "first_price": 1240.0,
-    "latest_price": 220.0,
+    "latest_price": 219.0,
     "growth": 0.18,
-    "days": 5,
+    "days": 6,
     "cheapest_listings_gone_overnight": 0.0
    },
    {
@@ -685,10 +685,10 @@
     "date": "2027-03-06",
     "first_day": "2026-12-08",
     "first_price": 535.0,
-    "latest_price": 190.0,
-    "growth": 0.36,
-    "days": 25,
-    "cheapest_listings_gone_overnight": 0.38
+    "latest_price": 203.0,
+    "growth": 0.38,
+    "days": 26,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "tm:G5vzZ_954pzlY",
@@ -701,22 +701,8 @@
     "first_price": 176.0,
     "latest_price": 71.0,
     "growth": 0.4,
-    "days": 42,
-    "cheapest_listings_gone_overnight": 0.5
-   },
-   {
-    "show_id": "tm:vvG1YZ_bkWmfH8",
-    "artist": "Ella Langley",
-    "venue": "American Airlines Center",
-    "city": "Dallas",
-    "state": "TX",
-    "date": "2027-03-05",
-    "first_day": "2026-12-05",
-    "first_price": 436.0,
-    "latest_price": 206.0,
-    "growth": 0.47,
-    "days": 28,
-    "cheapest_listings_gone_overnight": 0.0
+    "days": 43,
+    "cheapest_listings_gone_overnight": 0.12
    },
    {
     "show_id": "tm:vvG1YZ_9xUM0Gd",
@@ -727,9 +713,23 @@
     "date": "2027-05-15",
     "first_day": "2026-12-15",
     "first_price": 83.0,
-    "latest_price": 39.0,
+    "latest_price": 36.0,
+    "growth": 0.43,
+    "days": 19,
+    "cheapest_listings_gone_overnight": 0.25
+   },
+   {
+    "show_id": "tm:vvG1YZ_bkWmfH8",
+    "artist": "Ella Langley",
+    "venue": "American Airlines Center",
+    "city": "Dallas",
+    "state": "TX",
+    "date": "2027-03-05",
+    "first_day": "2026-12-05",
+    "first_price": 436.0,
+    "latest_price": 203.0,
     "growth": 0.47,
-    "days": 18,
+    "days": 29,
     "cheapest_listings_gone_overnight": 0.12
    },
    {
@@ -761,20 +761,6 @@
     "cheapest_listings_gone_overnight": 1.0
    },
    {
-    "show_id": "tm:1A4Zk4VGke0za6V",
-    "artist": "AD\u00c9LA",
-    "venue": "The Anthem",
-    "city": "Washington",
-    "state": "DC",
-    "date": "2027-04-27",
-    "first_day": "2026-11-29",
-    "first_price": 229.0,
-    "latest_price": 131.0,
-    "growth": 0.57,
-    "days": 34,
-    "cheapest_listings_gone_overnight": 0.5
-   },
-   {
     "show_id": "tm:1AOZk4JGkeXPfxk",
     "artist": "Tame Impala",
     "venue": "BOK Center",
@@ -783,10 +769,10 @@
     "date": "2027-02-10",
     "first_day": "2026-11-20",
     "first_price": 91.0,
-    "latest_price": 53.0,
-    "growth": 0.58,
-    "days": 43,
-    "cheapest_listings_gone_overnight": 0.25
+    "latest_price": 49.0,
+    "growth": 0.54,
+    "days": 44,
+    "cheapest_listings_gone_overnight": 0.62
    },
    {
     "show_id": "tm:k7vGF_pl5MLgi",
@@ -801,10 +787,150 @@
     "growth": 0.65,
     "days": 19,
     "cheapest_listings_gone_overnight": 1.0
+   },
+   {
+    "show_id": "tm:1A4Zk4VGke0za6V",
+    "artist": "AD\u00c9LA",
+    "venue": "The Anthem",
+    "city": "Washington",
+    "state": "DC",
+    "date": "2027-04-27",
+    "first_day": "2026-11-29",
+    "first_price": 229.0,
+    "latest_price": 154.0,
+    "growth": 0.67,
+    "days": 35,
+    "cheapest_listings_gone_overnight": 0.5
    }
   ]
  },
  "second_show_added": [
+  {
+   "artist": "Teletech",
+   "venue": "Pier 80",
+   "city": "San Francisco",
+   "state": "CA",
+   "original_date": "2027-01-02",
+   "added_date": "2027-01-03",
+   "added_seen": "2027-01-02"
+  },
+  {
+   "artist": "Charlie Parr",
+   "venue": "Showboat Saloon",
+   "city": "Wisconsin Dells",
+   "state": "WI",
+   "original_date": "2027-01-22",
+   "added_date": "2027-01-23",
+   "added_seen": "2027-01-02"
+  },
+  {
+   "artist": "Johnny Gill",
+   "venue": "T-Mobile Arena",
+   "city": "Las Vegas",
+   "state": "NV",
+   "original_date": "2027-01-30",
+   "added_date": "2027-02-05",
+   "added_seen": "2027-01-02"
+  },
+  {
+   "artist": "Johnnyswim",
+   "venue": "Carolina Theatre - Durham",
+   "city": "Durham",
+   "state": "NC",
+   "original_date": "2027-02-11",
+   "added_date": "2027-02-04",
+   "added_seen": "2027-01-02"
+  },
+  {
+   "artist": "Insomniac x Tomorrowland: UNITY",
+   "venue": "Sphere",
+   "city": "Las Vegas",
+   "state": "NV",
+   "original_date": "2027-02-13",
+   "added_date": "2027-02-12",
+   "added_seen": "2027-01-02"
+  },
+  {
+   "artist": "Level Up",
+   "venue": "The Midway - SF",
+   "city": "San Francisco",
+   "state": "CA",
+   "original_date": "2027-02-13",
+   "added_date": "2027-02-12",
+   "added_seen": "2027-01-02"
+  },
+  {
+   "artist": "Kenny Barron",
+   "venue": "Miner Auditorium at SFJAZZ Center",
+   "city": "San Francisco",
+   "state": "CA",
+   "original_date": "2027-02-13",
+   "added_date": "2027-02-12",
+   "added_seen": "2027-01-02"
+  },
+  {
+   "artist": "Kenny Barron",
+   "venue": "Miner Auditorium at SFJAZZ Center",
+   "city": "San Francisco",
+   "state": "CA",
+   "original_date": "2027-02-13",
+   "added_date": "2027-02-14",
+   "added_seen": "2027-01-02"
+  },
+  {
+   "artist": "Mavis Staples",
+   "venue": "Miner Auditorium at SFJAZZ Center",
+   "city": "San Francisco",
+   "state": "CA",
+   "original_date": "2027-02-19",
+   "added_date": "2027-02-21",
+   "added_seen": "2027-01-02"
+  },
+  {
+   "artist": "K\u00e4\u00e4rij\u00e4",
+   "venue": "Meow Wolf Denver",
+   "city": "Denver",
+   "state": "CO",
+   "original_date": "2027-03-15",
+   "added_date": "2027-03-14",
+   "added_seen": "2027-01-02"
+  },
+  {
+   "artist": "Sona Jobarteh",
+   "venue": "Miner Auditorium at SFJAZZ Center",
+   "city": "San Francisco",
+   "state": "CA",
+   "original_date": "2027-04-10",
+   "added_date": "2027-04-11",
+   "added_seen": "2027-01-02"
+  },
+  {
+   "artist": "Utah Blues Festival",
+   "venue": "Gallivan Center",
+   "city": "Salt Lake City",
+   "state": "UT",
+   "original_date": "2027-06-11",
+   "added_date": "2027-06-12",
+   "added_seen": "2027-01-02"
+  },
+  {
+   "artist": "Harry Potter and the Prisoner of Azkaban",
+   "venue": "Abravanel Hall",
+   "city": "Salt Lake City",
+   "state": "UT",
+   "original_date": "2027-07-01",
+   "added_date": "2027-07-03",
+   "added_seen": "2027-01-02"
+  },
+  {
+   "artist": "July 4th Fireworks Spectacular",
+   "venue": "Hollywood Bowl",
+   "city": "Los Angeles",
+   "state": "CA",
+   "original_date": "2027-07-02",
+   "added_date": "2027-07-03",
+   "added_seen": "2027-01-02"
+  },
   {
    "artist": "Elle Varner",
    "venue": "City Winery - New York",
@@ -821,42 +947,6 @@
    "state": "NY",
    "original_date": "2027-01-09",
    "added_date": "2027-01-10",
-   "added_seen": "2027-01-01"
-  },
-  {
-   "artist": "Johnny Gill",
-   "venue": "T-Mobile Arena",
-   "city": "Las Vegas",
-   "state": "NV",
-   "original_date": "2027-01-30",
-   "added_date": "2027-02-05",
-   "added_seen": "2027-01-01"
-  },
-  {
-   "artist": "Johnnyswim",
-   "venue": "Carolina Theatre - Durham",
-   "city": "Durham",
-   "state": "NC",
-   "original_date": "2027-02-11",
-   "added_date": "2027-02-04",
-   "added_seen": "2027-01-01"
-  },
-  {
-   "artist": "Insomniac x Tomorrowland: UNITY",
-   "venue": "Sphere",
-   "city": "Las Vegas",
-   "state": "NV",
-   "original_date": "2027-02-13",
-   "added_date": "2027-02-12",
-   "added_seen": "2027-01-01"
-  },
-  {
-   "artist": "K\u00e4\u00e4rij\u00e4",
-   "venue": "Meow Wolf Denver",
-   "city": "Denver",
-   "state": "CO",
-   "original_date": "2027-03-15",
-   "added_date": "2027-03-14",
    "added_seen": "2027-01-01"
   },
   {
@@ -984,96 +1074,6 @@
    "original_date": "2027-06-25",
    "added_date": "2027-06-27",
    "added_seen": "2026-12-27"
-  },
-  {
-   "artist": "Legend of Zelda Symphony",
-   "venue": "Morton Meyerson Symphony Center",
-   "city": "Dallas",
-   "state": "TX",
-   "original_date": "2027-06-25",
-   "added_date": "2027-06-27",
-   "added_seen": "2026-12-27"
-  },
-  {
-   "artist": "Into The Horizon Festival",
-   "venue": "Waterfront Park - San Diego",
-   "city": "San Diego",
-   "state": "CA",
-   "original_date": "2027-06-26",
-   "added_date": "2027-06-27",
-   "added_seen": "2026-12-27"
-  },
-  {
-   "artist": "Drive-Thru Fest",
-   "venue": "Stone Pony Summer Stage",
-   "city": "Asbury Park",
-   "state": "NJ",
-   "original_date": "2027-06-26",
-   "added_date": "2027-06-27",
-   "added_seen": "2026-12-27"
-  },
-  {
-   "artist": "New Found Glory",
-   "venue": "The Stone Pony",
-   "city": "Asbury Park",
-   "state": "NJ",
-   "original_date": "2027-06-26",
-   "added_date": "2027-06-27",
-   "added_seen": "2026-12-27"
-  },
-  {
-   "artist": "Yo La Tengo",
-   "venue": "Teragram Ballroom",
-   "city": "Los Angeles",
-   "state": "CA",
-   "original_date": "2027-06-24",
-   "added_date": "2027-06-26",
-   "added_seen": "2026-12-26"
-  },
-  {
-   "artist": "Earth, Wind & Fire",
-   "venue": "Beacon Theatre",
-   "city": "New York",
-   "state": "NY",
-   "original_date": "2027-06-25",
-   "added_date": "2027-06-26",
-   "added_seen": "2026-12-26"
-  },
-  {
-   "artist": "Star Wars: Episode V \u2013 The Empire Strikes Back",
-   "venue": "Symphony Center-IL",
-   "city": "Chicago",
-   "state": "IL",
-   "original_date": "2027-06-25",
-   "added_date": "2027-06-26",
-   "added_seen": "2026-12-26"
-  },
-  {
-   "artist": "Legend of Zelda Symphony",
-   "venue": "Morton Meyerson Symphony Center",
-   "city": "Dallas",
-   "state": "TX",
-   "original_date": "2027-06-25",
-   "added_date": "2027-06-26",
-   "added_seen": "2026-12-26"
-  },
-  {
-   "artist": "Morgan Wallen",
-   "venue": "Gillette Stadium",
-   "city": "Foxborough",
-   "state": "MA",
-   "original_date": "2027-06-25",
-   "added_date": "2027-06-26",
-   "added_seen": "2026-12-26"
-  },
-  {
-   "artist": "Riley Green",
-   "venue": "Pine Knob Music Theatre",
-   "city": "Clarkston",
-   "state": "MI",
-   "original_date": "2027-06-25",
-   "added_date": "2027-06-26",
-   "added_seen": "2026-12-26"
   }
  ]
 }
